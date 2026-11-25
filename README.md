@@ -8,33 +8,42 @@ I study **Computer Science and Technology (AI Honors Program)** at **ShanghaiTec
 
 - **ShanghaiTech University**, Shanghai, China · Sep 2023 – Jul 2027 (expected)
 - B.S. in Computer Science and Technology (AI Honors Program)
-- Overall GPA: **3.58/4.00**
-- Relevant coursework: Machine Learning, Deep Learning, Bioinformatics
 
 ## Research
 
 ### Deep Learning Framework for Inductive Protein–Protein Interaction (PPI) Prediction
 
-**Advisors:** Prof. Xuming He (SIST, ShanghaiTech) · Dec 2025 – Sep 2026
+**Advisor:** Prof. Xuming He (SIST, ShanghaiTech) · Dec 2025 – Sep 2026
 
-We proposed GraSPPI, a motif graph prompt tuning framework for inductive PPI prediction. A triadic-closure motif template infers shared interaction partners from intrinsic protein features and uses them as prompts for pair predictions. Structural losses jointly regularize predictions on sampled training subgraphs to preserve network topology. GraSPPI had the best average rank across multiple metrics among the compared methods on held-out PPI networks.
+- Proposed GraSPPI, a motif graph prompt-tuning framework for inductive PPI prediction, to mitigate topological distortion in predicted PPI networks and incorporate network context for unseen proteins.
+- Designed a pair-level motif template based on triadic closure to infer shared interaction partners from proteins' intrinsic features and encode them as prompts for PPI prediction.
+- Incorporated network-level structural losses to jointly regularize predictions on sampled training subgraphs, preserving the structural properties of the underlying PPI network.
+- Evaluated GraSPPI on two leakage-free human PPI benchmarks (PRING across BFS/DFS/RW splits and Bernett): achieved the #1 average rank (1.87 vs. 3.00 for runner-up baseline) across 5 topology metrics over all 3 PRING splits against 7 baselines, the highest AUPRC (0.71) against 9 baselines on Bernett, and the highest complex-pathway recall (0.743) and GO consistency ratio (0.875) on PRING function tasks.
 
 ### Context-Specific Synthetic-Lethality (SL) Prediction with Pretrained Virtual Cell Foundation Models
 
 **Advisors:** Prof. Jie Zheng (SIST, ShanghaiTech) and Prof. Lichun Jiang (SIAIS, ShanghaiTech) · Nov 2025 – present
 
-I develop a framework that uses pretrained AI Virtual Cell foundation models and multi-omics data to predict gene essentiality across cancer cell lines. I extend the predicted essentiality representations to predict context-specific synthetic-lethal partners in held-out cell lines. I also build a cell-line-specific benchmark from multiple SL screening studies and compare the model with baselines and prior methods.
+- Develop a deep learning framework based on pretrained AI Virtual Cell foundation models to predict how gene essentiality varies across different cancer cell lines, using multi-omics data.
+- Extend the framework toward synthetic lethality (SL) discovery by using the predicted essentiality representations to predict context-specific SL partners in held-out cell lines.
+- Orchestrated a staged multi-agent pipeline (Claude Code with up to 4 parallel subagents per stage plus cross-model Codex review) to screen 2,261 candidate studies, retrieve supplements, and extract executable label rules; ran a deterministic Python builder to construct a patient-disjoint benchmark spanning 58 studies, 310 screens, and 77 single-cell-profiled cancer cell lines (44/17/16 train/val/test, 34,690 SL pairs).
+- Developed a two-stage deep learning model for context-specific SL prediction by integrating gene knowledge (text descriptions, protein embeddings, and PPI networks) with single-cell transcriptome representations from pretrained AI virtual-cell foundation models, pretraining Stage 1 on DepMap GeneEffect and training Stage 2 with a pairwise SL scoring head on SL labels.
+- Evaluated on 16 held-out test cell lines across five metrics (top-10% recall, recall at 10% FPR, AUROC, chance-corrected AUPRC, and cross-line ordering) against multiple published SL baselines: outperformed all baselines on the four ranking metrics (top-10% recall 0.514 vs. 0.395, recall@10% FPR 0.541 vs. 0.383, AUROC 0.789 vs. 0.665, chance-corrected AUPRC 0.314 vs. 0.240).
 
 ### Deep Learning and Scientific Agent Framework for Membrane PPI Prediction
 
 **Advisors:** Prof. Xuming He (SIST, ShanghaiTech) and Prof. Wenqing Shui (iHuman Institute, ShanghaiTech) · Jun 2025 – present
 
-I developed a deep learning model for endogenous transmembrane PPI prediction, including the training algorithm, architecture optimization, and benchmarking. I also developed an interactive research website to explore the tissue-wide transmembrane PPI network. Current work combines wet-lab experiments with model development: experimental feedback helps an LLM scientific agent improve its workflow and predictor, and the agent guides the next experiments.
+- Developed a deep learning model for endogenous transmembrane PPI prediction, contributing to training algorithm design, model architecture optimization, and performance benchmarking.
+- Built and Docker-deployed TMPNet, a dedicated interactive web resource that makes our tissue-wide transmembrane protein PPI atlas (4,271 proteins, 182,147 interactions) directly accessible to researchers via UniProt/gene-symbol subgraph search, evidence filtering, and linked 3D AlphaFold3 structures.
+- Designing a closed-loop LLM scientific agent framework that pairs a deep learning PPI model with biological evidence under sparse experimental feedback: across recursive self-improvement (RSI) rounds, the agent both upgrades the DL predictor (retraining weights and refining training recipes/architectures) and evolves its own harness (case memory, prompts, tools, and workflows, etc.) while guiding subsequent wet-lab batch selection.
 
 ## Publications & Manuscripts
 
 - Wang, A., He, X. **“From Pairs to Networks: Motif Graph Prompt Tuning for Inductive Protein–Protein Interaction Prediction.”** Manuscript under review at the International Conference on Learning Representations (ICLR), 2027.
 - Yang, L., Dang, T., Luo, H., Tan, Q., Li, A., Lang, X., Yang, X., Shi, S., Liu, X., Wang, A., et al. **“Proteomics-Informed Prediction of a Tissue-Wide Endogenous Transmembrane Protein Interaction Network.”** Manuscript under review at Nature Biotechnology.
+- Wang, A., Wang, C., He, X. **“Closed-Loop LLM Scientific Agents for Protein–Protein Interaction Discovery under Sparse Experimental Feedback.”** Manuscript in preparation.
+- Wang, A., Qi, Y., Dai, J., Feng, Y., Yang, J., Zheng, J., Jiang, L. **“Context-Specific Synthetic Lethality Prediction by Integrating Gene Knowledge and Virtual-Cell Representations.”** Manuscript in preparation.
 
 ## Selected Projects
 
@@ -42,13 +51,16 @@ I developed a deep learning model for endogenous transmembrane PPI prediction, i
 
 May 2026 – Jun 2026
 
-Combined BM25 and dense retrieval with reciprocal-rank fusion, source diversity constraints, and reranking. Expected-source hit@5 increased from 0.74 to 0.89 on a controlled benchmark. Integrated a self-hosted Qwen generator with evidence-aware context selection, numbered citations, answer validation, and abstention. Correct answers in manual review increased from 59/100 to 69/100, while abstentions fell from 18/100 to 14/100. Used controlled ablations and failure analysis to evaluate retrieval and generation.
+- Led a 3-member team by authoring the project roadmap, defining module milestones, and delegating frontend development and benchmark construction to two teammates while owning the core RAG pipeline and coordinating end-to-end ablations and failure analysis.
+- Optimized hybrid retrieval through BM25 + dense retrieval, reciprocal-rank fusion, source diversity constraints, and reranking; improved expected-source hit@5 from 0.74 to 0.89 on the controlled benchmark.
+- Integrated a self-hosted Qwen generator with evidence-aware context selection, numbered citations, answer validation, and abstention mechanisms; increased correct answers in manual review from 59/100 to 69/100 and reduced abstentions from 18/100 to 14/100.
 
 ### CS181: Hybrid Logic-DQN Minesweeper Solver
 
 Apr 2025 – Jun 2025
 
-Combined logical mine constraints, exact enumeration, and probabilistic sampling with a policy that selects guaranteed-safe moves first and uses DQN as a fallback. The solver achieved win rates of 80.90% on 6×6 boards and 74.90% on 9×9 boards in controlled evaluations against constraint programming, probabilistic, pure-DQN, and hybrid strategies.
+- Designed a hierarchical solver combining rule-based logical deduction, exact enumeration and probabilistic sampling under uncertainty, and a DQN fallback (multi-channel tensor states, experience replay, target network).
+- Evaluated constraint-programming, probabilistic, pure-DQN, and hybrid policies in controlled benchmarks, achieving 80.90% (6×6) and 74.90% (9×9) win rates and outperforming all baselines.
 
 ## Internship Experience
 
@@ -56,25 +68,27 @@ Combined logical mine constraints, exact enumeration, and probabilistic sampling
 
 AI Drug Data Retrieval Assistant R&D Intern · Shanghai, China · Jul 2025 – Sep 2025
 
-Built a pipeline to parse, clean, extract, chunk, deduplicate, and normalize heterogeneous animal-study reports. Combined LanceDB vector search, BM25, weighted score fusion, metadata filtering, reranking, and citation constraints for traceable answers. Integrated the pipeline into the bilingual ToxiRAG assistant with a Streamlit interface and command-line ingestion and evaluation tools. Evaluated the system with benchmarks and failure-case tests.
+- Built a data ingestion and knowledge-base pipeline for heterogeneous animal-study reports, covering schema parsing, section extraction, semantic chunking, deduplication, and canonical normalization of dose, tumor volume, body/organ weight, and timelines.
+- Implemented a traceable retrieval and reasoning pipeline combining LanceDB vector search, BM25 scoring, weighted fusion, metadata filtering, reranking, query decomposition, and section-level citation constraints.
+- Packaged the pipeline into a bilingual ToxiRAG assistant (Streamlit UI and CLI ingestion/evaluation tools) and validated retrieval/extraction reliability through benchmark evaluation and failure-case testing.
 
 ## Awards & Competitions
 
 ### Creating a Moon Colony Using a Space Elevator System
 
-**MCM · Honorable Mention · Jan 2026 – Feb 2026**
+**Mathematical Contest in Modeling (MCM, COMAP) · Honorable Mention · Top 31% of 32,213 teams worldwide · Feb 2026**
 
-Modeled delivery of 100 million metric tons for a 100,000-person Moon colony. Compared space-elevator, rocket, and hybrid systems with a time-dependent multi-commodity network-flow MILP in Pyomo. Used scenario experiments and 1,000-run Monte Carlo simulations to evaluate schedule, cost, reliability, water supply, and environmental impact.
+Formulated a time-dependent multi-commodity network-flow MILP in Pyomo for a 100M-ton, 100,000-person Moon colony and compared space-elevator, rocket, and hybrid architectures via 1,000-run Monte Carlo failure simulations.
 
 ### NIPT Timing Optimization & Fetal Abnormality Determination
 
-**CUMCM · Second Prize, Shanghai Division · Sep 2025**
+**Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) · Second Prize · Top ~25%, Shanghai Division · Sep 2025**
 
-Used spline mixed-effects models, survival models, and Turnbull estimates to derive BMI testing windows. Compared Elastic-Net logistic regression and XGBoost using chromosome, GC-content, and sequencing-quality features. Evaluated performance with patient-grouped cross-validation, held-out tests, calibration, and Monte Carlo error propagation.
+Modeled Y-chromosome concentration with spline mixed-effects and Weibull/log-logistic AFT models to derive BMI-stratified NIPT testing windows, and evaluated calibrated Elastic-Net and XGBoost classifiers via patient-grouped cross-validation.
 
 ## Skills
 
-Proficient in using AI agents.
+Python, PyTorch, Git, Linux; machine learning, deep learning; agentic development with coding agents (Claude Code, Codex), multi-agent orchestration, custom agent skills.
 
 ## GitHub Stats
 
