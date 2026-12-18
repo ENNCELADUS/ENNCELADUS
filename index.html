@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anrui Wang</title>
-    <meta name="description" content="Anrui Wang — ShanghaiTech CS undergraduate researching AI for Science, protein interactions, virtual cell models, and synthetic lethality.">
+    <meta name="description" content="Anrui Wang — ShanghaiTech CS undergraduate researching machine learning, computational biology, bioinformatics, and LLM-based scientific agents.">
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#161b22" media="(prefers-color-scheme: dark)">
     <!-- Set theme before paint to avoid flash -->
@@ -17,13 +17,16 @@
         } catch (e) {}
       })();
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
       :root {
         --bg:#ffffff; --surface:#f6f8fa; --text:#252a30; --muted:#59636e;
         --border:#e1e5e9; --accent:#17649b; --accent-hover:#10476f;
         --maxw:1200px;
-        --sans:Arial, Helvetica, sans-serif;
+        --sans:'Source Sans 3', 'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
       }
       [data-theme="dark"] {
         --bg:#161b22; --surface:#202731; --text:#e6edf3; --muted:#abb6c2;
@@ -40,11 +43,13 @@
       a:hover { color:var(--accent-hover); text-decoration:underline; }
       h1,h2,h3 { line-height:1.3; }
       .container { max-width:var(--maxw); margin:0 auto; padding:0 32px; }
-      section { padding:26px 0; }
+      section { padding:28px 0; }
       .section-label {
         font-size:1.5rem; font-weight:600; color:var(--text);
-        padding-bottom:10px; margin-bottom:8px; border-bottom:1px solid var(--border);
+        padding-bottom:10px; margin-bottom:4px; border-bottom:1px solid var(--border);
       }
+      section > .container > .prose { margin-top:16px; }
+      section > .container > .prose + .prose { margin-top:8px; }
       :focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
 
       /* A shared masthead and content width keep navigation aligned. */
@@ -64,7 +69,7 @@
       }
       .theme-toggle:hover { border-color:var(--accent); }
 
-      .hero { padding:56px 0 26px; }
+      .hero { padding:52px 0 28px; }
       .hero-inner { display:flex; gap:48px; align-items:center; }
       .hero-text { flex:1; min-width:0; }
       .hero-text h1 { font-size:2.25rem; font-weight:500; margin-bottom:10px; }
@@ -74,23 +79,81 @@
       .avatar { width:168px; height:168px; border-radius:50%; object-fit:cover; flex-shrink:0; }
       .hero-links { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:18px; font-size:.94rem; }
       .hero-links a { display:inline-flex; align-items:center; gap:7px; overflow-wrap:anywhere; }
-      .prose { font-size:1rem; }
+      .prose { font-size:1rem; line-height:1.68; }
 
-      .pub { display:flex; gap:32px; padding:24px 0; }
+      .pub { display:block; padding:20px 0; }
       .pub + .pub { border-top:1px solid var(--border); }
-      .pub-thumb { display:block; flex:0 0 360px; align-self:flex-start; background:#fff; }
-      .pub-thumb img { display:block; width:100%; height:auto; }
-      .pub-body { min-width:0; }
-      .pub-title { font-size:1.06rem; font-weight:600; }
-      .pub-meta { font-size:.88rem; color:var(--muted); margin:7px 0 10px; }
-      .pub-desc { font-size:.95rem; }
+      .pub-body { width:100%; min-width:0; }
+      .pub-title { font-size:1.08rem; font-weight:600; line-height:1.38; }
+      .pub-meta { font-size:.9rem; color:var(--muted); margin:6px 0 10px; }
+      .pub-meta:last-child { margin-bottom:0; }
+      .pub-meta strong { color:var(--text); font-weight:600; }
+      .pub-desc { font-size:.99rem; line-height:1.68; }
       .pub-desc li { margin-left:1.15em; }
       .pub-desc li + li { margin-top:7px; }
+
+      /* Balanced 50:50 grid for Research so schematics stay legible alongside descriptions. */
+      #research .pub {
+        display:grid;
+        grid-template-columns:repeat(2, minmax(0, 1fr));
+        gap:44px;
+        padding:32px 0;
+        align-items:center;
+      }
+      #research .pub-title { font-size:1.2rem; font-weight:600; line-height:1.35; letter-spacing:-0.01em; }
+      #research .pub-meta { font-size:.92rem; margin:10px 0 14px; }
+      #research .pub-desc { font-size:1rem; line-height:1.7; }
+      .pub-thumb {
+        position:relative;
+        display:block;
+        width:100%;
+        background:#fff;
+        border:1px solid var(--border);
+        border-radius:10px;
+        padding:12px;
+        box-shadow:0 1px 3px rgba(15, 23, 42, .05);
+        transition:border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+      }
+      [data-theme="dark"] .pub-thumb { box-shadow:0 2px 14px rgba(0, 0, 0, .32); }
+      .pub-thumb:hover, .pub-thumb:focus-visible {
+        border-color:var(--accent);
+        box-shadow:0 8px 24px rgba(15, 23, 42, .09);
+        transform:translateY(-2px);
+        text-decoration:none;
+      }
+      [data-theme="dark"] .pub-thumb:hover, [data-theme="dark"] .pub-thumb:focus-visible {
+        box-shadow:0 10px 28px rgba(0, 0, 0, .48);
+      }
+      .pub-thumb::after {
+        content:"Full size ↗";
+        position:absolute;
+        right:12px;
+        bottom:12px;
+        padding:3px 9px;
+        border-radius:999px;
+        font-size:.75rem;
+        font-weight:600;
+        color:var(--text);
+        background:rgba(255, 255, 255, .92);
+        border:1px solid var(--border);
+        opacity:0;
+        transition:opacity .18s ease;
+        pointer-events:none;
+      }
+      [data-theme="dark"] .pub-thumb::after {
+        color:#252a30;
+        border-color:#d0d7de;
+      }
+      .pub-thumb:hover::after, .pub-thumb:focus-visible::after { opacity:1; }
+      .pub-thumb img { display:block; width:100%; height:auto; border-radius:4px; }
 
       .footer { background:var(--surface); border-top:1px solid var(--border); padding:24px 0; margin-top:32px; }
       .footer .container { display:flex; justify-content:space-between; align-items:center; }
       .footer span { color:var(--muted); font-size:.85rem; }
       .footer a { font-size:1.15rem; }
+      @media (max-width:960px) {
+        #research .pub { grid-template-columns:1fr; gap:22px; padding:28px 0; }
+      }
       @media (max-width:800px) {
         html { scroll-padding-top:24px; }
         .nav { position:static; }
@@ -98,8 +161,6 @@
         .nav-links { width:100%; gap:6px 20px; }
         .hero-inner { gap:28px; }
         .avatar { width:132px; height:132px; }
-        .pub { flex-direction:column; gap:18px; }
-        .pub-thumb { flex-basis:auto; width:100%; max-width:480px; }
       }
       @media (max-width:520px) {
         .container, .nav-inner { padding-left:20px; padding-right:20px; }
@@ -110,8 +171,13 @@
         .hero-text h1 { font-size:2rem; }
         .hero-links { gap:8px 16px; }
         section { padding:22px 0; }
+        .pub-thumb { padding:8px; border-radius:8px; }
       }
-      @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior:auto; }
+        .pub-thumb, .pub-thumb::after { transition:none; }
+        .pub-thumb:hover, .pub-thumb:focus-visible { transform:none; }
+      }
     </style>
 </head>
 <body>
@@ -122,7 +188,6 @@
           <a href="#about">About</a>
           <a href="#research">Research</a>
           <a href="#publications">Publications</a>
-          <a href="#projects">Projects</a>
           <a href="cv/index.html">CV</a>
           <a href="#contact">Contact</a>
           <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
@@ -139,7 +204,7 @@
             <h1>Anrui Wang</h1>
             <p class="hero-tagline">B.S. in Computer Science and Technology (AI Honors Program)</p>
             <p class="hero-affil">ShanghaiTech University</p>
-            <p class="prose">I study Computer Science and Technology in the AI Honors Program at ShanghaiTech University. My research interests include machine learning algorithms, AI agents, and their applications in biology, especially protein–protein interactions, virtual cell models, and synthetic lethality. I have one first-author paper under review at ICLR 2027, one co-authored paper under review at Nature Biotechnology, and two first-author manuscripts in preparation.</p>
+            <p class="prose">I study Computer Science and Technology at ShanghaiTech University. My research interests include machine learning, computational biology and bioinformatics, and LLM-based scientific agents. I have one first-author paper accepted at ICLR 2027, one co-authored paper under review at <em>Nature Biotechnology</em>, and two first-author manuscripts in preparation. I am currently seeking a Fall 2027 PhD position in Computer Science, Bioinformatics, or Biomedical Engineering.</p>
             <div class="hero-links">
               <a href="mailto:arwang@shanghaitech.edu.cn"><i class="fa-regular fa-envelope" aria-hidden="true"></i> arwang@shanghaitech.edu.cn</a>
               <a href="cv/index.html"><i class="fa-regular fa-file-lines" aria-hidden="true"></i> CV</a>
@@ -150,31 +215,17 @@
         </div>
       </header>
 
-      <section id="education">
-        <div class="container">
-          <h2 class="section-label">Education</h2>
-          <h3 class="pub-title">ShanghaiTech University · Shanghai, China</h3>
-          <p class="pub-meta">Sep 2023 – Jul 2027 (expected)</p>
-          <p class="prose">B.S. in Computer Science and Technology (AI Honors Program)</p>
-        </div>
-      </section>
-
       <section id="research">
         <div class="container">
           <h2 class="section-label">Research</h2>
           <article class="pub">
-            <a class="pub-thumb" href="assets/research/grasp-pi.png" aria-label="Open the GraSPPI schematic at full size">
-              <img src="assets/research/grasp-pi.png" alt="GraSPPI: unseen protein features form a motif graph prompt, with structural regularization to preserve PPI network topology." width="1448" height="1086" loading="lazy">
+            <a class="pub-thumb" href="assets/research/grasp-pi.svg" aria-label="Open the GraSPPI schematic at full size">
+              <img src="assets/research/grasp-pi.svg" alt="GraSPPI (Graph Structural Prompting for PPI): training topology compiles true motif graphs to supervise motif prompt tuning via graph loss, while BCE and structural loss train the pair predictor to preserve hubs and triangles." width="1024" height="664" loading="lazy">
             </a>
             <div class="pub-body">
-              <h3 class="pub-title">Deep Learning Framework for Inductive Protein–Protein Interaction (PPI) Prediction</h3>
+              <h3 class="pub-title">From Pairs to Networks: Motif Graph Prompt Tuning for Inductive Protein–Protein Interaction Prediction (ICLR 2027)</h3>
               <p class="pub-meta">Advisor: Prof. Xuming He (SIST, ShanghaiTech) · Dec 2025 – Sep 2026</p>
-              <ul class="pub-desc">
-                <li>Proposed GraSPPI, a motif graph prompt-tuning framework for inductive PPI prediction, to mitigate topological distortion in predicted PPI networks and incorporate network context for unseen proteins.</li>
-                <li>Designed a pair-level motif template based on triadic closure to infer shared interaction partners from proteins&#x27; intrinsic features and encode them as prompts for PPI prediction.</li>
-                <li>Incorporated network-level structural losses to jointly regularize predictions on sampled training subgraphs, preserving the structural properties of the underlying PPI network.</li>
-                <li>Evaluated GraSPPI on two leakage-free human PPI benchmarks (PRING across BFS/DFS/RW splits and Bernett): achieved the #1 average rank (1.87 vs. 3.00 for runner-up baseline) across 5 topology metrics over all 3 PRING splits against 7 baselines, the highest AUPRC (0.71) against 9 baselines on Bernett, and the highest complex-pathway recall (0.743) and GO consistency ratio (0.875) on PRING function tasks.</li>
-              </ul>
+              <p class="pub-desc">PPI predictors trained on individual pairs often assemble topologically distorted networks for unseen proteins. We introduce <strong>GraSPPI</strong>, a graph prompt-tuning framework that incorporates both local and global network topology into inductive protein–protein interaction (PPI) prediction. Specifically, it infers triadic-closure motifs in the PPI network from protein sequences as graph prompts and applies subgraph-level structural losses to preserve degree distributions, edge density, and local clustering. Across two leakage-free human PPI benchmarks (PRING and Bernett), GraSPPI achieves top network-topology fidelity and strong downstream functional performance.</p>
             </div>
           </article>
 
@@ -183,15 +234,9 @@
               <img src="assets/research/synthetic-lethality.png" alt="Cancer cell multi-omics feed a Virtual Cell model to predict gene essentiality and context-specific candidate synthetic-lethal pairs." width="1448" height="1086" loading="lazy">
             </a>
             <div class="pub-body">
-              <h3 class="pub-title">Context-Specific Synthetic-Lethality (SL) Prediction with Pretrained Virtual Cell Foundation Models</h3>
+              <h3 class="pub-title">Predicting Synthetic Lethality Across Unseen Cancer Cell Lines</h3>
               <p class="pub-meta">Advisors: Prof. Jie Zheng (SIST, ShanghaiTech) and Prof. Lichun Jiang (SIAIS, ShanghaiTech) · Nov 2025 – present</p>
-              <ul class="pub-desc">
-                <li>Develop a deep learning framework based on pretrained AI Virtual Cell foundation models to predict how gene essentiality varies across different cancer cell lines, using multi-omics data.</li>
-                <li>Extend the framework toward synthetic lethality (SL) discovery by using the predicted essentiality representations to predict context-specific SL partners in held-out cell lines.</li>
-                <li>Orchestrated a staged multi-agent pipeline (Claude Code with up to 4 parallel subagents per stage plus cross-model Codex review) to screen 2,261 candidate studies, retrieve supplements, and extract executable label rules; ran a deterministic Python builder to construct a patient-disjoint benchmark spanning 58 studies, 310 screens, and 77 single-cell-profiled cancer cell lines (44/17/16 train/val/test, 34,690 SL pairs).</li>
-                <li>Developed a two-stage deep learning model for context-specific SL prediction by integrating gene knowledge (text descriptions, protein embeddings, and PPI networks) with single-cell transcriptome representations from pretrained AI virtual-cell foundation models, pretraining Stage 1 on DepMap GeneEffect and training Stage 2 with a pairwise SL scoring head on SL labels.</li>
-                <li>Evaluated on 16 held-out test cell lines across five metrics (top-10% recall, recall at 10% FPR, AUROC, chance-corrected AUPRC, and cross-line ordering) against multiple published SL baselines: outperformed all baselines on the four ranking metrics (top-10% recall 0.514 vs. 0.395, recall@10% FPR 0.541 vs. 0.383, AUROC 0.789 vs. 0.665, chance-corrected AUPRC 0.314 vs. 0.240).</li>
-              </ul>
+              <p class="pub-desc">Generalizing synthetic lethality (SL) prediction to unseen cancer cell lines is challenging because gene dependencies vary across cellular contexts and screening negatives are noisy. We constructed a cell-line-disjoint SL benchmark spanning 52 studies, 504 genetic screens, and 113 human cell lines, and developed a two-stage model integrating gene, protein, PPI network, and virtual-cell representations pretrained on DepMap gene essentiality. Trained with an evidence-weighted loss to downweight uncertain negatives, our model outperforms 10 published baselines on held-out cell lines.</p>
             </div>
           </article>
 
@@ -202,11 +247,7 @@
             <div class="pub-body">
               <h3 class="pub-title">Deep Learning and Scientific Agent Framework for Membrane PPI Prediction</h3>
               <p class="pub-meta">Advisors: Prof. Xuming He (SIST, ShanghaiTech) and Prof. Wenqing Shui (iHuman Institute, ShanghaiTech) · Jun 2025 – present</p>
-              <ul class="pub-desc">
-                <li>Developed a deep learning model for endogenous transmembrane PPI prediction, contributing to training algorithm design, model architecture optimization, and performance benchmarking.</li>
-                <li>Built and Docker-deployed TMPNet, a dedicated interactive web resource that makes our tissue-wide transmembrane protein PPI atlas (4,271 proteins, 182,147 interactions) directly accessible to researchers via UniProt/gene-symbol subgraph search, evidence filtering, and linked 3D AlphaFold3 structures.</li>
-                <li>Designing a closed-loop LLM scientific agent framework that pairs a deep learning PPI model with biological evidence under sparse experimental feedback: across recursive self-improvement (RSI) rounds, the agent both upgrades the DL predictor (retraining weights and refining training recipes/architectures) and evolves its own harness (case memory, prompts, tools, and workflows, etc.) while guiding subsequent wet-lab batch selection.</li>
-              </ul>
+              <p class="pub-desc">Transmembrane proteins mediate central cellular signaling yet remain underrepresented in experimental interaction maps. We co-developed a deep learning model to predict tissue-wide endogenous transmembrane PPIs and built <strong>TMPNet</strong>, a Docker-deployed web platform providing searchable access to 182,147 interactions across 4,271 proteins with AlphaFold 3 structures. Building on this predictor, we are developing a closed-loop LLM scientific agent that integrates predictions with biological evidence to prioritize wet-lab validation and iteratively refine the model under sparse experimental feedback.</p>
             </div>
           </article>
         </div>
@@ -217,61 +258,33 @@
           <h2 class="section-label">Publications &amp; Manuscripts</h2>
           <article class="pub">
             <div class="pub-body">
-              <h3 class="pub-title">From Pairs to Networks: Motif Graph Prompt Tuning for Inductive Protein–Protein Interaction Prediction</h3>
-              <p class="pub-meta">Wang, A., He, X.</p>
-              <p class="pub-desc">Manuscript under review at the International Conference on Learning Representations (ICLR), 2027.</p>
+              <h3 class="pub-title"><a href="https://openreview.net/pdf?id=xwouX5l8pI">From Pairs to Networks: Motif Graph Prompt Tuning for Inductive Protein–Protein Interaction Prediction</a></h3>
+              <p class="pub-meta"><strong>Wang, A.</strong>, He, X.</p>
+              <p class="pub-desc">Accepted at the <em>International Conference on Learning Representations</em> <strong>(ICLR 2027)</strong>.</p>
             </div>
           </article>
 
           <article class="pub">
             <div class="pub-body">
               <h3 class="pub-title">Proteomics-Informed Prediction of a Tissue-Wide Endogenous Transmembrane Protein Interaction Network</h3>
-              <p class="pub-meta">Yang, L., Dang, T., Luo, H., Tan, Q., Li, A., Lang, X., Yang, X., Shi, S., Liu, X., Wang, A., et al.</p>
-              <p class="pub-desc">Manuscript under review at Nature Biotechnology.</p>
+              <p class="pub-meta">Yang, L., Dang, T., Luo, H., Tan, Q., Li, A., Lang, X., Yang, X., Shi, S., Liu, X., <strong>Wang, A.</strong>, et al.</p>
+              <p class="pub-desc">Manuscript under review at <em>Nature Biotechnology</em>.</p>
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub-body">
+              <h3 class="pub-title">Generalizable Synthetic Lethality Prediction Across Unseen Contexts</h3>
+              <p class="pub-meta"><strong>Wang, A.</strong>, Qi, Y., Feng, Y., Yang, J., Dai, J., Zheng, J., Jiang, L.</p>
+              <p class="pub-desc">Manuscript in preparation for <em>ISMB/ECCB 2027</em>.</p>
             </div>
           </article>
 
           <article class="pub">
             <div class="pub-body">
               <h3 class="pub-title">Closed-Loop LLM Scientific Agents for Protein–Protein Interaction Discovery under Sparse Experimental Feedback</h3>
-              <p class="pub-meta">Wang, A., Wang, C., He, X.</p>
+              <p class="pub-meta"><strong>Wang, A.</strong>, Wang, C., Li, A., He, X.</p>
               <p class="pub-desc">Manuscript in preparation.</p>
-            </div>
-          </article>
-
-          <article class="pub">
-            <div class="pub-body">
-              <h3 class="pub-title">Context-Specific Synthetic Lethality Prediction by Integrating Gene Knowledge and Virtual-Cell Representations</h3>
-              <p class="pub-meta">Wang, A., Qi, Y., Dai, J., Feng, Y., Yang, J., Zheng, J., Jiang, L.</p>
-              <p class="pub-desc">Manuscript in preparation.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="projects">
-        <div class="container">
-          <h2 class="section-label">Selected Projects</h2>
-          <article class="pub">
-            <div class="pub-body">
-              <h3 class="pub-title">CS290S: Official-Source RAG for ShanghaiTech/SIST QA</h3>
-              <p class="pub-meta">May 2026 – Jun 2026</p>
-              <ul class="pub-desc">
-                <li>Led a 3-member team by authoring the project roadmap, defining module milestones, and delegating frontend development and benchmark construction to two teammates while owning the core RAG pipeline and coordinating end-to-end ablations and failure analysis.</li>
-                <li>Optimized hybrid retrieval through BM25 + dense retrieval, reciprocal-rank fusion, source diversity constraints, and reranking; improved expected-source hit@5 from 0.74 to 0.89 on the controlled benchmark.</li>
-                <li>Integrated a self-hosted Qwen generator with evidence-aware context selection, numbered citations, answer validation, and abstention mechanisms; increased correct answers in manual review from 59/100 to 69/100 and reduced abstentions from 18/100 to 14/100.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="pub">
-            <div class="pub-body">
-              <h3 class="pub-title">CS181: Hybrid Logic-DQN Minesweeper Solver</h3>
-              <p class="pub-meta">Apr 2025 – Jun 2025</p>
-              <ul class="pub-desc">
-                <li>Designed a hierarchical solver combining rule-based logical deduction, exact enumeration and probabilistic sampling under uncertainty, and a DQN fallback (multi-channel tensor states, experience replay, target network).</li>
-                <li>Evaluated constraint-programming, probabilistic, pure-DQN, and hybrid policies in controlled benchmarks, achieving 80.90% (6×6) and 74.90% (9×9) win rates and outperforming all baselines.</li>
-              </ul>
             </div>
           </article>
         </div>
@@ -284,11 +297,7 @@
             <div class="pub-body">
               <h3 class="pub-title">Huida (Shanghai) Biotechnology Co., Ltd.</h3>
               <p class="pub-meta">AI Drug Data Retrieval Assistant R&amp;D Intern · Shanghai, China · Jul 2025 – Sep 2025</p>
-              <ul class="pub-desc">
-                <li>Built a data ingestion and knowledge-base pipeline for heterogeneous animal-study reports, covering schema parsing, section extraction, semantic chunking, deduplication, and canonical normalization of dose, tumor volume, body/organ weight, and timelines.</li>
-                <li>Implemented a traceable retrieval and reasoning pipeline combining LanceDB vector search, BM25 scoring, weighted fusion, metadata filtering, reranking, query decomposition, and section-level citation constraints.</li>
-                <li>Packaged the pipeline into a bilingual ToxiRAG assistant (Streamlit UI and CLI ingestion/evaluation tools) and validated retrieval/extraction reliability through benchmark evaluation and failure-case testing.</li>
-              </ul>
+              <p class="pub-desc">Built a data ingestion and traceable retrieval pipeline for heterogeneous animal-study reports, combining schema normalization, hybrid retrieval with reranking, query decomposition, and section-level citation constraints. Packaged the workflow into ToxiRAG, a bilingual research assistant with interactive and automated evaluation tools validated on benchmark reports.</p>
             </div>
           </article>
         </div>
@@ -301,7 +310,6 @@
             <div class="pub-body">
               <h3 class="pub-title">Creating a Moon Colony Using a Space Elevator System</h3>
               <p class="pub-meta">Mathematical Contest in Modeling (MCM, COMAP) · Honorable Mention · Top 31% of 32,213 teams worldwide · Feb 2026</p>
-              <p class="pub-desc">Formulated a time-dependent multi-commodity network-flow MILP in Pyomo for a 100M-ton, 100,000-person Moon colony and compared space-elevator, rocket, and hybrid architectures via 1,000-run Monte Carlo failure simulations.</p>
             </div>
           </article>
 
@@ -309,7 +317,19 @@
             <div class="pub-body">
               <h3 class="pub-title">NIPT Timing Optimization &amp; Fetal Abnormality Determination</h3>
               <p class="pub-meta">Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) · Second Prize · Top ~25%, Shanghai Division · Sep 2025</p>
-              <p class="pub-desc">Modeled Y-chromosome concentration with spline mixed-effects and Weibull/log-logistic AFT models to derive BMI-stratified NIPT testing windows, and evaluated calibrated Elastic-Net and XGBoost classifiers via patient-grouped cross-validation.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="teaching">
+        <div class="container">
+          <h2 class="section-label">Teaching Experience</h2>
+          <article class="pub">
+            <div class="pub-body">
+              <h3 class="pub-title">SI100B: Introduction to Information Science and Technology (Python Section)</h3>
+              <p class="pub-meta">Teaching Assistant · ShanghaiTech University · Mar – Jun 2026, Sep 2026 – present</p>
+              <p class="pub-desc">Designed programming assignments, assisted with instruction in introductory Python programming and debugging, and held office hours to provide individualized academic support and environment troubleshooting. Guided students through a text classification project, including PyTorch implementation and Jupyter Notebook usage.</p>
             </div>
           </article>
         </div>
@@ -318,7 +338,8 @@
       <section id="skills">
         <div class="container">
           <h2 class="section-label">Skills</h2>
-          <p class="prose">Python, PyTorch, Git, Linux; machine learning, deep learning; agentic development with coding agents (Claude Code, Codex), multi-agent orchestration, custom agent skills.</p>
+          <p class="prose"><strong>Programming &amp; Tools:</strong> Python, PyTorch, Git, Linux.</p>
+          <p class="prose"><strong>Machine Learning &amp; Agentic Systems:</strong> Machine learning, deep learning, multi-agent orchestration, custom agent skill design, and agent-assisted software engineering (Claude Code, Codex, Antigravity).</p>
         </div>
       </section>
 
