@@ -4,6 +4,13 @@ I study **Computer Science and Technology** at **ShanghaiTech University**. My r
 
 🔗 **Homepage:** https://ENNCELADUS.github.io · **CV:** [View online](https://ENNCELADUS.github.io/cv/)
 
+## Publications & Manuscripts
+
+- **Wang, A.**, He, X. **[“From Pairs to Networks: Motif Graph Prompt Tuning for Inductive Protein–Protein Interaction Prediction.”](https://openreview.net/pdf?id=xwouX5l8pI)** Accepted at the *International Conference on Learning Representations* **(ICLR 2027)**.
+- Yang, L., Dang, T., Luo, H., Tan, Q., Li, A., Lang, X., Yang, X., Shi, S., Liu, X., **Wang, A.**, et al. **“Proteomics-Informed Prediction of a Tissue-Wide Endogenous Transmembrane Protein Interaction Network.”** Manuscript under review at *Nature Biotechnology*.
+- **Wang, A.**, Qi, Y., Feng, Y., Yang, J., Dai, J., Zheng, J., Jiang, L. **“Generalizable Synthetic Lethality Prediction Across Unseen Contexts.”** Manuscript in preparation for *ISMB/ECCB 2027*.
+- **Wang, A.**, Wang, C., Li, A., He, X. **“Closed-Loop LLM Scientific Agents for Protein–Protein Interaction Discovery under Sparse Experimental Feedback.”** Manuscript in preparation.
+
 ## Research
 
 ### From Pairs to Networks: Motif Graph Prompt Tuning for Inductive Protein–Protein Interaction Prediction (ICLR 2027)
@@ -23,13 +30,6 @@ Generalizing synthetic lethality (SL) prediction to unseen cancer cell lines is 
 **Advisors:** Prof. Xuming He (SIST, ShanghaiTech) and Prof. Wenqing Shui (iHuman Institute, ShanghaiTech) · Jun 2025 – present
 
 Transmembrane proteins mediate central cellular signaling yet remain underrepresented in experimental interaction maps. We co-developed a deep learning model to predict tissue-wide endogenous transmembrane PPIs and built **TMPNet**, a Docker-deployed web platform providing searchable access to 182,147 interactions across 4,271 proteins with AlphaFold 3 structures. Building on this predictor, we are developing a closed-loop LLM scientific agent that integrates predictions with biological evidence to prioritize wet-lab validation and iteratively refine the model under sparse experimental feedback.
-
-## Publications & Manuscripts
-
-- **Wang, A.**, He, X. **[“From Pairs to Networks: Motif Graph Prompt Tuning for Inductive Protein–Protein Interaction Prediction.”](https://openreview.net/pdf?id=xwouX5l8pI)** Accepted at the *International Conference on Learning Representations* **(ICLR 2027)**.
-- Yang, L., Dang, T., Luo, H., Tan, Q., Li, A., Lang, X., Yang, X., Shi, S., Liu, X., **Wang, A.**, et al. **“Proteomics-Informed Prediction of a Tissue-Wide Endogenous Transmembrane Protein Interaction Network.”** Manuscript under review at *Nature Biotechnology*.
-- **Wang, A.**, Qi, Y., Feng, Y., Yang, J., Dai, J., Zheng, J., Jiang, L. **“Generalizable Synthetic Lethality Prediction Across Unseen Contexts.”** Manuscript in preparation for *ISMB/ECCB 2027*.
-- **Wang, A.**, Wang, C., Li, A., He, X. **“Closed-Loop LLM Scientific Agents for Protein–Protein Interaction Discovery under Sparse Experimental Feedback.”** Manuscript in preparation.
 
 ## Internship Experience
 
@@ -55,8 +55,6 @@ Top ~25%, Shanghai Division · Sep 2025
 
 Teaching Assistant · ShanghaiTech University · Mar – Jun 2026, Sep 2026 – present
 
-Designed programming assignments, assisted with instruction in introductory Python programming and debugging, and held office hours to provide individualized academic support and environment troubleshooting. Guided students through a text classification project, including PyTorch implementation and Jupyter Notebook usage.
-
 ## Skills
 
 - **Programming & Tools:** Python, PyTorch, Git, Linux.
@@ -71,7 +69,6 @@ Designed programming assignments, assisted with instruction in introductory Pyth
 ## Connect
 
 - Email: [arwang@shanghaitech.edu.cn](mailto:arwang@shanghaitech.edu.cn)
-- Homepage: https://ENNCELADUS.github.io
 - GitHub: [@ENNCELADUS](https://github.com/ENNCELADUS)
 
 <div align="center">
