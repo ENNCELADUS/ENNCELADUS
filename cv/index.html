@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anrui Wang — Curriculum Vitae</title>
+  <style>
+    @font-face { font-family:Termes; src:url("fonts/TeXGyreTermesX-Regular.woff"); ascent-override:80%; descent-override:20%; }
+    @font-face { font-family:Termes; font-weight:bold; src:url("fonts/TeXGyreTermesX-Bold.woff"); ascent-override:80%; descent-override:20%; }
+    @font-face { font-family:Termes; font-style:italic; src:url("fonts/TeXGyreTermesX-Italic.woff"); ascent-override:80%; descent-override:20%; }
+    @font-face { font-family:Bullet; src:url("fonts/texgyretermes-regular.woff"); ascent-override:80%; descent-override:20%; }
+    @font-face { font-family:CVMath; src:url("fonts/latinmodern-math.woff"); ascent-override:80%; descent-override:20%; }
+    body { text-size-adjust:100%; -webkit-text-size-adjust:100%; margin:0; background:#e9eaec; }
+    main { max-width:8.5in; margin:auto; container-type:inline-size; }
+    /* Each line scales with the width of the original Letter page. */
+    .page { position:relative; background:white; aspect-ratio:17/22; margin:16px 0; font:1.62788cqw/1 Termes,serif; text-rendering:geometricPrecision; }
+    .page > * { position:absolute; margin:0; white-space:pre; transform:translateY(-80%); }
+    h1 { font-size:2.813cqw; }
+    h2 { font-size:1.95346cqw; }
+    h2::after { content:""; position:absolute; left:0; top:calc(80% + .6837cqw); width:82.35294cqw; border-top:.065cqw solid; }
+    .bullet { font-family:Bullet; }
+    .math { font-family:CVMath; }
+    a { color:inherit; text-decoration:none; }
+    a:hover, a:focus-visible { text-decoration:underline; }
+    @page { size:letter; margin:0; }
+    @media print {
+      body { background:white; }
+      .page { margin:0; break-after:page; }
+      .page:last-child { break-after:auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="page" aria-label="Page 1">
+      <h1 style="word-spacing:0.00230cqw;top:8.31477%;left:8.82353%"><b>Anrui Wang</b></h1>
+      <span style="word-spacing:0.00191cqw;top:10.07588%;left:8.82353%"><a href="mailto:arwang@shanghaitech.edu.cn">arwang@shanghaitech.edu.cn </a>| <a href="tel:+8619921236481">+86 19921236481 </a>| <a href="https://ENNCELADUS.github.io">https://ENNCELADUS.github.io</a></span>
+      <h2 style="top:13.09482%;left:8.82353%"><b>EDUCATION</b></h2>
+      <span style="word-spacing:0.00235cqw;top:15.16843%;left:8.82353%"><b>ShanghaiTech University, Shanghai, China</b></span>
+      <span style="word-spacing:0.12188cqw;top:15.16843%;left:69.97143%">Sep. 2023–Jul. 2027 (Expected)</span>
+      <span class="bullet" aria-hidden="true" style="top:17.43270%;left:11.50948%">•</span>
+      <span style="word-spacing:0.00120cqw;top:17.43270%;left:12.89317%">B.S. in Computer Science and Technology (AI Honors Program)</span>
+      <span class="bullet" aria-hidden="true" style="top:19.31957%;left:11.50948%">•</span>
+      <span style="word-spacing:0.00176cqw;top:19.31957%;left:12.89317%">Overall GPA: 3.58/4.00</span>
+      <h2 style="word-spacing:-0.00131cqw;top:22.08699%;left:8.82353%"><b>RESEARCH EXPERIENCE</b></h2>
+      <span style="word-spacing:0.00166cqw;top:24.16060%;left:8.82353%"><b>Deep Learning Framework for Inductive Protein–Protein Interaction (PPI) Prediction (ICLR 2027)</b></span>
+      <span style="word-spacing:0.07365cqw;top:25.67020%;left:8.82353%"><i>Advisor: Prof. Xuming He (SIST, ShanghaiTech)</i></span>
+      <span style="word-spacing:0.18234cqw;top:25.67020%;left:76.79874%">Dec. 2025–Sep. 2026</span>
+      <span class="bullet" aria-hidden="true" style="top:27.93434%;left:11.50948%">•</span>
+      <span style="word-spacing:0.03658cqw;top:27.93434%;left:12.89317%">Proposed GraSPPI, a graph prompt-tuning framework that uses network topology during training to predict interactions</span>
+      <span style="word-spacing:0.00102cqw;top:29.44394%;left:12.89330%">for proteins absent from the training graph and reduce distortion in the resulting PPI networks.</span>
+      <span class="bullet" aria-hidden="true" style="top:31.33068%;left:11.50948%">•</span>
+      <span style="word-spacing:-0.05612cqw;top:31.33068%;left:12.89317%">Designed a pair-level motif template based on triadic closure. The template uses the amino acid sequences of two proteins</span>
+      <span style="word-spacing:0.00107cqw;top:32.84028%;left:12.89330%">to infer likely shared interaction partners and encodes them as prompts for PPI prediction.</span>
+      <span class="bullet" aria-hidden="true" style="top:34.72714%;left:11.50948%">•</span>
+      <span style="word-spacing:-0.01790cqw;top:34.72714%;left:12.89317%">Designed network-level structural losses to regularize predictions jointly on sampled training subgraphs, targeting distor-</span>
+      <span style="word-spacing:0.00122cqw;top:36.23661%;left:12.89330%">tions in edge density and local clustering caused by scoring candidate protein pairs independently.</span>
+      <span class="bullet" aria-hidden="true" style="top:38.12348%;left:11.50948%">•</span>
+      <span style="word-spacing:-0.04805cqw;top:38.12348%;left:12.89317%">Evaluated GraSPPI on two leakage-free human PPI benchmarks. It ranked first among eight methods across five topology</span>
+      <span style="word-spacing:0.08188cqw;top:39.63295%;left:12.89330%">metrics and three PRING splits (BFS, DFS, and RW) (mean rank 1.87 vs. 3.00 for the runner-up). On protein function</span>
+      <span style="word-spacing:-0.05009cqw;top:41.14242%;left:12.89330%">prediction tasks, it achieved the highest complex-pathway recall (0.743) and GO consistency ratio (0.875). On the Bernett</span>
+      <span style="word-spacing:0.00129cqw;top:42.65189%;left:12.89330%">benchmark, GraSPPI outperformed all nine baselines with an AUPRC of 0.71.</span>
+      <span style="word-spacing:0.00148cqw;top:44.91616%;left:8.82353%"><b>Predicting Synthetic Lethality Across Unseen Cancer Cell Lines</b></span>
+      <span style="word-spacing:0.05069cqw;top:46.42563%;left:8.82353%"><i>Advisors: Prof. Jie Zheng (SIST, ShanghaiTech) and Prof. Lichun Jiang (SIAIS, ShanghaiTech)</i></span>
+      <span style="word-spacing:0.18389cqw;top:46.42563%;left:78.72777%">Nov. 2025–Present</span>
+      <span class="bullet" aria-hidden="true" style="top:48.68990%;left:11.50948%">•</span>
+      <span style="word-spacing:-0.08473cqw;top:48.68990%;left:12.89317%">Built a benchmark for cell-line-specific synthetic lethality (SL) prediction with 7.2 million gene-pair measurements across</span>
+      <span style="word-spacing:0.04905cqw;top:50.19937%;left:12.89330%">504 genetic screens, 52 studies, and 113 human cell lines. Orchestrated Claude Code agents and cross-model review by</span>
+      <span style="word-spacing:0.13745cqw;top:51.70884%;left:12.89330%">Codex to screen 2,263 literature records, retrieve supplementary data, and extract each study’s rules for labeling gene</span>
+      <span style="word-spacing:0.01395cqw;top:53.21831%;left:12.89330%">pairs. Split the data by cell line to evaluate generalization to previously unseen cell lines.</span>
+      <span class="bullet" aria-hidden="true" style="top:55.10518%;left:11.50948%">•</span>
+      <span style="word-spacing:0.21470cqw;top:55.10518%;left:12.89317%">Developed a two-stage model combining gene function embeddings from OpenAI’s text-embedding-3-large, ESM C</span>
+      <span style="word-spacing:0.00034cqw;top:56.61477%;left:12.89330%">protein embeddings, STRING PPI network features, and Stack-Large cell embeddings. Pretrained the model on DepMap</span>
+      <span style="word-spacing:0.20714cqw;top:58.12424%;left:12.89330%">GeneEffect scores, then jointly optimized the representation module and SL prediction head. Designed an evidence-</span>
+      <span style="word-spacing:0.00152cqw;top:59.63371%;left:12.89330%">weighted loss that downweights uncertain negatives based on experimental screening scores.</span>
+      <span class="bullet" aria-hidden="true" style="top:61.52058%;left:11.50948%">•</span>
+      <span style="word-spacing:0.07833cqw;top:61.52058%;left:12.89317%">Our model outperformed 10 published baselines on all four classification metrics across held-out cell lines. Relative to</span>
+      <span style="word-spacing:-0.03463cqw;top:63.03005%;left:12.89330%">the best baseline for each metric, normalized AUPRC rose by 39.6% (0.335 vs. 0.240) and Recall@10% by 21.7% (0.544</span>
+      <span style="word-spacing:0.02677cqw;top:64.53952%;left:12.89330%">vs. 0.447). The model also achieved an AUROC of 0.806 and an NDCG@10% of 0.501.</span>
+      <span style="word-spacing:0.00152cqw;top:66.80379%;left:8.82353%"><b>Deep Learning and Scientific Agent Framework for Membrane PPI Prediction</b></span>
+      <span style="word-spacing:0.18278cqw;top:66.80379%;left:79.05823%">Jun. 2025–Present</span>
+      <span style="word-spacing:0.04669cqw;top:68.31326%;left:8.82353%"><i>Advisors: Prof. Xuming He (SIST, ShanghaiTech) and Prof. Wenqing Shui (iHuman Institute, ShanghaiTech)</i></span>
+      <span class="bullet" aria-hidden="true" style="top:70.57752%;left:11.50948%">•</span>
+      <span style="word-spacing:-0.13907cqw;top:70.57752%;left:12.89317%">Co-developed a deep learning model for predicting endogenous interactions between transmembrane proteins, contributing</span>
+      <span style="word-spacing:0.00180cqw;top:72.08699%;left:12.89330%">to training algorithm design, architecture optimization, and performance benchmarking.</span>
+      <span class="bullet" aria-hidden="true" style="top:73.97386%;left:11.50948%">•</span>
+      <span style="word-spacing:0.26849cqw;top:73.97386%;left:12.89317%">Built and deployed TMPNet with Docker, an interactive web platform for exploring a tissue-wide atlas of 182,147</span>
+      <span style="word-spacing:0.31754cqw;top:75.48333%;left:12.89330%">interactions among 4,271 transmembrane proteins.</span>
+      <span style="word-spacing:0.31674cqw;top:75.48333%;left:48.69517%">Implemented subgraph search by UniProt ID or gene symbol,</span>
+      <span style="word-spacing:0.00113cqw;top:76.99280%;left:12.89330%">evidence filtering, and access to structures predicted by AlphaFold 3.</span>
+      <span class="bullet" aria-hidden="true" style="top:78.87967%;left:11.50948%">•</span>
+      <span style="word-spacing:0.30656cqw;top:78.87967%;left:12.89317%">Currently developing a closed-loop scientific agent powered by a large language model to propose PPI candidates</span>
+      <span style="word-spacing:0.31999cqw;top:80.38927%;left:12.89330%">for experimental validation. The proposed framework combines PPI predictions with biological evidence and uses</span>
+      <span style="word-spacing:0.00122cqw;top:81.89874%;left:12.89330%">experimental feedback to refine the predictor and guide subsequent rounds of candidate selection.</span>
+      <span style="top:96.95556%;left:49.59297%">1</span>
+    </section>
+    <section class="page" aria-label="Page 2">
+      <h2 style="word-spacing:-0.00026cqw;top:8.07614%;left:8.82353%"><b>PUBLICATIONS &amp; MANUSCRIPTS</b></h2>
+      <span class="bullet" aria-hidden="true" style="top:10.14975%;left:11.50948%">•</span>
+      <span style="word-spacing:0.29304cqw;top:10.14975%;left:12.89317%"><b>Wang, A.</b></span>
+      <span style="word-spacing:0.27265cqw;top:10.14975%;left:19.62769%">, He, X. <a href="https://openreview.net/pdf?id=xwouX5l8pI">“From Pairs to Networks: Motif Graph Prompt Tuning for Inductive Protein–Protein Interaction</a></span>
+      <span style="word-spacing:0.06141cqw;top:11.65922%;left:12.89330%"><a href="https://openreview.net/pdf?id=xwouX5l8pI">Prediction.” </a>Accepted at the</span>
+      <span style="word-spacing:0.00228cqw;top:11.65922%;left:31.78643%"><i>International Conference on Learning Representations</i></span>
+      <span style="word-spacing:0.00070cqw;top:11.65922%;left:67.85853%"><b>(ICLR 2027)</b></span>
+      <span style="top:11.65922%;left:76.67510%">.</span>
+      <span class="bullet" aria-hidden="true" style="top:13.54609%;left:11.50948%">•</span>
+      <span style="word-spacing:0.00161cqw;top:13.54609%;left:12.89317%">Yang, L., Dang, T., Luo, H., Tan, Q., Li, A., Lang, X., Yang, X., Shi, S., Liu, X.,</span>
+      <span style="word-spacing:0.00327cqw;top:13.54609%;left:65.54681%"><b>Wang, A.</b></span>
+      <span style="word-spacing:0.06250cqw;top:13.54609%;left:71.99158%">, et al. “Proteomics-Informed</span>
+      <span style="word-spacing:0.23416cqw;top:15.05556%;left:12.89330%">Prediction of a Tissue-Wide Endogenous Transmembrane Protein Interaction Network.” Manuscript under review at</span>
+      <span style="word-spacing:0.00188cqw;top:16.56515%;left:12.89330%"><i>Nature Biotechnology</i></span>
+      <span style="top:16.56515%;left:27.04768%">.</span>
+      <span class="bullet" aria-hidden="true" style="top:18.45202%;left:11.50948%">•</span>
+      <span style="word-spacing:0.09443cqw;top:18.45202%;left:12.89317%"><b>Wang, A.</b></span>
+      <span style="word-spacing:0.08832cqw;top:18.45202%;left:19.42909%">, Qi, Y., Feng, Y., Yang, J., Dai, J., Zheng, J., Jiang, L. “Generalizable Synthetic Lethality Prediction Across</span>
+      <span style="word-spacing:0.03756cqw;top:19.96149%;left:12.89330%">Unseen Contexts.” Manuscript in preparation for</span>
+      <span style="word-spacing:0.00171cqw;top:19.96149%;left:45.17082%"><i>ISMB/ECCB 2027</i></span>
+      <span style="top:19.96149%;left:57.15362%">.</span>
+      <span class="bullet" aria-hidden="true" style="top:21.84836%;left:11.50948%">•</span>
+      <span style="word-spacing:-0.06673cqw;top:21.84836%;left:12.89317%"><b>Wang, A.</b></span>
+      <span style="word-spacing:-0.07655cqw;top:21.84836%;left:19.26793%">, Wang, C., Li, A., He, X. “Closed-Loop LLM Scientific Agents for Protein–Protein Interaction Discovery under</span>
+      <span style="word-spacing:0.03781cqw;top:23.35783%;left:12.89330%">Sparse Experimental Feedback.” Manuscript in preparation.</span>
+      <h2 style="word-spacing:-0.00103cqw;top:26.12525%;left:8.82353%"><b>SELECTED PROJECTS</b></h2>
+      <span style="word-spacing:0.02763cqw;top:28.19886%;left:8.82353%"><b>CS290S Course Project: Official-Source RAG for ShanghaiTech/SIST QA</b></span>
+      <span style="word-spacing:0.09121cqw;top:28.19886%;left:77.25292%">May 2026–Jun. 2026</span>
+      <span class="bullet" aria-hidden="true" style="top:30.46313%;left:11.50948%">•</span>
+      <span style="word-spacing:0.18782cqw;top:30.46313%;left:12.89317%">Led a team of three, built the core RAG pipeline, and assigned frontend and benchmark development to teammates.</span>
+      <span style="word-spacing:0.00142cqw;top:31.97260%;left:12.89330%">Planned project milestones and coordinated end-to-end ablations and analysis of retrieval and generation errors.</span>
+      <span class="bullet" aria-hidden="true" style="top:33.85947%;left:11.50948%">•</span>
+      <span style="word-spacing:0.04753cqw;top:33.85947%;left:12.89317%">Combined BM25 and dense retrieval with reciprocal rank fusion, source diversity constraints, and reranking. Evaluated</span>
+      <span style="word-spacing:0.00119cqw;top:35.36894%;left:12.89330%">the pipeline and improved expected-source hit@5 from 0.74 to 0.89 on the controlled retrieval benchmark.</span>
+      <span class="bullet" aria-hidden="true" style="top:37.25581%;left:11.50948%">•</span>
+      <span style="word-spacing:0.05368cqw;top:37.25581%;left:12.89317%">Integrated a self-hosted Qwen model with evidence selection, numbered citations, answer validation, and abstention. In</span>
+      <span style="word-spacing:0.00099cqw;top:38.76528%;left:12.89330%">100 manually reviewed cases, correct answers rose from 59 to 69 and abstentions fell from 18 to 14.</span>
+      <span style="word-spacing:0.03184cqw;top:41.02955%;left:8.82353%"><b>CS181 Course Project: Hybrid Logic-DQN Minesweeper Solver</b></span>
+      <span style="word-spacing:0.18174cqw;top:41.02955%;left:77.15036%">Apr. 2025–Jun. 2025</span>
+      <span class="bullet" aria-hidden="true" style="top:43.29381%;left:11.50948%">•</span>
+      <span style="word-spacing:0.24544cqw;top:43.29381%;left:12.89317%">Designed a solver combining logical deduction, exact enumeration, and probabilistic sampling with a fallback deep</span>
+      <span style="word-spacing:0.00134cqw;top:44.80328%;left:12.89330%">Q-network (DQN) trained with multichannel representations of board states, experience replay, and a target network.</span>
+      <span class="bullet" aria-hidden="true" style="top:46.69015%;left:11.50948%">•</span>
+      <span style="word-spacing:-0.08021cqw;top:46.69015%;left:12.89317%">Compared the hybrid Minesweeper solver with constraint programming, probabilistic, and DQN baselines in benchmarks.</span>
+      <span style="word-spacing:0.00105cqw;top:48.19962%;left:12.89330%">It outperformed all three, winning 80.90% of games on 6</span>
+      <span class="math" style="top:48.19962%;left:49.97957%">×</span>
+      <span style="word-spacing:0.00078cqw;top:48.19962%;left:51.24573%">6 boards and 74.90% on 9</span>
+      <span class="math" style="top:48.19962%;left:68.24564%">×</span>
+      <span style="word-spacing:0.00119cqw;top:48.19962%;left:69.51180%">9 boards.</span>
+      <h2 style="word-spacing:-0.00099cqw;top:50.96705%;left:8.82353%"><b>INTERNSHIP EXPERIENCE</b></h2>
+      <span style="word-spacing:0.00157cqw;top:53.04066%;left:8.82353%"><b>Huida (Shanghai) Biotechnology Co., Ltd.</b></span>
+      <span style="word-spacing:0.18176cqw;top:53.04066%;left:77.51989%">Jul. 2025–Sep. 2025</span>
+      <span style="word-spacing:0.00119cqw;top:54.55013%;left:8.82353%">AI Drug Data Retrieval Assistant R&amp;D Intern | Shanghai, China</span>
+      <span class="bullet" aria-hidden="true" style="top:56.81439%;left:11.50948%">•</span>
+      <span style="word-spacing:0.19525cqw;top:56.81439%;left:12.89317%">Built a pipeline to parse animal study reports, extract sections, split text into semantic units, and remove duplicates.</span>
+      <span style="word-spacing:0.00124cqw;top:58.32386%;left:12.89330%">Standardized dose, tumor volume, body and organ weights, and timelines across reports with different schemas.</span>
+      <span class="bullet" aria-hidden="true" style="top:60.21073%;left:11.50948%">•</span>
+      <span style="word-spacing:-0.07612cqw;top:60.21073%;left:12.89317%">Combined LanceDB vector search and BM25 with weighted fusion, metadata filters, reranking, and query decomposition.</span>
+      <span style="word-spacing:0.00128cqw;top:61.72020%;left:12.89330%">Added section-level citation constraints to identify the report section supporting each answer.</span>
+      <span class="bullet" aria-hidden="true" style="top:63.60707%;left:11.50948%">•</span>
+      <span style="word-spacing:-0.07642cqw;top:63.60707%;left:12.89317%">Built a bilingual ToxiRAG assistant with a Streamlit interface and command-line tools for ingestion and evaluation. Tested</span>
+      <span style="word-spacing:0.00143cqw;top:65.11667%;left:12.89330%">retrieval and extraction against benchmark reports and investigated individual retrieval and extraction errors.</span>
+      <h2 style="word-spacing:0.00011cqw;top:67.88396%;left:8.82353%"><b>AWARDS &amp; COMPETITIONS</b></h2>
+      <span style="word-spacing:0.00162cqw;top:69.95770%;left:8.82353%"><b>Mathematical Contest in Modeling (MCM, COMAP) | Honorable Mention</b></span>
+      <span style="word-spacing:0.18178cqw;top:69.95770%;left:84.51650%">Feb. 2026</span>
+      <span style="word-spacing:0.00107cqw;top:71.46717%;left:8.82353%">Problem B: Creating a Moon Colony Using a Space Elevator System (Top 31% of 32,213 teams worldwide)</span>
+      <span style="word-spacing:0.00170cqw;top:73.35404%;left:8.82353%"><b>Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) | Second Prize</b></span>
+      <span style="word-spacing:0.18177cqw;top:73.35404%;left:84.48394%">Sep. 2025</span>
+      <span style="word-spacing:0.00133cqw;top:74.86351%;left:8.82353%">Problem C: NIPT Timing Optimization &amp; Fetal Abnormality Determination (Top</span>
+      <span class="math" style="top:74.86351%;left:62.18367%">∼</span>
+      <span style="word-spacing:0.00190cqw;top:74.86351%;left:63.44983%">25%, Shanghai Division)</span>
+      <h2 style="top:77.63093%;left:8.82353%"><b>TEACHING EXPERIENCE</b></h2>
+      <span style="word-spacing:0.00235cqw;top:79.70455%;left:8.82353%"><b>ShanghaiTech University, Shanghai, China</b></span>
+      <span style="word-spacing:0.12185cqw;top:79.70455%;left:67.70054%">Mar.–Jun. 2026, Sep. 2026–Present</span>
+      <span style="word-spacing:0.00155cqw;top:81.21414%;left:8.82353%"><i>Teaching Assistant, SI100B: Introduction to Information Science and Technology (Python Section)</i></span>
+      <span class="bullet" aria-hidden="true" style="top:83.10091%;left:11.50948%">•</span>
+      <span style="word-spacing:0.00185cqw;top:83.10091%;left:12.89317%">Designed programming assignments and taught introductory Python programming and debugging techniques.</span>
+      <span class="bullet" aria-hidden="true" style="top:84.61038%;left:11.50948%">•</span>
+      <span style="word-spacing:0.00133cqw;top:84.61038%;left:12.89317%">Held office hours to answer questions about Python concepts and provide individualized guidance.</span>
+      <span class="bullet" aria-hidden="true" style="top:86.11985%;left:11.50948%">•</span>
+      <span style="word-spacing:0.00127cqw;top:86.11985%;left:12.89317%">Guided students through a text classification project and demonstrated how to use PyTorch in Jupyter Notebook.</span>
+      <span class="bullet" aria-hidden="true" style="top:87.62932%;left:11.50948%">•</span>
+      <span style="word-spacing:0.00151cqw;top:87.62932%;left:12.89317%">Helped students set up Python environments and troubleshoot package installation and configuration issues.</span>
+      <h2 style="top:90.39674%;left:8.82353%"><b>SKILLS</b></h2>
+      <span style="top:92.47035%;left:8.82353%">Python, PyTorch, Git, Linux; machine learning and deep learning; software development with Claude Code and Codex,</span>
+      <span style="top:93.97982%;left:8.82353%">coordination of multiple coding agents, and development of custom agent skills.</span>
+      <span style="top:96.95556%;left:49.59297%">2</span>
+    </section>
+  </main>
+</body>
+</html>

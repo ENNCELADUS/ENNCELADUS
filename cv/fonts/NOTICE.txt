@@ -1,0 +1,10 @@
+These WOFF files contain subsets for this CV. The original fonts are available from TeX Live.
+
+TeX Gyre TermesX (regular, bold and italic) by Michael Sharpe, based on TeX Gyre Termes.
+https://ctan.org/pkg/newtx
+LaTeX Project Public License, https://www.latex-project.org/lppl/lppl-1-3c/
+
+TeX Gyre Termes (bullet) and Latin Modern Math (math signs) by the GUST font team.
+https://ctan.org/pkg/tex-gyre
+https://ctan.org/pkg/lm-math
+See GUST-FONT-LICENSE.txt and the copyright records in each font.

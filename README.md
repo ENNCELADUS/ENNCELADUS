@@ -2,7 +2,7 @@
 
 I study **Computer Science and Technology (AI Honors Program)** at **ShanghaiTech University**. My research applies machine learning to biology, with a focus on protein interaction networks, virtual cell models, context-specific synthetic lethality, and scientific agents.
 
-🔗 **Homepage:** https://ENNCELADUS.github.io · **CV:** [Download](cv/cv.pdf)
+🔗 **Homepage:** https://ENNCELADUS.github.io · **CV:** [View online](https://ENNCELADUS.github.io/cv/)
 
 ## Education
 
