@@ -1,6 +1,6 @@
 # Hi, I'm Anrui Wang 👋
 
-I study **Computer Science and Technology** at **ShanghaiTech University**. My research interests include machine learning, computational biology and bioinformatics, and LLM-based scientific agents. I am currently seeking a Fall 2027 PhD position in Computer Science, Bioinformatics, or Biomedical Engineering.
+I study **Computer Science and Technology** at **ShanghaiTech University**. My research interests include machine learning, AI for biology, and bioinformatics. I am currently seeking a Fall 2027 PhD position in Computer Science, Bioinformatics, or Biomedical Engineering.
 
 🔗 **Homepage:** https://ENNCELADUS.github.io · **CV:** [View online](https://ENNCELADUS.github.io/cv/)
 
@@ -41,13 +41,13 @@ Built a data ingestion and traceable retrieval pipeline for heterogeneous animal
 
 ## Awards & Competitions
 
-### Creating a Moon Colony Using a Space Elevator System
+### Mathematical Contest in Modeling (MCM, COMAP) — Honorable Mention
 
-**Mathematical Contest in Modeling (MCM, COMAP) · Honorable Mention · Top 31% of 32,213 teams worldwide · Feb 2026**
+Top 31% of 32,213 teams worldwide · Feb 2026
 
-### NIPT Timing Optimization & Fetal Abnormality Determination
+### Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) — Second Prize
 
-**Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) · Second Prize · Top ~25%, Shanghai Division · Sep 2025**
+Top ~25%, Shanghai Division · Sep 2025
 
 ## Teaching Experience
 

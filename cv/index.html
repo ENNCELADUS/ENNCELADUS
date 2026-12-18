@@ -22,15 +22,47 @@
     .math { font-family:CVMath; }
     a { color:inherit; text-decoration:none; }
     a:hover, a:focus-visible { text-decoration:underline; }
+    .cv-bar {
+      position:sticky; top:0; z-index:10;
+      background:rgba(255, 255, 255, .94); backdrop-filter:blur(8px);
+      border-bottom:1px solid #d8dde2;
+      font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .cv-bar-inner {
+      max-width:8.5in; margin:0 auto; padding:10px 16px; box-sizing:border-box;
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+    }
+    .cv-back { font-size:14px; color:#59636e; display:inline-flex; align-items:center; gap:6px; }
+    .cv-back:hover { color:#17649b; }
+    .cv-download {
+      display:inline-flex; align-items:center; gap:7px;
+      padding:7px 14px; border-radius:6px;
+      background:#17649b; color:#ffffff; font-size:14px; font-weight:600;
+      transition:background-color .15s ease;
+    }
+    .cv-download:hover, .cv-download:focus-visible { background:#10476f; text-decoration:none; }
+    .cv-download:focus-visible, .cv-back:focus-visible { outline:2px solid #17649b; outline-offset:3px; }
     @page { size:letter; margin:0; }
     @media print {
       body { background:white; }
+      .cv-bar { display:none; }
       .page { margin:0; break-after:page; }
       .page:last-child { break-after:auto; }
     }
   </style>
 </head>
 <body>
+  <nav class="cv-bar" aria-label="CV actions">
+    <div class="cv-bar-inner">
+      <a class="cv-back" href="../index.html">← Back to homepage</a>
+      <a class="cv-download" href="cv.pdf" download="Anrui_Wang_CV.pdf">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11"/>
+        </svg>
+        Download PDF
+      </a>
+    </div>
+  </nav>
   <main>
     <section class="page" aria-label="Page 1">
       <h1 style="word-spacing:0.00230cqw;top:8.31477%;left:8.82353%"><b>Anrui Wang</b></h1>
@@ -43,7 +75,7 @@
       <span class="bullet" aria-hidden="true" style="top:19.31957%;left:11.50948%">•</span>
       <span style="word-spacing:0.00176cqw;top:19.31957%;left:12.89317%">Overall GPA: 3.58/4.00</span>
       <h2 style="word-spacing:-0.00131cqw;top:22.08699%;left:8.82353%"><b>RESEARCH EXPERIENCE</b></h2>
-      <span style="word-spacing:0.00166cqw;top:24.16060%;left:8.82353%"><b>Deep Learning Framework for Inductive Protein–Protein Interaction (PPI) Prediction (ICLR 2027)</b></span>
+      <span style="word-spacing:0.00166cqw;top:24.16060%;left:8.82353%"><b>Deep Learning Framework for Inductive Protein–Protein Interaction (PPI) Prediction</b></span>
       <span style="word-spacing:0.07365cqw;top:25.67020%;left:8.82353%"><i>Advisor: Prof. Xuming He (SIST, ShanghaiTech)</i></span>
       <span style="word-spacing:0.18234cqw;top:25.67020%;left:76.79874%">Dec. 2025–Sep. 2026</span>
       <span class="bullet" aria-hidden="true" style="top:27.93434%;left:11.50948%">•</span>
