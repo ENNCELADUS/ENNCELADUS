@@ -1,0 +1,42 @@
+name: Deploy Homepage to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "index.html"
+      - "cv/**"
+      - "assets/**"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Assemble static site
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -r cv assets _site/
+          find _site -name ".DS_Store" -delete
+          touch _site/.nojekyll
+
+      - name: Deploy to ENNCELADUS.github.io
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          deploy_key: ${{ secrets.PAGES_DEPLOY_KEY }}
+          external_repository: ENNCELADUS/ENNCELADUS.github.io
+          publish_branch: main
+          publish_dir: ./_site
+          user_name: github-actions[bot]
+          user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          full_commit_message: "Deploy homepage from ENNCELADUS/ENNCELADUS@${{ github.sha }}"
