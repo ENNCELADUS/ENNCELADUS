@@ -149,6 +149,93 @@
       .pub-thumb:hover::after, .pub-thumb:focus-visible::after { opacity:1; }
       .pub-thumb img { display:block; width:100%; height:auto; border-radius:4px; }
 
+      /* Full-size figure viewer with return-to-homepage action bar. */
+      body:has(.figure-modal[open]) { overflow:hidden; }
+      .figure-modal {
+        margin:auto;
+        padding:0;
+        width:min(1160px, calc(100vw - 32px));
+        max-width:none;
+        max-height:calc(100dvh - 32px);
+        border:1px solid var(--border);
+        border-radius:12px;
+        background:var(--bg);
+        color:var(--text);
+        box-shadow:0 24px 64px rgba(15, 23, 42, .32);
+        overflow:hidden;
+      }
+      .figure-modal[open] { display:flex; flex-direction:column; }
+      .figure-modal::backdrop {
+        background:rgba(15, 23, 42, .72);
+        backdrop-filter:blur(4px);
+      }
+      .figure-bar {
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap:16px;
+        padding:12px 18px;
+        background:var(--surface);
+        border-bottom:1px solid var(--border);
+        flex-shrink:0;
+      }
+      .figure-back {
+        display:inline-flex;
+        align-items:center;
+        gap:7px;
+        padding:7px 14px;
+        border:1px solid var(--border);
+        border-radius:6px;
+        background:var(--bg);
+        color:var(--text);
+        font:600 .9rem/1 var(--sans);
+        cursor:pointer;
+        white-space:nowrap;
+        transition:border-color .15s ease, color .15s ease, background-color .15s ease;
+      }
+      .figure-back:hover, .figure-back:focus-visible {
+        border-color:var(--accent);
+        color:var(--accent);
+      }
+      .figure-caption {
+        margin:0;
+        font-size:.92rem;
+        font-weight:600;
+        color:var(--muted);
+        overflow:hidden;
+        text-overflow:ellipsis;
+        white-space:nowrap;
+        min-width:0;
+      }
+      .figure-open {
+        display:inline-flex;
+        align-items:center;
+        gap:5px;
+        font-size:.88rem;
+        font-weight:500;
+        color:var(--muted);
+        white-space:nowrap;
+        flex-shrink:0;
+      }
+      .figure-open:hover { color:var(--accent); }
+      .figure-stage {
+        flex:1;
+        min-height:0;
+        overflow:auto;
+        padding:20px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        background:#ffffff;
+      }
+      .figure-stage img {
+        display:block;
+        max-width:100%;
+        max-height:calc(100dvh - 140px);
+        width:auto;
+        height:auto;
+      }
+
       .footer { background:var(--surface); border-top:1px solid var(--border); padding:24px 0; margin-top:32px; }
       .footer .container { display:flex; justify-content:space-between; align-items:center; }
       .footer span { color:var(--muted); font-size:.85rem; }
@@ -176,10 +263,14 @@
         .hero-links { gap:8px 16px; }
         section { padding:22px 0; }
         .pub-thumb { padding:8px; border-radius:8px; }
+        .figure-modal { width:calc(100vw - 16px); max-height:calc(100dvh - 16px); border-radius:10px; }
+        .figure-bar { flex-wrap:wrap; padding:10px 12px; gap:8px 12px; }
+        .figure-caption { order:3; width:100%; white-space:normal; font-size:.85rem; }
+        .figure-stage { padding:12px; }
       }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior:auto; }
-        .pub-thumb, .pub-thumb::after { transition:none; }
+        .pub-thumb, .pub-thumb::after, .figure-back { transition:none; }
         .pub-thumb:hover, .pub-thumb:focus-visible { transform:none; }
       }
     </style>
@@ -362,6 +453,17 @@
       </div>
     </footer>
 
+    <dialog class="figure-modal" id="figureModal" aria-labelledby="figureModalTitle">
+      <div class="figure-bar">
+        <button type="button" class="figure-back" id="figureBack">← Return to homepage</button>
+        <p class="figure-caption" id="figureModalTitle"></p>
+        <a class="figure-open" id="figureOpen" href="#" target="_blank" rel="noopener">Open file ↗</a>
+      </div>
+      <div class="figure-stage">
+        <img id="figureModalImg" alt="">
+      </div>
+    </dialog>
+
     <script>
       // Theme toggle
       (function () {
@@ -378,6 +480,48 @@
           document.documentElement.setAttribute('data-theme', next);
           try { localStorage.setItem('theme', next); } catch (e) {}
           sync();
+        });
+      })();
+
+      // Full-size research figure viewer
+      (function () {
+        var modal = document.getElementById('figureModal');
+        if (!modal || typeof modal.showModal !== 'function') return;
+        var modalImg = document.getElementById('figureModalImg');
+        var modalTitle = document.getElementById('figureModalTitle');
+        var openLink = document.getElementById('figureOpen');
+        var backBtn = document.getElementById('figureBack');
+        var lastTrigger = null;
+
+        document.querySelectorAll('.pub-thumb').forEach(function (link) {
+          link.addEventListener('click', function (e) {
+            if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+            var img = link.querySelector('img');
+            var href = link.getAttribute('href');
+            if (!href) return;
+            e.preventDefault();
+            lastTrigger = link;
+            modalImg.src = href;
+            modalImg.alt = img ? img.alt : '';
+            openLink.href = href;
+            var pub = link.closest('.pub');
+            var title = pub ? pub.querySelector('.pub-title') : null;
+            modalTitle.textContent = title ? title.textContent.trim() : '';
+            modal.showModal();
+            backBtn.focus();
+          });
+        });
+
+        backBtn.addEventListener('click', function () { modal.close(); });
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) modal.close();
+        });
+        modal.addEventListener('close', function () {
+          modalImg.removeAttribute('src');
+          if (lastTrigger) {
+            lastTrigger.focus();
+            lastTrigger = null;
+          }
         });
       })();
     </script>
