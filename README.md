@@ -2,7 +2,7 @@
 
 I study **Computer Science and Technology** at **ShanghaiTech University**, with research interests in **AI for science and engineering, machine learning, and bioinformatics**. I am currently seeking a **Fall 2027 PhD position** in these or related interdisciplinary areas.
 
-#### Selected Code & Research
+#### Selected Research & Projects
 
 - **[GraSPPI](https://github.com/ENNCELADUS/GraSPPI)** (*ICLR 2027*, [paper](https://openreview.net/pdf?id=xwouX5l8pI)) — Motif graph prompt tuning for inductive protein–protein interaction prediction.
 - **[generalizable-sl-prediction](https://github.com/ENNCELADUS/generalizable-sl-prediction)** — Context-specific synthetic lethality prediction across unseen cancer cell lines.
