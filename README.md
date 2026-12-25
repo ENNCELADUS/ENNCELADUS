@@ -1,6 +1,6 @@
 # Hi, I'm Anrui Wang 👋
 
-I study **Computer Science and Technology** at **ShanghaiTech University**. My research interests include machine learning, AI for biology, and bioinformatics. I am currently seeking a Fall 2027 PhD position in Computer Science, Bioinformatics, or Biomedical Engineering.
+I study **Computer Science and Technology** at **ShanghaiTech University**. My research interests include AI for science, machine learning, and bioinformatics. I am currently seeking a Fall 2027 PhD position focused on AI for science and engineering, machine learning, or bioinformatics.
 
 🔗 **Homepage:** https://ENNCELADUS.github.io · **CV:** [View online](https://ENNCELADUS.github.io/cv/)
 
