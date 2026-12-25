@@ -1,6 +1,6 @@
 ### Hi, I'm Anrui Wang 👋
 
-I study **Computer Science and Technology** at **ShanghaiTech University**. My research interests include **AI for science, machine learning, and bioinformatics**. I am currently seeking a **Fall 2027 PhD position** focused on AI for science and engineering, machine learning, or bioinformatics.
+I study **Computer Science and Technology** at **ShanghaiTech University**, with research interests in **AI for science and engineering, machine learning, and bioinformatics**. I am currently seeking a **Fall 2027 PhD position** in these or related interdisciplinary areas.
 
 #### Selected Code & Research
 
