@@ -2,6 +2,8 @@
 .superpowers/
 docs/
 graphify-out/
+.agents/
+.claude/
 
 # LaTeX build artifacts
 *.aux

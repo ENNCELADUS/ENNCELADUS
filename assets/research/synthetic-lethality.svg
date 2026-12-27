@@ -1,0 +1,1190 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 832" width="1248" height="832">
+  <defs>
+    <linearGradient id="background-zones-train-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2f5fc" />
+      <stop offset="100%" stop-color="#eff4f9" />
+    </linearGradient>
+    <linearGradient id="background-zones-test-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fdf5ea" />
+      <stop offset="100%" stop-color="#fef6eb" />
+    </linearGradient>
+    <linearGradient id="training-header-pill-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#254a72" />
+      <stop offset="100%" stop-color="#1d3d5c" />
+    </linearGradient>
+    <linearGradient id="testing-header-pill-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b94840" />
+      <stop offset="100%" stop-color="#a63a33" />
+    </linearGradient>
+    <path id="cell-train-coral-membrane" d="M 144.53,242.38 C 144.18,245.21 145.88,248.42 145.38,251.09 C 145.09,252.67 143.25,253.80 142.15,255.14 C 140.97,256.57 139.43,257.79 138.57,259.41 C 137.08,262.19 137.15,266.34 135.10,268.33 C 133.31,270.07 129.43,269.25 127.06,270.58 C 124.22,272.17 122.37,276.14 119.48,277.10 C 116.94,277.95 113.64,275.94 110.76,276.02 C 108.51,276.09 106.33,277.37 104.07,277.56 C 101.56,277.76 98.74,278.06 96.44,277.19 C 93.52,276.09 91.35,272.89 88.42,271.66 C 85.23,270.32 80.42,271.47 78.07,269.50 C 75.89,267.68 76.52,262.93 74.82,260.26 C 73.43,258.08 69.93,257.16 68.80,254.96 C 67.78,252.99 69.00,250.03 68.36,247.76 C 67.64,245.21 64.71,242.97 64.72,240.51 C 64.72,237.61 67.88,234.75 68.40,231.69 C 68.96,228.36 66.76,224.21 67.95,221.34 C 69.05,218.67 73.34,217.55 75.27,215.08 C 76.88,213.02 76.70,209.29 78.58,207.74 C 80.64,206.04 84.63,206.80 87.08,205.34 C 89.76,203.75 91.33,199.93 93.97,198.58 C 95.59,197.75 97.94,198.51 99.87,198.82 C 101.99,199.15 104.02,200.36 106.13,200.51 C 108.15,200.64 110.20,199.77 112.26,199.65 C 114.63,199.51 117.40,198.81 119.42,199.74 C 122.06,200.96 123.73,204.43 126.26,206.12 C 127.62,207.03 129.50,206.98 131.07,207.54 C 132.98,208.22 135.62,208.38 136.69,209.84 C 138.18,211.85 137.57,215.52 138.77,217.94 C 139.69,219.79 142.17,220.85 143.07,222.66 C 143.77,224.07 142.97,226.10 143.56,227.61 C 144.43,229.88 147.30,231.75 147.44,234.00 C 147.62,236.67 144.87,239.51 144.53,242.38 Z" />
+    <clipPath id="cell-train-coral-clip">
+      <use href="#cell-train-coral-membrane" />
+    </clipPath>
+    <radialGradient id="cell-train-coral-cyto-grad" cx="44%" cy="42%" r="64%" fx="31%" fy="27%">
+      <stop offset="0%" stop-color="#fde6e0" />
+      <stop offset="30%" stop-color="#fad0c8" />
+      <stop offset="62%" stop-color="#f4bcb4" />
+      <stop offset="86%" stop-color="#ecaba3" />
+      <stop offset="100%" stop-color="#e49d96" />
+    </radialGradient>
+    <radialGradient id="cell-train-coral-shadow-grad" cx="70%" cy="76%" r="56%" fx="76%" fy="82%">
+      <stop offset="0%" stop-color="#d58079" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#de8d86" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#de8d86" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cell-train-coral-hl-wash" cx="50%" cy="50%" r="50%" fx="46%" fy="44%">
+      <stop offset="0%" stop-color="#fff4f0" stop-opacity="0.72" />
+      <stop offset="52%" stop-color="#fde2dc" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#fde2dc" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cell-train-coral-rim-hl" x1="15%" y1="95%" x2="85%" y2="5%">
+      <stop offset="0%" stop-color="#ffe7e1" stop-opacity="0" />
+      <stop offset="28%" stop-color="#ffebe6" stop-opacity="0.62" />
+      <stop offset="68%" stop-color="#ffeae4" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#ffe7e1" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="cell-train-coral-outline-grad" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#aa6c69" />
+      <stop offset="50%" stop-color="#a06261" />
+      <stop offset="100%" stop-color="#965b5b" />
+    </linearGradient>
+    <radialGradient id="cell-train-coral-nuc-grad" cx="48%" cy="48%" r="57%" fx="33%" fy="29%">
+      <stop offset="0%" stop-color="#f5c9c2" />
+      <stop offset="32%" stop-color="#eba19a" />
+      <stop offset="66%" stop-color="#dc8980" />
+      <stop offset="90%" stop-color="#ce786f" />
+      <stop offset="100%" stop-color="#c26d65" />
+    </radialGradient>
+    <linearGradient id="cell-train-coral-nuc-rim" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#d89d95" />
+      <stop offset="45%" stop-color="#c3786f" />
+      <stop offset="100%" stop-color="#b1645c" />
+    </linearGradient>
+    <filter id="cell-train-coral-blur-sm" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.15" />
+    </filter>
+    <filter id="cell-train-coral-blur-md" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" />
+    </filter>
+    <path id="cell-train-blue-silhouette" d="       M 235.20,195.20       C 236.20,195.60 236.20,197.40 235.20,199.80       C 233.60,203.60 231.80,208.20 232.20,211.40       C 232.60,214.00 235.60,214.20 239.20,212.40       C 243.00,210.50 247.40,207.80 250.20,207.10       C 251.40,206.80 251.80,207.90 250.80,209.20       C 248.40,212.20 242.80,217.20 241.00,221.20       C 239.80,223.80 241.40,226.00 245.50,226.60       C 250.20,227.20 255.80,226.80 259.20,227.40       C 260.60,227.60 260.70,229.00 259.20,229.70       C 255.40,231.40 247.80,232.40 241.50,234.80       C 235.80,237.00 232.00,240.80 228.00,245.40       C 223.60,250.40 218.80,255.40 212.20,259.00       C 206.20,262.20 199.60,263.80 193.50,266.20       C 187.80,268.40 183.40,272.20 178.40,278.20       C 175.00,282.20 172.60,285.80 171.00,287.10       C 169.90,288.00 168.70,287.20 169.20,285.60       C 170.50,281.40 173.80,274.20 174.30,270.40       C 174.60,268.00 172.00,267.40 168.20,268.40       C 164.00,269.50 159.00,271.40 156.20,272.00       C 154.80,272.30 154.40,271.10 155.60,270.00       C 159.20,266.80 166.80,262.40 171.40,257.40       C 173.80,254.80 174.80,252.20 173.80,250.00       C 172.60,247.40 167.20,246.00 162.40,244.80       C 160.40,244.30 159.00,243.80 159.00,243.10       C 159.00,242.20 160.60,242.00 163.20,242.00       C 168.60,242.00 174.80,241.40 179.50,239.00       C 184.20,236.60 187.80,232.40 192.40,228.20       C 197.20,223.80 202.20,221.40 208.50,219.20       C 214.60,217.00 219.60,214.40 224.00,209.40       C 227.80,205.00 231.40,199.40 234.00,195.80       C 234.50,195.10 234.90,195.10 235.20,195.20 Z" />
+    <clipPath id="cell-train-blue-clip">
+      <use href="#cell-train-blue-silhouette" />
+    </clipPath>
+    <linearGradient id="cell-train-blue-cyto" x1="184" y1="216" x2="232" y2="266" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cfe2f5" />
+      <stop offset="32%" stop-color="#b7d0ea" />
+      <stop offset="68%" stop-color="#98b7d8" />
+      <stop offset="100%" stop-color="#7c9dc2" />
+    </linearGradient>
+    <linearGradient id="cell-train-blue-under-shadow" x1="196" y1="238" x2="230" y2="268" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6b8db4" stop-opacity="0" />
+      <stop offset="45%" stop-color="#6b8db4" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#587aa2" stop-opacity="0.58" />
+    </linearGradient>
+    <linearGradient id="cell-train-blue-ridge" x1="184" y1="236" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e4f0fb" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#edf5fd" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#dcebfa" stop-opacity="0.45" />
+    </linearGradient>
+    <filter id="cell-train-blue-soft-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" />
+    </filter>
+    <filter id="cell-train-blue-ridge-blur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="1.9" />
+    </filter>
+    <filter id="cell-train-blue-spec-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.2" />
+    </filter>
+    <radialGradient id="cell-train-blue-nuc-fill" cx="46%" cy="44%" r="64%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#b3cae2" />
+      <stop offset="32%" stop-color="#8da9cb" />
+      <stop offset="72%" stop-color="#6b8cb3" />
+      <stop offset="100%" stop-color="#55759b" />
+    </radialGradient>
+    <linearGradient id="cell-train-blue-nuc-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c9cbe" />
+      <stop offset="45%" stop-color="#5a7a9f" />
+      <stop offset="100%" stop-color="#48668a" />
+    </linearGradient>
+    <radialGradient id="cell-train-blue-nuc-spec" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#eef5fc" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#cfe0f2" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#a8c2de" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cell-train-blue-nuc-shade" x1="35%" y1="20%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#47668a" stop-opacity="0" />
+      <stop offset="60%" stop-color="#47668a" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#3e5c80" stop-opacity="0.42" />
+    </linearGradient>
+    <clipPath id="cell-train-amber-cell-clip">
+      <path d="M 147.89,334.50 C 148.04,340.16 143.47,342.50 141.22,348.12 C 138.97,353.75 140.54,358.70 136.62,362.62 C 132.69,366.53 127.55,365.39 121.59,367.68 C 115.62,369.98 112.59,374.08 106.81,374.09 C 101.03,374.11 98.42,370.00 92.70,367.74 C 86.98,365.48 82.01,366.43 78.21,362.79 C 74.41,359.15 75.95,354.64 73.70,349.55 C 71.44,344.46 66.99,342.96 66.94,337.34 C 66.89,331.71 71.41,327.27 73.46,321.43 C 75.51,315.59 73.51,311.96 77.18,308.14 C 80.85,304.32 86.17,304.97 91.82,302.35 C 97.47,299.73 99.73,295.31 105.43,295.05 C 111.14,294.79 114.35,298.95 120.33,301.07 C 126.32,303.19 131.34,301.90 135.36,305.65 C 139.38,309.40 137.94,314.06 140.45,319.83 C 142.95,325.60 147.73,328.84 147.89,334.50 Z" />
+    </clipPath>
+    <clipPath id="cell-train-amber-nuc-clip">
+      <path d="M 124.00,335.50 C 123.70,338.39 122.68,341.46 121.12,343.65 C 119.55,345.84 116.95,347.29 114.60,348.66 C 112.25,350.04 109.74,351.54 107.00,351.90 C 104.26,352.26 100.78,352.05 98.15,350.83 C 95.52,349.61 92.61,347.15 91.24,344.60 C 89.86,342.05 89.52,338.32 89.90,335.50 C 90.28,332.68 91.90,329.88 93.49,327.70 C 95.08,325.52 97.20,323.87 99.45,322.42 C 101.70,320.97 104.21,319.48 107.00,319.00 C 109.79,318.52 113.54,318.35 116.20,319.57 C 118.86,320.78 121.63,323.64 122.93,326.30 C 124.23,328.96 124.30,332.61 124.00,335.50 Z" />
+    </clipPath>
+    <radialGradient id="cell-train-amber-cyto-base" cx="0.33" cy="0.29" r="0.76" fx="0.26" fy="0.23">
+      <stop offset="0%" stop-color="#fff4d5" />
+      <stop offset="28%" stop-color="#fce0a9" />
+      <stop offset="60%" stop-color="#f7ca89" />
+      <stop offset="86%" stop-color="#eeb56d" />
+      <stop offset="100%" stop-color="#e7aa62" />
+    </radialGradient>
+    <radialGradient id="cell-train-amber-cyto-shade" cx="0.62" cy="0.66" r="0.58" fx="0.66" fy="0.70">
+      <stop offset="0%" stop-color="#d88f41" stop-opacity="0.30" />
+      <stop offset="55%" stop-color="#df9a4d" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#e8a95c" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cell-train-amber-top-sheen" cx="0.50" cy="0.50" r="0.50">
+      <stop offset="0%" stop-color="#fffdf4" stop-opacity="0.92" />
+      <stop offset="45%" stop-color="#fff5db" stop-opacity="0.65" />
+      <stop offset="80%" stop-color="#fce5b6" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#fce5b6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cell-train-amber-perinuc-glow" cx="0.50" cy="0.50" r="0.50">
+      <stop offset="55%" stop-color="#ffe0aa" stop-opacity="0.45" />
+      <stop offset="85%" stop-color="#fcd494" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#fcd494" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cell-train-amber-nuc-fill" cx="0.34" cy="0.28" r="0.72" fx="0.27" fy="0.22">
+      <stop offset="0%" stop-color="#f9d8aa" />
+      <stop offset="28%" stop-color="#ecba7b" />
+      <stop offset="65%" stop-color="#dc9e58" />
+      <stop offset="92%" stop-color="#c98744" />
+      <stop offset="100%" stop-color="#bc7a39" />
+    </radialGradient>
+    <radialGradient id="cell-train-amber-nuc-shadow" cx="0.66" cy="0.68" r="0.55">
+      <stop offset="0%" stop-color="#b47131" stop-opacity="0.42" />
+      <stop offset="65%" stop-color="#c07d3b" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#c07d3b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cell-train-amber-nuc-spec" cx="0.50" cy="0.50" r="0.50">
+      <stop offset="0%" stop-color="#fff9ed" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#fde8c9" stop-opacity="0.70" />
+      <stop offset="80%" stop-color="#f7d3a0" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f7d3a0" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cell-train-amber-nuc-rim" x1="0.15" y1="0.12" x2="0.82" y2="0.85">
+      <stop offset="0%" stop-color="#d9aa73" />
+      <stop offset="28%" stop-color="#c1894b" />
+      <stop offset="65%" stop-color="#ad7237" />
+      <stop offset="100%" stop-color="#9e642d" />
+    </linearGradient>
+    <linearGradient id="cell-train-amber-membrane-stroke" x1="0.15" y1="0.10" x2="0.85" y2="0.90">
+      <stop offset="0%" stop-color="#a27442" />
+      <stop offset="50%" stop-color="#a8763e" />
+      <stop offset="100%" stop-color="#aa753b" />
+    </linearGradient>
+    <filter id="cell-train-amber-blur-soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="1.4" />
+    </filter>
+    <filter id="cell-train-amber-blur-rim" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.0" />
+    </filter>
+    <radialGradient id="cell-train-lavender-cyto" cx="203.00" cy="322.00" r="54.00" fx="192.00" fy="310.00" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5f3fe" />
+      <stop offset="22%" stop-color="#e3def5" />
+      <stop offset="48%" stop-color="#cbc3e4" />
+      <stop offset="76%" stop-color="#b2a8cf" />
+      <stop offset="92%" stop-color="#a59bc4" />
+      <stop offset="100%" stop-color="#b4abd1" />
+    </radialGradient>
+    <radialGradient id="cell-train-lavender-shadow" cx="224.00" cy="349.00" r="34.00" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8f83b3" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#9b90bc" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#9b90bc" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cell-train-lavender-spec-main" cx="193.50" cy="311.50" r="19.00" fx="193.00" fy="310.50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92" />
+      <stop offset="32%" stop-color="#f7f5ff" stop-opacity="0.65" />
+      <stop offset="68%" stop-color="#ebe7fb" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ebe7fb" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cell-train-lavender-spec-top" cx="214.00" cy="306.50" r="10.00" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8f6ff" stop-opacity="0.58" />
+      <stop offset="55%" stop-color="#ebe6fa" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ebe6fa" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cell-train-lavender-inner-rim" x1="176.00" y1="298.00" x2="246.00" y2="368.00" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6f4ff" stop-opacity="0.52" />
+      <stop offset="50%" stop-color="#ded8f1" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#d5ceea" stop-opacity="0.34" />
+    </linearGradient>
+    <linearGradient id="cell-train-lavender-outline" x1="175.00" y1="295.00" x2="248.00" y2="372.00" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c739c" />
+      <stop offset="50%" stop-color="#716793" />
+      <stop offset="100%" stop-color="#695f8b" />
+    </linearGradient>
+    <radialGradient id="cell-train-lavender-nuc-fill" cx="210.00" cy="332.00" r="22.50" fx="203.00" fy="324.50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cec9e6" />
+      <stop offset="28%" stop-color="#b8afd6" />
+      <stop offset="60%" stop-color="#9e93c2" />
+      <stop offset="86%" stop-color="#8b7fb1" />
+      <stop offset="100%" stop-color="#9b91be" />
+    </radialGradient>
+    <radialGradient id="cell-train-lavender-nuc-glint" cx="203.80" cy="324.50" r="8.20" fx="203.00" fy="323.50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2f0fc" stop-opacity="0.82" />
+      <stop offset="45%" stop-color="#dcd7f2" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#cbc4e6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cell-train-lavender-nuc-rim" x1="196.00" y1="319.00" x2="226.00" y2="350.00" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b7afd4" stop-opacity="0.72" />
+      <stop offset="35%" stop-color="#8e83b0" stop-opacity="0.90" />
+      <stop offset="100%" stop-color="#726896" stop-opacity="0.98" />
+    </linearGradient>
+    <radialGradient id="cell-train-lavender-vesicle" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#ede2f7" />
+      <stop offset="55%" stop-color="#d5c2e6" />
+      <stop offset="100%" stop-color="#baa7d1" />
+    </radialGradient>
+    <path id="cell-train-lavender-silhouette" d="       M 209.20,296.60       C 211.00,296.30 211.80,294.80 211.90,292.60       C 212.00,290.60 212.20,288.40 213.50,288.30       C 214.90,288.20 215.10,290.50 215.00,292.70       C 214.90,294.90 215.80,296.60 217.50,296.95       C 219.90,297.45 222.10,298.10 223.90,298.70       C 225.40,299.10 226.70,298.10 227.60,296.60       C 228.40,295.30 229.30,294.50 230.20,295.00       C 231.20,295.55 230.90,296.90 230.10,298.50       C 229.30,300.00 229.70,301.30 231.20,302.30       C 232.90,303.40 234.40,304.40 235.70,305.50       C 237.30,306.70 238.90,306.20 240.80,304.40       C 242.60,302.70 244.60,301.40 245.80,302.20       C 246.90,303.00 246.20,304.80 244.30,306.80       C 242.60,308.60 241.60,310.10 242.40,312.20       C 243.60,314.50 244.60,316.60 245.50,318.60       C 246.40,320.10 247.80,319.90 249.40,319.00       C 250.60,318.30 251.50,318.60 251.60,319.60       C 251.70,320.60 250.70,321.30 249.10,322.10       C 247.60,322.80 247.00,323.70 247.40,325.40       C 247.90,327.30 248.20,328.90 248.40,330.60       C 248.70,332.20 250.20,332.50 252.80,332.50       C 255.40,332.50 257.60,332.60 257.60,333.90       C 257.60,335.20 255.20,335.40 252.60,335.50       C 250.10,335.60 248.50,336.30 248.10,338.10       C 247.50,341.40 246.70,344.60 245.60,347.40       C 244.90,349.10 245.70,350.40 247.60,351.90       C 249.50,353.40 251.70,354.90 251.00,356.20       C 250.30,357.50 248.40,356.70 246.30,355.20       C 244.50,353.90 243.10,353.60 241.70,354.90       C 239.90,356.90 238.10,358.80 236.20,360.50       C 234.90,361.70 235.10,363.40 236.00,365.90       C 236.90,368.40 238.20,371.90 236.70,372.80       C 235.20,373.60 234.00,370.90 232.90,368.40       C 231.90,366.20 230.60,365.40 228.60,366.20       C 224.20,368.10 219.50,369.40 214.70,369.90       C 212.70,370.10 211.30,371.10 210.70,373.20       C 210.10,375.30 211.00,377.70 209.40,377.90       C 207.80,378.10 207.40,375.60 207.60,373.20       C 207.80,371.10 207.00,369.80 205.00,369.40       C 201.60,368.70 198.40,367.70 195.40,366.30       C 193.60,365.50 192.40,366.30 191.20,368.20       C 190.00,370.10 189.00,372.20 187.70,371.50       C 186.40,370.80 187.10,368.60 188.10,366.40       C 189.10,364.30 189.00,362.90 187.40,361.50       C 184.70,359.20 182.30,356.50 180.50,353.50       C 179.50,351.80 177.90,351.50 175.60,352.60       C 173.40,353.60 171.60,355.40 170.50,354.30       C 169.40,353.20 171.00,351.20 173.30,349.80       C 175.40,348.50 176.20,347.30 175.70,345.30       C 174.90,341.70 174.60,337.70 174.80,333.70       C 174.90,331.90 173.50,331.30 170.80,331.10       C 168.10,330.90 166.10,330.60 166.20,329.30       C 166.30,327.90 168.40,328.00 171.00,327.90       C 173.60,327.80 175.10,327.20 175.60,325.40       C 176.30,322.60 177.20,320.00 178.30,317.60       C 179.00,316.00 177.90,315.10 175.50,314.20       C 173.10,313.30 170.60,312.10 171.40,310.70       C 172.20,309.40 174.30,310.70 176.60,311.80       C 178.80,312.80 180.50,313.00 181.80,311.40       C 183.60,309.10 185.60,306.90 187.80,305.00       C 189.10,303.80 188.60,302.20 187.30,300.00       C 186.00,297.80 184.70,295.90 186.00,295.10       C 187.30,294.30 188.60,296.40 189.90,298.40       C 191.20,300.40 192.40,301.10 194.20,300.10       C 198.70,297.70 203.90,296.60 209.20,296.60       Z" />
+    <clipPath id="cell-train-lavender-clip">
+      <use href="#cell-train-lavender-silhouette" />
+    </clipPath>
+    <filter id="modality-card-text-shadow" x="-15%" y="-25%" width="130%" height="175%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#2c4468" flood-opacity="0.11" />
+    </filter>
+    <linearGradient id="modality-card-text-paper-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f9fc" />
+      <stop offset="50%" stop-color="#ecf0f6" />
+      <stop offset="100%" stop-color="#d8e2ec" />
+    </linearGradient>
+    <linearGradient id="modality-card-text-flap-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ccd6e0" />
+      <stop offset="100%" stop-color="#b8c4d1" />
+    </linearGradient>
+    <filter id="modality-card-protein-card-shadow" x="-15%" y="-35%" width="130%" height="190%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#2c4468" flood-opacity="0.11" />
+    </filter>
+    <linearGradient id="modality-card-protein-purple-back" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d689e" />
+      <stop offset="48%" stop-color="#5e598c" />
+      <stop offset="100%" stop-color="#4a4676" />
+    </linearGradient>
+    <linearGradient id="modality-card-protein-purple-front" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#6f67ab" />
+      <stop offset="22%" stop-color="#9e95d6" />
+      <stop offset="46%" stop-color="#ddd8fb" />
+      <stop offset="68%" stop-color="#8c82c8" />
+      <stop offset="100%" stop-color="#605894" />
+    </linearGradient>
+    <linearGradient id="modality-card-protein-purple-spec" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#ebe7fb" stop-opacity="0.75" />
+      <stop offset="45%" stop-color="#f7f5ff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#dad5f8" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="modality-card-protein-purple-tail" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c76b2" />
+      <stop offset="55%" stop-color="#625d91" />
+      <stop offset="100%" stop-color="#4d4878" />
+    </linearGradient>
+    <linearGradient id="modality-card-protein-teal-back" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f879c" />
+      <stop offset="50%" stop-color="#327386" />
+      <stop offset="100%" stop-color="#245a6b" />
+    </linearGradient>
+    <linearGradient id="modality-card-protein-teal-front" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#3b8ba2" />
+      <stop offset="22%" stop-color="#6ac2d4" />
+      <stop offset="46%" stop-color="#d5f7fc" />
+      <stop offset="68%" stop-color="#5ab4c8" />
+      <stop offset="100%" stop-color="#2e7387" />
+    </linearGradient>
+    <linearGradient id="modality-card-protein-teal-spec" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#dff8fc" stop-opacity="0.8" />
+      <stop offset="45%" stop-color="#f3fdff" stop-opacity="0.98" />
+      <stop offset="100%" stop-color="#c9f3fa" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="modality-card-protein-teal-tail" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e9cb1" />
+      <stop offset="55%" stop-color="#35798c" />
+      <stop offset="100%" stop-color="#255c6d" />
+    </linearGradient>
+    <filter id="modality-card-ppi-card-shadow" x="-15%" y="-35%" width="130%" height="190%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#2c4468" flood-opacity="0.11" />
+    </filter>
+    <filter id="modality-card-ppi-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.8" />
+    </filter>
+    <radialGradient id="modality-card-ppi-sphere-center" cx="42%" cy="36%" fx="34%" fy="26%" r="68%">
+      <stop offset="0%" stop-color="#eefafd" />
+      <stop offset="28%" stop-color="#bce6f6" />
+      <stop offset="60%" stop-color="#86c5e1" />
+      <stop offset="86%" stop-color="#589ec4" />
+      <stop offset="100%" stop-color="#3f84b0" />
+    </radialGradient>
+    <radialGradient id="modality-card-ppi-sphere-outer" cx="42%" cy="35%" fx="34%" fy="26%" r="68%">
+      <stop offset="0%" stop-color="#eefafd" />
+      <stop offset="26%" stop-color="#bae5f5" />
+      <stop offset="58%" stop-color="#86c5e1" />
+      <stop offset="85%" stop-color="#569cc2" />
+      <stop offset="100%" stop-color="#3f84b0" />
+    </radialGradient>
+    <radialGradient id="modality-card-ppi-specular" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#eefafd" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#eefafd" stop-opacity="0" />
+    </radialGradient>
+    <filter id="encoders-block-shadow" x="-18%" y="-20%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#223a5c" flood-opacity="0.11" />
+    </filter>
+    <linearGradient id="encoders-block-cell-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3572ad" />
+      <stop offset="100%" stop-color="#60a0d6" />
+    </linearGradient>
+    <linearGradient id="encoders-block-gene-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5852a8" />
+      <stop offset="100%" stop-color="#8781cf" />
+    </linearGradient>
+    <linearGradient id="flow-ribbon-upper-grad" gradientUnits="userSpaceOnUse" x1="366" y1="289" x2="398" y2="392">
+      <stop offset="0%" stop-color="#96c2e4" stop-opacity="0.90" />
+      <stop offset="55%" stop-color="#69a2d4" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#4a86c2" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="flow-ribbon-lower-grad" gradientUnits="userSpaceOnUse" x1="366" y1="619" x2="398" y2="460">
+      <stop offset="0%" stop-color="#a29ddc" stop-opacity="0.90" />
+      <stop offset="55%" stop-color="#7c76c8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#605ab3" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="aux-pill-perturbseq-cell" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#f2f6fa" />
+      <stop offset="55%" stop-color="#cfd8e2" />
+      <stop offset="100%" stop-color="#aebbc9" />
+    </radialGradient>
+    <radialGradient id="aux-pill-perturbseq-nuc" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#cfd9e3" />
+      <stop offset="100%" stop-color="#8b99a9" />
+    </radialGradient>
+    <linearGradient id="primary-arrow-in-grad" gradientUnits="userSpaceOnUse" x1="574" y1="425" x2="595" y2="425">
+      <stop offset="0%" stop-color="#c94b56" />
+      <stop offset="100%" stop-color="#b52d38" />
+    </linearGradient>
+    <filter id="fusion-hub-aura" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <filter id="fusion-hub-card-shadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#2c4470" flood-opacity="0.14" />
+    </filter>
+    <linearGradient id="fusion-hub-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f7faff" />
+      <stop offset="100%" stop-color="#edf2fc" />
+    </linearGradient>
+    <linearGradient id="fusion-hub-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ab4db" />
+      <stop offset="50%" stop-color="#9b98d8" />
+      <stop offset="100%" stop-color="#7c98cf" />
+    </linearGradient>
+    <filter id="primary-objective-card-shadow" x="-30%" y="-25%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#2c1d20" flood-opacity="0.15" />
+    </filter>
+    <linearGradient id="primary-objective-card-badge-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c23c45" />
+      <stop offset="100%" stop-color="#ae2c36" />
+    </linearGradient>
+    <filter id="testing-sl-matrix-card-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#5c3824" flood-opacity="0.10" />
+    </filter>
+    <linearGradient id="testing-sl-matrix-colorbar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#faf3ed" />
+      <stop offset="35%" stop-color="#f1cfc5" />
+      <stop offset="68%" stop-color="#dc756e" />
+      <stop offset="100%" stop-color="#a41f2c" />
+    </linearGradient>
+    <path id="mx-cell-x-silhouette" d="       M 923.00,239.00       C 925.10,239.00 925.80,242.00 926.90,245.10       C 928.50,249.40 932.20,250.30 936.80,250.10       C 940.80,249.90 944.00,252.80 948.40,252.70       C 953.50,252.50 957.80,247.40 962.80,243.60       C 965.40,241.60 967.70,241.40 968.30,243.10       C 968.90,244.80 966.50,247.70 963.60,251.40       C 960.10,255.90 958.40,259.60 960.20,263.40       C 961.60,266.20 964.90,267.00 965.10,269.60       C 965.30,271.70 964.20,273.80 965.80,276.10       C 967.80,278.90 972.80,279.90 976.60,281.20       C 978.60,281.90 978.90,284.10 976.80,284.90       C 973.50,286.10 969.00,286.60 965.70,289.20       C 961.90,292.20 960.50,297.20 961.40,302.00       C 962.40,307.10 967.20,310.80 970.50,315.40       C 972.10,317.60 971.50,319.40 969.40,318.90       C 966.20,318.10 962.50,314.10 958.20,311.30       C 954.40,308.80 949.60,308.40 945.90,310.00       C 942.50,311.50 941.30,315.90 939.90,319.20       C 938.90,321.50 936.60,321.60 935.40,319.40       C 933.80,316.50 932.20,313.50 928.60,313.00       C 925.00,312.50 922.20,312.10 918.20,310.10       C 914.70,308.40 911.20,309.20 907.80,311.40       C 903.60,314.10 899.60,318.90 896.20,319.60       C 894.10,320.00 893.40,318.10 894.70,315.80       C 896.80,312.20 900.90,307.40 902.70,303.00       C 904.10,299.60 903.30,295.40 900.30,293.10       C 897.20,290.80 891.50,291.20 887.40,290.90       C 885.20,290.70 884.90,288.40 887.00,287.40       C 890.20,285.90 895.00,284.70 897.90,281.20       C 899.60,279.10 898.90,276.00 900.10,273.30       C 901.10,271.00 903.40,268.80 903.20,265.20       C 903.00,261.20 898.50,258.00 894.80,254.00       C 892.30,251.30 891.80,248.80 893.60,248.10       C 895.30,247.40 898.40,249.80 902.20,252.50       C 906.20,255.40 910.40,256.40 914.50,255.70       C 918.50,255.00 920.80,250.60 921.10,245.40       C 921.30,242.10 921.20,239.00 923.00,239.00       Z" />
+    <clipPath id="mx-cell-x-clip">
+      <use href="#mx-cell-x-silhouette" />
+    </clipPath>
+    <radialGradient id="mx-cell-x-cyto-base" cx="922" cy="265" r="64" fx="918" fy="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cdece7" />
+      <stop offset="22%" stop-color="#b2ded9" />
+      <stop offset="48%" stop-color="#8dc6c3" />
+      <stop offset="76%" stop-color="#70b1b1" />
+      <stop offset="100%" stop-color="#589b9d" />
+    </radialGradient>
+    <radialGradient id="mx-cell-x-specular" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e3f7f4" stop-opacity="0.82" />
+      <stop offset="45%" stop-color="#c3e7e2" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#9ad2cd" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="mx-cell-x-shade-br" cx="964" cy="306" r="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#45878a" stop-opacity="0.52" />
+      <stop offset="55%" stop-color="#529597" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#60a3a4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="mx-cell-x-outline-grad" x1="890" y1="242" x2="972" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#356f6f" />
+      <stop offset="55%" stop-color="#2f696a" />
+      <stop offset="100%" stop-color="#2a5e60" />
+    </linearGradient>
+    <radialGradient id="mx-cell-x-nucleus-grad" cx="932" cy="283" r="22" fx="926" fy="277" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#92c8c7" />
+      <stop offset="26%" stop-color="#72b4b2" />
+      <stop offset="62%" stop-color="#549a9a" />
+      <stop offset="88%" stop-color="#418587" />
+      <stop offset="100%" stop-color="#367577" />
+    </radialGradient>
+    <radialGradient id="mx-cell-x-nucleus-gleam" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ccece9" stop-opacity="0.88" />
+      <stop offset="48%" stop-color="#9bd0ce" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#73b4b2" stop-opacity="0" />
+    </radialGradient>
+    <filter id="mx-cell-x-soft-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.0" />
+    </filter>
+    <filter id="mx-cell-x-fold-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="0.8" />
+    </filter>
+    <path id="my-cell-y-contour" d="       M 932.4,532.4       C 938.7,532.4 941.6,537.4 947.7,539.8       C 953.7,542.2 958.3,540.3 962.2,544.4       C 966.1,548.4 964.2,553.3 966.8,559.6       C 969.3,565.8 974.6,568.9 974.7,574.9       C 974.8,580.9 969.8,583.0 967.2,589.0       C 964.6,594.9 966.3,600.0 962.1,604.0       C 958.0,608.0 953.2,606.2 947.0,608.6       C 940.7,610.9 937.8,615.6 931.6,615.4       C 925.5,615.3 922.8,610.5 916.7,607.9       C 910.5,605.3 905.7,606.6 901.7,602.8       C 897.8,598.9 899.7,594.7 897.4,589.0       C 895.0,583.3 890.2,581.0 890.2,574.9       C 890.2,568.9 895.2,565.4 897.5,559.4       C 899.9,553.4 897.8,549.5 901.6,545.5       C 905.5,541.6 910.3,542.9 916.5,540.2       C 922.8,537.6 926.0,532.5 932.4,532.4       Z" />
+    <clipPath id="my-cell-y-clip">
+      <use href="#my-cell-y-contour" />
+    </clipPath>
+    <path id="my-cell-y-nuc-shape" d="       M 936.5,557.6       C 943.6,557.6 949.8,563.4 949.6,571.6       C 949.4,579.8 944.0,587.6 936.2,590.7       C 928.8,593.6 920.2,591.2 916.2,585.0       C 912.6,579.4 913.6,571.2 918.2,565.8       C 922.8,560.4 929.4,557.6 936.5,557.6       Z" />
+    <clipPath id="my-cell-y-nuc-clip">
+      <use href="#my-cell-y-nuc-shape" />
+    </clipPath>
+    <radialGradient id="my-cell-y-cyto" cx="38%" cy="34%" fx="30%" fy="26%" r="72%">
+      <stop offset="0%" stop-color="#f1d3ec" />
+      <stop offset="28%" stop-color="#e3b6da" />
+      <stop offset="58%" stop-color="#d299c7" />
+      <stop offset="84%" stop-color="#c384bc" />
+      <stop offset="100%" stop-color="#b471ae" />
+    </radialGradient>
+    <radialGradient id="my-cell-y-cyto-shade" cx="68%" cy="72%" r="58%">
+      <stop offset="0%" stop-color="#a661a2" stop-opacity="0.48" />
+      <stop offset="55%" stop-color="#b471ae" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#b471ae" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="my-cell-y-sheen" cx="35%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#fdf4fb" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#f3d8ee" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#f3d8ee" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="my-cell-y-outline-grad" x1="15%" y1="15%" x2="88%" y2="88%">
+      <stop offset="0%" stop-color="#814a7f" />
+      <stop offset="50%" stop-color="#764174" />
+      <stop offset="100%" stop-color="#6e3b6e" />
+    </linearGradient>
+    <radialGradient id="my-cell-y-nuc-fill" cx="36%" cy="30%" fx="30%" fy="24%" r="72%">
+      <stop offset="0%" stop-color="#d29dce" />
+      <stop offset="24%" stop-color="#c185bc" />
+      <stop offset="58%" stop-color="#b274af" />
+      <stop offset="86%" stop-color="#9a5b9d" />
+      <stop offset="100%" stop-color="#884a89" />
+    </radialGradient>
+    <linearGradient id="my-cell-y-nuc-rim" x1="16%" y1="16%" x2="80%" y2="84%">
+      <stop offset="0%" stop-color="#c397be" />
+      <stop offset="24%" stop-color="#965a93" />
+      <stop offset="60%" stop-color="#874c86" />
+      <stop offset="100%" stop-color="#783f77" />
+    </linearGradient>
+    <radialGradient id="my-cell-y-nuc-glint" cx="42%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#fff8fe" stop-opacity="0.88" />
+      <stop offset="45%" stop-color="#f1d7ee" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#e3bbe0" stop-opacity="0" />
+    </radialGradient>
+    <filter id="my-cell-y-blur-sm" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.3" />
+    </filter>
+    <filter id="my-cell-y-blur-md" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" />
+    </filter>
+    <path id="cell-test-z-healthy-silhouette" d="       M 862.0,407.5       C 868.5,404.0 877.8,405.8 885.4,411.0       C 891.8,415.4 898.2,419.6 899.6,426.2       C 901.0,432.5 896.8,438.6 892.4,443.4       C 887.4,448.8 880.5,451.8 872.6,450.8       C 865.8,449.9 859.6,446.2 855.2,440.5       C 851.8,436.0 851.2,430.0 854.4,425.8       C 857.2,422.1 862.8,423.4 865.6,420.2       C 868.0,417.4 857.6,410.0 862.0,407.5       Z" />
+    <clipPath id="cell-test-z-healthy-clip">
+      <use href="#cell-test-z-healthy-silhouette" />
+    </clipPath>
+    <radialGradient id="cell-test-z-healthy-cyto" cx="38%" cy="32%" fx="32%" fy="26%" r="72%">
+      <stop offset="0%" stop-color="#e3f0d3" />
+      <stop offset="32%" stop-color="#bcd99e" />
+      <stop offset="68%" stop-color="#8cb76d" />
+      <stop offset="92%" stop-color="#6c9950" />
+      <stop offset="100%" stop-color="#5a8540" />
+    </radialGradient>
+    <radialGradient id="cell-test-z-healthy-shade" cx="72%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#3f632b" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#4e7538" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#4e7538" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cell-test-z-healthy-nuc" cx="36%" cy="30%" fx="30%" fy="25%" r="72%">
+      <stop offset="0%" stop-color="#87ab6c" />
+      <stop offset="38%" stop-color="#5d8344" />
+      <stop offset="78%" stop-color="#43652e" />
+      <stop offset="100%" stop-color="#324e21" />
+    </radialGradient>
+    <filter id="cell-test-z-healthy-blur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="1.4" />
+    </filter>
+    <filter id="testing-within-line-ranking-shadow" x="-10%" y="-12%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#5c3824" flood-opacity="0.10" />
+    </filter>
+    <linearGradient id="primary-arrow-out-shaft-grad" gradientUnits="userSpaceOnUse" x1="762" y1="425" x2="824" y2="425">
+      <stop offset="0%" stop-color="#bc373f" />
+      <stop offset="100%" stop-color="#cf4545" />
+    </linearGradient>
+    <filter id="primary-arrow-out-glow" filterUnits="userSpaceOnUse" x="748" y="397" width="112" height="58">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.4" result="blur" />
+      <feFlood flood-color="#e34d4d" flood-opacity="0.34" result="glowColor" />
+      <feComposite in="glowColor" in2="blur" operator="in" result="softGlow" />
+      <feMerge>
+        <feMergeNode in="softGlow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="primary-arrow-out-glow-clip">
+      <rect x="762" y="397" width="98" height="58" />
+    </clipPath>
+  </defs>
+  <g id="background-zones">
+    <rect x="0" y="0" width="772" height="832" fill="url(#background-zones-train-grad)" />
+    <rect x="771" y="0" width="477" height="832" fill="url(#background-zones-test-grad)" />
+  </g>
+  <g id="zone-divider">
+    <line x1="771" y1="0" x2="771" y2="832" fill="none" stroke="#e7a460" stroke-width="2.8" stroke-dasharray="12 5.5" stroke-linecap="butt" />
+  </g>
+  <g id="training-header">
+    <rect x="18" y="26" width="136" height="39" rx="19.5" ry="19.5" fill="url(#training-header-pill-grad)" />
+    <text x="86" y="52.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0.04em" fill="#ffffff">TRAINING</text>
+    <text x="168" y="56.5" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.01em" fill="#0c2239">Seen Cancer Cell Lines</text>
+  </g>
+  <g id="testing-header">
+    <rect x="794" y="26" width="122" height="39" rx="19.5" ry="19.5" fill="url(#testing-header-pill-grad)" />
+    <text x="855" y="52.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0.04em" fill="#ffffff">TESTING</text>
+    <text x="930" y="56.5" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.01em" fill="#642617">Unseen Cell Lines</text>
+  </g>
+  <g id="diverse-cells-heading">
+    <text x="122" y="122" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111822">Diverse Cell Lines</text>
+  </g>
+  <g id="gene-modalities-heading">
+    <text x="122" y="478" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111822">Gene Modalities</text>
+  </g>
+  <g id="cell-train-coral" transform="translate(122, 232) scale(0.92) translate(-161, -287)">
+    <use href="#cell-train-coral-membrane" fill="url(#cell-train-coral-cyto-grad)" stroke="none" />
+    <g clip-path="url(#cell-train-coral-clip)">
+      <use href="#cell-train-coral-membrane" fill="url(#cell-train-coral-shadow-grad)" stroke="none" />
+      <use href="#cell-train-coral-membrane" fill="none" stroke="#d88881" stroke-width="3.2" opacity="0.16" filter="url(#cell-train-coral-blur-sm)" />
+      <ellipse cx="90.50" cy="222.50" rx="23.00" ry="15.00" transform="rotate(-38 90.50 222.50)" fill="url(#cell-train-coral-hl-wash)" />
+      <ellipse cx="95.50" cy="218.50" rx="7.50" ry="4.00" transform="rotate(-24 95.50 218.50)" fill="#fff5f1" opacity="0.54" filter="url(#cell-train-coral-blur-sm)" />
+      <path d="M 72.50,247.50 C 71.00,236.50 73.20,223.80 79.80,214.80 C 86.20,206.00 97.50,202.20 112.00,203.20" fill="none" stroke="url(#cell-train-coral-rim-hl)" stroke-width="3.4" stroke-linecap="round" filter="url(#cell-train-coral-blur-sm)" />
+      <ellipse cx="136.50" cy="233.50" rx="3.20" ry="10.50" transform="rotate(-6 136.50 233.50)" fill="#fde0d9" opacity="0.34" filter="url(#cell-train-coral-blur-md)" />
+      <path d="M 81.00,264.50 C 90.00,269.50 101.00,272.00 113.00,270.50 C 123.50,269.00 132.00,261.50 137.00,252.00" fill="none" stroke="#d17b74" stroke-width="3.8" stroke-linecap="round" opacity="0.16" filter="url(#cell-train-coral-blur-md)" />
+      <g fill="none" stroke-linecap="round">
+        <path d="M 80.60,229.50 C 81.30,223.60 85.20,218.90 91.50,217.20" stroke="#bd827b" stroke-width="1.05" opacity="0.60" />
+        <path d="M 82.60,230.30 C 83.40,224.90 86.90,220.80 92.60,219.40" stroke="#bc7e77" stroke-width="1.05" opacity="0.62" />
+        <path d="M 84.60,230.90 C 85.50,226.20 88.70,222.80 93.50,221.50" stroke="#ba7b74" stroke-width="1.00" opacity="0.58" />
+        <path d="M 86.80,230.70 C 87.80,227.30 90.20,224.60 93.80,223.60" stroke="#ba7b74" stroke-width="0.90" opacity="0.50" />
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <path d="M 127.60,250.20 C 126.40,255.20 122.60,259.20 117.80,260.80" stroke="#f4bab2" stroke-width="1.6" opacity="0.34" />
+        <path d="M 131.60,251.20 C 130.10,257.60 125.70,262.30 120.30,264.10" stroke="#f4bab2" stroke-width="1.6" opacity="0.30" />
+        <path d="M 126.40,249.40 C 125.30,254.20 121.80,257.90 117.00,259.50" stroke="#ad625c" stroke-width="1.15" opacity="0.68" />
+        <path d="M 129.10,250.00 C 127.80,255.70 123.80,260.10 118.40,261.80" stroke="#aa5f59" stroke-width="1.20" opacity="0.72" />
+        <path d="M 131.90,250.90 C 130.50,257.60 125.90,262.50 120.30,264.30" stroke="#a95e58" stroke-width="1.15" opacity="0.68" />
+        <path d="M 134.50,252.10 C 132.90,259.40 128.10,264.50 122.10,266.20" stroke="#ad645e" stroke-width="1.08" opacity="0.60" />
+      </g>
+      <ellipse cx="103.30" cy="210.30" rx="4.40" ry="2.25" transform="rotate(-12 103.30 210.30)" fill="#fbd3cc" fill-opacity="0.72" stroke="#c3847d" stroke-width="0.98" stroke-opacity="0.78" />
+      <ellipse cx="115.70" cy="216.70" rx="3.00" ry="1.40" transform="rotate(34 115.70 216.70)" fill="#f8c8c0" fill-opacity="0.62" stroke="#c98880" stroke-width="0.82" stroke-opacity="0.62" />
+      <ellipse cx="80.50" cy="247.00" rx="2.30" ry="4.40" transform="rotate(-14 80.50 247.00)" fill="#f2beb6" fill-opacity="0.70" stroke="#bb776e" stroke-width="0.98" stroke-opacity="0.78" />
+      <ellipse cx="99.50" cy="263.50" rx="3.10" ry="1.75" transform="rotate(10 99.50 263.50)" fill="#eeaea5" fill-opacity="0.70" stroke="#b26c64" stroke-width="0.98" stroke-opacity="0.80" />
+      <path d="M 130.90,244.00 C 130.40,241.00 130.70,238.10 132.20,237.60 C 133.70,237.20 134.10,239.90 133.50,243.00" fill="#efb6ae" fill-opacity="0.50" stroke="#bc756d" stroke-width="0.95" stroke-linecap="round" stroke-opacity="0.72" />
+      <ellipse cx="107.60" cy="240.50" rx="18.60" ry="16.40" transform="rotate(-40 107.60 240.50)" fill="#b6625b" opacity="0.16" filter="url(#cell-train-coral-blur-sm)" />
+      <ellipse cx="106.70" cy="239.50" rx="18.60" ry="16.45" transform="rotate(-40 106.70 239.50)" fill="url(#cell-train-coral-nuc-grad)" stroke="url(#cell-train-coral-nuc-rim)" stroke-width="1.28" />
+      <ellipse cx="100.40" cy="232.30" rx="6.80" ry="3.50" transform="rotate(-40 100.40 232.30)" fill="#fbe2dc" opacity="0.46" filter="url(#cell-train-coral-blur-sm)" />
+      <ellipse cx="99.00" cy="231.10" rx="2.90" ry="1.55" transform="rotate(-40 99.00 231.10)" fill="#fff4f0" opacity="0.52" filter="url(#cell-train-coral-blur-sm)" />
+    </g>
+    <use href="#cell-train-coral-membrane" fill="none" stroke="url(#cell-train-coral-outline-grad)" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="cell-train-blue" transform="translate(122, 232) scale(0.92) translate(-161, -287)">
+    <use href="#cell-train-blue-silhouette" fill="url(#cell-train-blue-cyto)" />
+    <g clip-path="url(#cell-train-blue-clip)">
+      <path d="         M 262.00,228.50         C 254.00,231.00 244.00,232.00 236.50,235.50         C 229.00,239.00 223.50,247.50 214.00,253.50         C 205.00,259.20 194.00,261.20 185.50,265.80         C 178.00,269.80 173.00,279.00 168.50,288.50         L 182.00,292.00         L 266.00,240.00 Z" fill="url(#cell-train-blue-under-shadow)" filter="url(#cell-train-blue-soft-blur)" />
+      <path d="         M 239.00,224.00         C 242.00,226.50 248.00,227.50 256.00,228.50         C 249.00,231.00 241.00,232.50 235.50,236.00         C 232.00,233.00 234.50,227.00 239.00,224.00 Z" fill="#6e90b7" opacity="0.28" filter="url(#cell-train-blue-soft-blur)" />
+      <path d="         M 161.00,243.50         C 170.00,243.20 179.00,241.80 186.00,236.50         C 192.50,231.50 199.00,225.20 209.00,221.60         C 217.50,218.50 225.00,212.50 234.00,198.50         C 231.00,206.50 223.50,217.00 214.00,221.80         C 203.00,227.20 194.50,234.50 184.00,241.80         C 176.50,246.50 168.50,246.00 161.00,243.50 Z" fill="#e5f1fc" opacity="0.55" filter="url(#cell-train-blue-ridge-blur)" />
+      <path d="         M 178.50,246.50         C 183.50,239.50 192.50,231.50 202.00,226.80         C 209.50,223.00 216.50,221.20 221.50,218.50         C 217.50,223.50 210.00,226.50 202.00,230.80         C 193.50,235.40 185.50,242.50 180.50,249.00         C 178.50,249.50 177.80,248.00 178.50,246.50 Z" fill="url(#cell-train-blue-ridge)" filter="url(#cell-train-blue-ridge-blur)" />
+      <ellipse cx="224.00" cy="221.50" rx="5.00" ry="2.10" transform="rotate(-26 224.00 221.50)" fill="#c0d7ee" fill-opacity="0.35" stroke="#7697bc" stroke-width="1.05" stroke-opacity="0.55" />
+      <path d="         M 225.20,232.20         C 225.00,229.60 227.60,226.80 229.80,226.60         C 231.20,226.50 231.40,228.80 229.80,230.80         C 228.40,232.50 225.50,233.60 225.20,232.20 Z" fill="#aac5e2" fill-opacity="0.32" stroke="#6f90b6" stroke-width="1.05" stroke-opacity="0.55" />
+      <path d="         M 181.20,251.40         C 181.00,249.40 183.40,246.20 185.40,245.40         C 186.40,245.00 186.20,247.40 184.80,249.60         C 183.60,251.50 181.40,252.60 181.20,251.40 Z" fill="#bed5ed" fill-opacity="0.35" stroke="#7a9bc0" stroke-width="1.00" stroke-opacity="0.52" />
+      <path d="         M 183.20,259.60         C 182.20,257.60 184.40,254.20 187.40,253.80         C 189.60,253.50 190.40,255.80 189.00,258.40         C 187.80,260.60 184.40,261.60 183.20,259.60 Z" fill="#b8d1ea" fill-opacity="0.30" stroke="#7293b8" stroke-width="1.05" stroke-opacity="0.56" />
+    </g>
+    <g transform="translate(205.60, 240.80) rotate(-37.50)">
+      <ellipse cx="0" cy="0" rx="14.50" ry="9.50" fill="url(#cell-train-blue-nuc-fill)" />
+      <ellipse cx="0" cy="0" rx="14.50" ry="9.50" fill="url(#cell-train-blue-nuc-shade)" />
+      <ellipse cx="-2.40" cy="-3.60" rx="7.60" ry="3.70" fill="url(#cell-train-blue-nuc-spec)" filter="url(#cell-train-blue-spec-blur)" />
+      <ellipse cx="0" cy="0" rx="14.50" ry="9.50" fill="none" stroke="url(#cell-train-blue-nuc-rim)" stroke-width="1.45" />
+    </g>
+    <use href="#cell-train-blue-silhouette" fill="none" stroke="#4a6684" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="cell-train-amber" transform="translate(122, 232) scale(0.92) translate(-161, -287)">
+    <path d="M 147.89,334.50 C 148.04,340.16 143.47,342.50 141.22,348.12 C 138.97,353.75 140.54,358.70 136.62,362.62 C 132.69,366.53 127.55,365.39 121.59,367.68 C 115.62,369.98 112.59,374.08 106.81,374.09 C 101.03,374.11 98.42,370.00 92.70,367.74 C 86.98,365.48 82.01,366.43 78.21,362.79 C 74.41,359.15 75.95,354.64 73.70,349.55 C 71.44,344.46 66.99,342.96 66.94,337.34 C 66.89,331.71 71.41,327.27 73.46,321.43 C 75.51,315.59 73.51,311.96 77.18,308.14 C 80.85,304.32 86.17,304.97 91.82,302.35 C 97.47,299.73 99.73,295.31 105.43,295.05 C 111.14,294.79 114.35,298.95 120.33,301.07 C 126.32,303.19 131.34,301.90 135.36,305.65 C 139.38,309.40 137.94,314.06 140.45,319.83 C 142.95,325.60 147.73,328.84 147.89,334.50 Z" fill="url(#cell-train-amber-cyto-base)" stroke="none" />
+    <g clip-path="url(#cell-train-amber-cell-clip)">
+      <ellipse cx="114.50" cy="347.50" rx="34.00" ry="30.00" fill="url(#cell-train-amber-cyto-shade)" />
+      <path d="M 147.89,334.50 C 148.04,340.16 143.47,342.50 141.22,348.12 C 138.97,353.75 140.54,358.70 136.62,362.62 C 132.69,366.53 127.55,365.39 121.59,367.68 C 115.62,369.98 112.59,374.08 106.81,374.09 C 101.03,374.11 98.42,370.00 92.70,367.74 C 86.98,365.48 82.01,366.43 78.21,362.79 C 74.41,359.15 75.95,354.64 73.70,349.55 C 71.44,344.46 66.99,342.96 66.94,337.34 C 66.89,331.71 71.41,327.27 73.46,321.43 C 75.51,315.59 73.51,311.96 77.18,308.14 C 80.85,304.32 86.17,304.97 91.82,302.35 C 97.47,299.73 99.73,295.31 105.43,295.05 C 111.14,294.79 114.35,298.95 120.33,301.07 C 126.32,303.19 131.34,301.90 135.36,305.65 C 139.38,309.40 137.94,314.06 140.45,319.83 C 142.95,325.60 147.73,328.84 147.89,334.50 Z" fill="none" stroke="#fde2b0" stroke-width="4.2" opacity="0.45" filter="url(#cell-train-amber-blur-rim)" />
+      <ellipse cx="89.50" cy="314.50" rx="18.00" ry="10.50" transform="rotate(-38 89.50 314.50)" fill="url(#cell-train-amber-top-sheen)" filter="url(#cell-train-amber-blur-soft)" />
+      <ellipse cx="77.00" cy="330.50" rx="8.00" ry="11.00" transform="rotate(-14 77.00 330.50)" fill="url(#cell-train-amber-top-sheen)" opacity="0.45" filter="url(#cell-train-amber-blur-soft)" />
+      <ellipse cx="107.20" cy="335.50" rx="23.00" ry="20.50" transform="rotate(-28 107.20 335.50)" fill="url(#cell-train-amber-perinuc-glow)" />
+      <g opacity="0.72">
+        <path d="M 84.30,324.40 C 84.40,320.90 86.40,317.80 90.00,316.00 C 92.20,314.90 94.10,314.90 94.50,315.70 C 94.90,316.50 93.30,317.30 91.20,318.20 C 88.20,319.60 86.60,321.80 86.30,324.50 C 86.10,325.60 84.20,325.50 84.30,324.40 Z" fill="#fcebd0" stroke="#cca373" stroke-width="0.85" stroke-linejoin="round" />
+        <path d="M 87.30,326.10 C 87.70,323.10 89.50,320.60 92.60,319.20 C 93.80,318.60 94.80,319.00 94.50,319.90 C 94.20,320.70 92.80,321.20 91.60,322.00 C 89.90,323.10 89.20,324.80 88.90,326.40 C 88.70,327.20 87.20,327.00 87.30,326.10 Z" fill="#fcebd0" stroke="#c89e6d" stroke-width="0.8" stroke-linejoin="round" />
+      </g>
+      <g opacity="0.82">
+        <path d="M 118.40,353.30 C 120.50,352.10 123.30,350.00 124.90,346.90 C 125.70,345.30 126.10,343.70 126.90,343.40 C 127.80,343.20 128.00,344.60 127.30,346.60 C 125.90,350.20 123.10,352.90 120.00,354.50 C 118.70,355.10 117.50,353.90 118.40,353.30 Z" fill="#f7ca8c" stroke="#be8647" stroke-width="0.9" stroke-linejoin="round" />
+        <path d="M 121.00,356.60 C 123.80,355.00 127.10,352.20 128.90,348.00 C 129.70,346.10 130.10,344.10 130.90,343.80 C 131.80,343.50 131.90,345.30 131.00,347.80 C 129.30,352.40 126.10,355.70 122.70,357.70 C 121.40,358.40 120.10,357.20 121.00,356.60 Z" fill="#f6c789" stroke="#ba8243" stroke-width="0.9" stroke-linejoin="round" />
+        <path d="M 123.40,359.30 C 126.30,357.90 129.80,355.20 131.60,350.90 C 132.40,348.90 132.80,347.00 133.40,346.70 C 134.10,346.40 134.20,348.10 133.30,350.60 C 131.60,355.20 128.40,358.40 124.80,360.20 C 123.60,360.70 122.60,359.70 123.40,359.30 Z" fill="#f5c384" stroke="#b98142" stroke-width="0.85" stroke-linejoin="round" />
+      </g>
+      <ellipse cx="106.20" cy="310.70" rx="2.40" ry="1.30" transform="rotate(14 106.20 310.70)" fill="#fae2aa" fill-opacity="0.78" stroke="#cca062" stroke-width="0.85" stroke-opacity="0.82" />
+      <ellipse cx="121.50" cy="313.60" rx="2.20" ry="1.25" transform="rotate(34 121.50 313.60)" fill="#fbd595" fill-opacity="0.65" stroke="#dca760" stroke-width="0.80" stroke-opacity="0.68" />
+      <ellipse cx="132.40" cy="329.20" rx="1.65" ry="3.20" transform="rotate(-12 132.40 329.20)" fill="#f5c47c" fill-opacity="0.78" stroke="#bf8844" stroke-width="0.90" stroke-opacity="0.85" />
+      <ellipse cx="100.30" cy="358.60" rx="2.90" ry="1.50" transform="rotate(11 100.30 358.60)" fill="#f6c77f" fill-opacity="0.78" stroke="#c38e4a" stroke-width="0.90" stroke-opacity="0.84" />
+      <ellipse cx="82.20" cy="339.40" rx="1.45" ry="2.40" transform="rotate(-18 82.20 339.40)" fill="#fae0a8" fill-opacity="0.78" stroke="#c89a58" stroke-width="0.85" stroke-opacity="0.82" />
+    </g>
+    <g id="cell-train-amber-nucleus">
+      <path d="M 124.00,335.50 C 123.70,338.39 122.68,341.46 121.12,343.65 C 119.55,345.84 116.95,347.29 114.60,348.66 C 112.25,350.04 109.74,351.54 107.00,351.90 C 104.26,352.26 100.78,352.05 98.15,350.83 C 95.52,349.61 92.61,347.15 91.24,344.60 C 89.86,342.05 89.52,338.32 89.90,335.50 C 90.28,332.68 91.90,329.88 93.49,327.70 C 95.08,325.52 97.20,323.87 99.45,322.42 C 101.70,320.97 104.21,319.48 107.00,319.00 C 109.79,318.52 113.54,318.35 116.20,319.57 C 118.86,320.78 121.63,323.64 122.93,326.30 C 124.23,328.96 124.30,332.61 124.00,335.50 Z" fill="url(#cell-train-amber-nuc-fill)" stroke="none" />
+      <g clip-path="url(#cell-train-amber-nuc-clip)">
+        <ellipse cx="113.50" cy="342.50" rx="16.50" ry="13.50" transform="rotate(-25 113.50 342.50)" fill="url(#cell-train-amber-nuc-shadow)" />
+        <ellipse cx="99.00" cy="325.40" rx="8.20" ry="5.60" transform="rotate(-36 99.00 325.40)" fill="url(#cell-train-amber-nuc-spec)" filter="url(#cell-train-amber-blur-soft)" />
+      </g>
+      <path d="M 124.00,335.50 C 123.70,338.39 122.68,341.46 121.12,343.65 C 119.55,345.84 116.95,347.29 114.60,348.66 C 112.25,350.04 109.74,351.54 107.00,351.90 C 104.26,352.26 100.78,352.05 98.15,350.83 C 95.52,349.61 92.61,347.15 91.24,344.60 C 89.86,342.05 89.52,338.32 89.90,335.50 C 90.28,332.68 91.90,329.88 93.49,327.70 C 95.08,325.52 97.20,323.87 99.45,322.42 C 101.70,320.97 104.21,319.48 107.00,319.00 C 109.79,318.52 113.54,318.35 116.20,319.57 C 118.86,320.78 121.63,323.64 122.93,326.30 C 124.23,328.96 124.30,332.61 124.00,335.50 Z" fill="none" stroke="url(#cell-train-amber-nuc-rim)" stroke-width="1.50" stroke-linejoin="round" />
+    </g>
+    <path d="M 147.89,334.50 C 148.04,340.16 143.47,342.50 141.22,348.12 C 138.97,353.75 140.54,358.70 136.62,362.62 C 132.69,366.53 127.55,365.39 121.59,367.68 C 115.62,369.98 112.59,374.08 106.81,374.09 C 101.03,374.11 98.42,370.00 92.70,367.74 C 86.98,365.48 82.01,366.43 78.21,362.79 C 74.41,359.15 75.95,354.64 73.70,349.55 C 71.44,344.46 66.99,342.96 66.94,337.34 C 66.89,331.71 71.41,327.27 73.46,321.43 C 75.51,315.59 73.51,311.96 77.18,308.14 C 80.85,304.32 86.17,304.97 91.82,302.35 C 97.47,299.73 99.73,295.31 105.43,295.05 C 111.14,294.79 114.35,298.95 120.33,301.07 C 126.32,303.19 131.34,301.90 135.36,305.65 C 139.38,309.40 137.94,314.06 140.45,319.83 C 142.95,325.60 147.73,328.84 147.89,334.50 Z" fill="none" stroke="url(#cell-train-amber-membrane-stroke)" stroke-width="1.65" stroke-linejoin="round" />
+  </g>
+  <g id="cell-train-lavender" transform="translate(122, 232) scale(0.92) translate(-161, -287)">
+    <use href="#cell-train-lavender-silhouette" fill="url(#cell-train-lavender-cyto)" />
+    <g clip-path="url(#cell-train-lavender-clip)">
+      <ellipse cx="222.00" cy="347.50" rx="31.00" ry="29.00" fill="url(#cell-train-lavender-shadow)" />
+      <circle cx="211.60" cy="333.20" r="35.10" fill="none" stroke="url(#cell-train-lavender-inner-rim)" stroke-width="2.40" />
+      <ellipse cx="194.00" cy="312.50" rx="18.00" ry="14.50" transform="rotate(-38 194.00 312.50)" fill="url(#cell-train-lavender-spec-main)" />
+      <ellipse cx="214.00" cy="306.80" rx="9.50" ry="5.20" transform="rotate(6 214.00 306.80)" fill="url(#cell-train-lavender-spec-top)" />
+      <ellipse cx="202.00" cy="309.50" rx="2.70" ry="1.80" transform="rotate(-14 202.00 309.50)" fill="url(#cell-train-lavender-vesicle)" stroke="#9e93bd" stroke-width="0.90" opacity="0.78" />
+      <ellipse cx="229.50" cy="313.80" rx="4.40" ry="2.20" transform="rotate(42 229.50 313.80)" fill="url(#cell-train-lavender-vesicle)" stroke="#8b7ca9" stroke-width="1.05" opacity="0.88" />
+      <ellipse cx="237.40" cy="335.50" rx="2.00" ry="3.10" transform="rotate(14 237.40 335.50)" fill="url(#cell-train-lavender-vesicle)" stroke="#8e82ae" stroke-width="0.90" opacity="0.72" />
+      <ellipse cx="234.30" cy="348.50" rx="2.30" ry="3.50" transform="rotate(34 234.30 348.50)" fill="url(#cell-train-lavender-vesicle)" stroke="#8575a3" stroke-width="1.05" opacity="0.88" />
+      <g transform="translate(218.50 360.50) rotate(-14)">
+        <ellipse cx="0" cy="0" rx="5.10" ry="2.45" fill="url(#cell-train-lavender-vesicle)" stroke="#80719d" stroke-width="1.05" opacity="0.90" />
+        <path d="M -3.10,0.10 C -1.20,0.45 1.20,-0.35 3.10,0.05" fill="none" stroke="#8c7ca9" stroke-width="0.80" stroke-linecap="round" opacity="0.75" />
+      </g>
+      <ellipse cx="198.50" cy="356.50" rx="3.20" ry="1.90" transform="rotate(30 198.50 356.50)" fill="url(#cell-train-lavender-vesicle)" stroke="#8c7da8" stroke-width="1.00" opacity="0.85" />
+      <ellipse cx="186.60" cy="340.50" rx="1.85" ry="2.80" transform="rotate(-12 186.60 340.50)" fill="url(#cell-train-lavender-vesicle)" stroke="#9a8fb8" stroke-width="0.90" opacity="0.70" />
+      <ellipse cx="187.50" cy="326.00" rx="1.90" ry="4.40" transform="rotate(14 187.50 326.00)" fill="url(#cell-train-lavender-vesicle)" stroke="#a399c1" stroke-width="0.85" opacity="0.52" />
+    </g>
+    <path d="       M 211.80,317.10       C 221.60,317.00 229.30,324.60 229.30,334.40       C 229.30,344.20 221.70,351.80 211.80,351.80       C 201.90,351.80 194.20,344.30 194.30,334.50       C 194.40,324.70 202.00,317.20 211.80,317.10       Z" fill="url(#cell-train-lavender-nuc-fill)" stroke="url(#cell-train-lavender-nuc-rim)" stroke-width="1.35" />
+    <ellipse cx="204.20" cy="325.00" rx="6.80" ry="5.00" transform="rotate(-38 204.20 325.00)" fill="url(#cell-train-lavender-nuc-glint)" />
+    <use href="#cell-train-lavender-silhouette" fill="none" stroke="url(#cell-train-lavender-outline)" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="transcriptome-spectrum-train">
+    <g id="transcriptome-spectrum-train-bars" transform="translate(-37, -51)">
+      <rect x="84.2" y="414.2" width="4.2" height="10.8" fill="#89acc5" />
+      <rect x="91.9" y="401.0" width="4.2" height="24.0" fill="#83a6c3" />
+      <rect x="99.6" y="407.9" width="4.2" height="17.1" fill="#b184c2" />
+      <rect x="107.3" y="415.6" width="4.2" height="9.4" fill="#8fa5c4" />
+      <rect x="115.0" y="410.2" width="4.2" height="14.8" fill="#89acc5" />
+      <rect x="122.7" y="392.0" width="4.3" height="33.0" fill="#83acc9" />
+      <rect x="130.4" y="398.8" width="4.3" height="26.2" fill="#b184c2" />
+      <rect x="138.0" y="411.2" width="4.2" height="13.8" fill="#87a6c2" />
+      <rect x="145.8" y="418.2" width="4.2" height="6.8" fill="#b184c2" />
+      <rect x="153.5" y="416.7" width="4.1" height="8.3" fill="#8ba6c3" />
+      <rect x="161.1" y="410.4" width="4.2" height="14.6" fill="#89acc5" />
+      <rect x="168.8" y="403.6" width="4.2" height="21.4" fill="#89acc5" />
+      <rect x="176.5" y="394.2" width="4.3" height="30.8" fill="#b184c2" />
+      <rect x="184.1" y="402.3" width="4.2" height="22.7" fill="#8d9fc0" />
+      <rect x="191.8" y="413.6" width="4.2" height="11.4" fill="#87a6c2" />
+      <rect x="199.6" y="417.4" width="4.2" height="7.6" fill="#b184c2" />
+      <rect x="207.2" y="410.3" width="4.2" height="14.7" fill="#89acc5" />
+      <rect x="214.9" y="402.7" width="4.2" height="22.3" fill="#89acc5" />
+      <rect x="222.6" y="393.0" width="4.3" height="32.0" fill="#9c87be" />
+      <rect x="230.2" y="405.8" width="4.2" height="19.2" fill="#89acc5" />
+    </g>
+    <line x1="42.5" y1="374.2" x2="201.5" y2="374.2" stroke="#4f6378" stroke-width="2.4" stroke-linecap="round" />
+    <text x="122" y="402" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#111822" text-anchor="middle">Transcriptome Profiles</text>
+  </g>
+  <g id="modality-card-text">
+    <rect x="18" y="498" width="208" height="70" rx="12" ry="12" fill="#ffffff" stroke="#e4eaf2" stroke-width="0.9" filter="url(#modality-card-text-shadow)" />
+    <g id="modality-card-text-icon" transform="translate(-38, -46)">
+      <path d="M 79.5 558.8            L 99.8 558.8            L 109.2 569.1            L 109.2 597.4            A 2.8 2.8 0 0 1 106.4 600.2            L 79.5 600.2            A 2.8 2.8 0 0 1 76.7 597.4            L 76.7 561.6            A 2.8 2.8 0 0 1 79.5 558.8 Z" fill="url(#modality-card-text-paper-grad)" stroke="#6d7a89" stroke-width="1.6" stroke-linejoin="round" />
+      <path d="M 99.8 558.8            L 99.8 567.7            A 1.4 1.4 0 0 0 101.2 569.1            L 109.2 569.1 Z" fill="url(#modality-card-text-flap-grad)" stroke="#6d7a89" stroke-width="1.5" stroke-linejoin="round" />
+      <g stroke="#7a8896" stroke-width="2" stroke-linecap="round">
+        <line x1="83.3" y1="569.5" x2="93.2" y2="569.5" />
+        <line x1="83.3" y1="574.1" x2="103.0" y2="574.1" />
+        <line x1="83.3" y1="578.6" x2="103.0" y2="578.6" />
+        <line x1="83.3" y1="583.2" x2="103.0" y2="583.2" />
+        <line x1="83.3" y1="587.7" x2="103.0" y2="587.7" />
+        <line x1="83.3" y1="592.3" x2="93.6" y2="592.3" />
+      </g>
+    </g>
+    <text x="92" y="540" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#111822">Gene Text</text>
+  </g>
+  <g id="modality-card-protein">
+    <rect x="18" y="584" width="208" height="70" rx="12" ry="12" fill="#ffffff" stroke="#e4eaf2" stroke-width="0.9" filter="url(#modality-card-protein-card-shadow)" />
+    <g id="modality-card-protein-icon" transform="translate(-40, -36)" stroke-linejoin="round" stroke-linecap="round">
+      <g id="modality-card-protein-helix-purple">
+        <path d="M 74.2,670.6 C 72.7,667.2 71.7,664.0 71.7,661.5 C 71.7,660.1 72.3,658.9 73.6,658.4                  L 75.0,660.8 C 74.1,661.2 73.7,662.2 73.8,663.6 C 73.9,665.8 74.6,668.2 75.1,670.4                  C 74.9,670.9 74.4,671.0 74.2,670.6 Z" fill="url(#modality-card-protein-purple-tail)" stroke="#4b4675" stroke-width="0.85" />
+        <path d="M 86.2,661.8 C 87.9,660.1 87.8,657.6 86.5,655.6 C 85.4,653.8 83.8,652.4 82.0,651.5                  L 81.2,654.2 C 82.6,655.2 83.7,656.6 84.3,658.2 C 84.8,659.6 84.2,661.4 83.0,662.5 Z" fill="url(#modality-card-protein-purple-back)" stroke="#4b4675" stroke-width="0.85" />
+        <path d="M 94.8,652.8 C 96.1,651.1 95.8,648.8 94.3,646.9 C 93.0,645.2 91.2,644.1 89.2,643.7                  L 88.8,646.6 C 90.4,647.3 91.6,648.6 92.3,650.0 C 92.9,651.3 92.4,652.6 91.3,653.7 Z" fill="url(#modality-card-protein-purple-back)" stroke="#4b4675" stroke-width="0.85" />
+        <path d="M 102.0,645.0 C 103.2,643.2 102.9,640.5 101.6,638.5 C 100.7,637.1 99.6,636.2 98.4,635.7                  C 99.7,634.7 101.4,634.4 103.5,635.2 C 105.2,635.8 106.9,636.1 108.5,636.0                  C 108.6,636.5 108.4,636.9 107.8,637.0 C 105.8,637.2 103.8,636.8 102.0,636.2                  C 100.8,635.8 99.7,636.1 99.3,637.2 C 98.8,638.4 99.4,639.8 100.2,641.2                  C 101.0,642.5 100.6,644.2 99.5,645.4 Z" fill="url(#modality-card-protein-purple-back)" stroke="#4b4675" stroke-width="0.85" />
+        <path d="M 96.9,638.8 C 96.4,637.2 97.4,635.4 99.4,634.7 C 100.8,634.2 102.2,634.6 103.4,635.3                  C 101.9,635.5 100.5,635.7 99.6,636.7 C 98.8,637.6 98.9,638.9 99.6,640.1                  L 97.6,640.4 C 97.2,639.9 97.0,639.3 96.9,638.8 Z" fill="url(#modality-card-protein-purple-front)" stroke="#4b4675" stroke-width="0.8" />
+        <path d="M 72.1,659.8 C 73.4,657.6 76.2,656.8 79.1,657.7 C 81.8,658.5 84.3,660.1 86.7,660.8                  C 86.4,662.7 84.6,664.2 82.4,664.2 C 80.2,664.2 78.3,662.7 76.3,661.7                  C 74.6,660.9 73.1,661.1 72.1,662.2 C 71.7,661.4 71.8,660.5 72.1,659.8 Z" fill="url(#modality-card-protein-purple-front)" stroke="#4b4675" stroke-width="0.9" />
+        <path d="M 74.0,659.4 C 76.0,658.5 78.5,659.0 80.8,660.4 C 82.2,661.2 83.4,662.0 84.4,662.3                  C 83.0,662.9 81.2,662.5 79.5,661.5 C 77.5,660.3 75.5,659.8 73.8,660.3 Z" fill="url(#modality-card-protein-purple-spec)" />
+        <path d="M 81.2,652.5 C 82.4,649.8 85.2,648.6 88.2,649.5 C 90.8,650.3 93.1,651.7 95.3,651.9                  C 95.0,653.9 93.2,655.3 91.0,655.3 C 88.8,655.3 87.0,653.8 85.1,653.0                  C 83.4,652.3 82.1,652.9 81.3,654.4 C 80.9,653.7 80.9,653.1 81.2,652.5 Z" fill="url(#modality-card-protein-purple-front)" stroke="#4b4675" stroke-width="0.9" />
+        <path d="M 83.2,651.2 C 85.1,650.1 87.6,650.6 89.8,651.9 C 91.1,652.7 92.2,653.3 93.2,653.5                  C 91.8,654.2 90.0,653.8 88.4,652.9 C 86.5,651.8 84.6,651.4 83.0,652.1 Z" fill="url(#modality-card-protein-purple-spec)" />
+        <path d="M 88.9,644.8 C 90.2,642.1 93.0,641.0 95.9,641.9 C 98.4,642.7 100.5,644.0 102.6,644.2                  C 102.3,646.2 100.6,647.7 98.4,647.7 C 96.3,647.7 94.6,646.3 92.7,645.4                  C 91.1,644.7 89.8,645.3 89.0,646.7 C 88.6,646.0 88.6,645.4 88.9,644.8 Z" fill="url(#modality-card-protein-purple-front)" stroke="#4b4675" stroke-width="0.9" />
+        <path d="M 91.0,643.5 C 92.8,642.5 95.2,643.0 97.4,644.3 C 98.6,645.0 99.6,645.6 100.6,645.8                  C 99.2,646.5 97.5,646.1 96.0,645.2 C 94.1,644.1 92.3,643.7 90.8,644.4 Z" fill="url(#modality-card-protein-purple-spec)" />
+      </g>
+      <g id="modality-card-protein-helix-teal">
+        <path d="M 85.4,675.1 C 87.8,674.8 90.5,674.8 93.0,675.0 C 94.6,675.1 95.6,674.2 95.8,672.6                  C 96.0,671.0 94.9,669.2 93.4,667.8 L 96.5,666.8 C 98.0,668.8 98.7,671.5 97.9,673.8                  C 97.2,675.8 95.3,676.8 93.1,676.5 C 90.4,676.1 87.8,675.9 85.4,675.8                  C 85.1,675.6 85.1,675.2 85.4,675.1 Z" fill="url(#modality-card-protein-teal-tail)" stroke="#265c6c" stroke-width="0.85" />
+        <path d="M 104.5,666.8 C 105.7,665.2 105.5,662.8 104.0,661.0 C 102.7,659.4 100.8,658.4 98.8,658.0                  L 98.3,660.7 C 99.9,661.4 101.2,662.7 101.9,664.2 C 102.5,665.4 102.0,666.8 100.9,667.8 Z" fill="url(#modality-card-protein-teal-back)" stroke="#265c6c" stroke-width="0.85" />
+        <path d="M 110.7,659.0 C 111.9,657.3 111.6,654.9 110.1,653.2 C 108.8,651.7 106.9,650.7 104.8,650.4                  L 104.3,653.1 C 105.9,653.8 107.2,655.0 107.9,656.5 C 108.5,657.8 108.0,659.1 107.0,660.1 Z" fill="url(#modality-card-protein-teal-back)" stroke="#265c6c" stroke-width="0.85" />
+        <path d="M 115.3,652.2 C 115.7,650.0 114.6,647.8 113.1,646.0 C 112.1,644.8 111.9,643.5 112.6,642.2                  C 113.0,641.5 113.5,640.9 113.8,640.4 C 113.4,640.2 112.9,640.3 112.5,640.8                  C 111.2,642.3 110.4,644.2 111.1,646.2 C 111.7,647.8 112.9,649.2 113.4,650.9 Z" fill="url(#modality-card-protein-teal-tail)" stroke="#265c6c" stroke-width="0.85" />
+        <path d="M 91.5,666.6 C 92.7,664.0 95.4,663.1 98.2,664.0 C 100.7,664.8 102.8,666.0 104.9,666.1                  C 104.6,668.0 102.9,669.3 100.8,669.2 C 98.7,669.1 97.0,667.8 95.1,667.1                  C 93.6,666.5 92.3,667.0 91.6,668.3 C 91.2,667.7 91.2,667.1 91.5,666.6 Z" fill="url(#modality-card-protein-teal-front)" stroke="#265c6c" stroke-width="0.9" />
+        <path d="M 93.5,665.3 C 95.3,664.4 97.6,664.9 99.8,666.1 C 101.0,666.8 102.1,667.4 103.0,667.5                  C 101.6,668.2 99.9,667.8 98.4,667.0 C 96.6,666.0 94.8,665.6 93.3,666.2 Z" fill="url(#modality-card-protein-teal-spec)" />
+        <path d="M 98.0,658.6 C 99.2,656.0 102.0,655.2 104.8,656.1 C 107.2,656.9 109.2,658.1 111.2,658.2                  C 110.9,660.1 109.2,661.4 107.1,661.3 C 105.0,661.2 103.3,659.9 101.5,659.2                  C 100.0,658.6 98.7,659.1 98.0,660.4 C 97.6,659.8 97.7,659.2 98.0,658.6 Z" fill="url(#modality-card-protein-teal-front)" stroke="#265c6c" stroke-width="0.9" />
+        <path d="M 99.9,657.4 C 101.7,656.5 104.1,657.0 106.2,658.2 C 107.4,658.9 108.4,659.4 109.3,659.6                  C 108.0,660.2 106.3,659.9 104.8,659.0 C 103.0,658.0 101.2,657.6 99.8,658.3 Z" fill="url(#modality-card-protein-teal-spec)" />
+        <path d="M 103.8,652.1 C 105.0,649.6 107.8,648.9 110.5,649.8 C 112.7,650.5 114.2,651.5 115.6,651.6                  C 115.3,653.5 113.7,654.9 111.7,654.8 C 109.7,654.7 108.2,653.4 106.5,652.7                  C 105.2,652.1 104.3,652.7 103.8,653.9 C 103.4,653.3 103.5,652.6 103.8,652.1 Z" fill="url(#modality-card-protein-teal-front)" stroke="#265c6c" stroke-width="0.9" />
+        <path d="M 105.7,651.0 C 107.4,650.2 109.7,650.7 111.7,651.9 C 112.8,652.5 113.7,653.0 114.5,653.1                  C 113.3,653.8 111.7,653.4 110.2,652.6 C 108.5,651.6 106.9,651.3 105.5,651.9 Z" fill="url(#modality-card-protein-teal-spec)" />
+      </g>
+    </g>
+    <g id="modality-card-protein-text" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#111822">
+      <text x="92" y="613.5">Protein</text>
+      <text x="92" y="636.5">Sequence</text>
+    </g>
+  </g>
+  <g id="modality-card-ppi">
+    <rect x="18" y="670" width="208" height="70" rx="12" ry="12" fill="#ffffff" stroke="#e4eaf2" stroke-width="0.9" filter="url(#modality-card-ppi-card-shadow)" />
+    <g id="modality-card-ppi-icon" transform="translate(-38, -25)">
+      <g filter="url(#modality-card-ppi-glow)" opacity="0.46">
+        <polygon points="78.5,717.5 101.8,713.5 111.6,733.5 96.9,748.4 74.9,739.9" fill="#9ce8f7" fill-opacity="0.45" stroke="#7cdbf2" stroke-width="4.5" stroke-linejoin="round" />
+        <circle cx="92.5" cy="730.5" r="7.5" fill="#7cdbf2" />
+        <circle cx="78.5" cy="717.5" r="6.2" fill="#7cdbf2" />
+        <circle cx="101.8" cy="713.5" r="6.2" fill="#7cdbf2" />
+        <circle cx="111.6" cy="733.5" r="6.2" fill="#7cdbf2" />
+        <circle cx="96.9" cy="748.4" r="6.0" fill="#7cdbf2" />
+        <circle cx="74.9" cy="739.9" r="5.8" fill="#7cdbf2" />
+      </g>
+      <g stroke="#4e7fa3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <polygon points="78.5,717.5 101.8,713.5 111.6,733.5 96.9,748.4 74.9,739.9" />
+        <line x1="92.5" y1="730.5" x2="78.5" y2="717.5" />
+        <line x1="92.5" y1="730.5" x2="101.8" y2="713.5" />
+        <line x1="92.5" y1="730.5" x2="111.6" y2="733.5" />
+        <line x1="92.5" y1="730.5" x2="96.9" y2="748.4" />
+        <line x1="92.5" y1="730.5" x2="74.9" y2="739.9" />
+      </g>
+      <g id="modality-card-ppi-nodes-outer">
+        <circle cx="78.5" cy="717.5" r="4.5" fill="url(#modality-card-ppi-sphere-outer)" stroke="#386f96" stroke-width="1.2" />
+        <ellipse cx="77.2" cy="715.8" rx="1.9" ry="1.25" transform="rotate(-24 77.2 715.8)" fill="url(#modality-card-ppi-specular)" />
+        <circle cx="101.8" cy="713.5" r="4.5" fill="url(#modality-card-ppi-sphere-outer)" stroke="#386f96" stroke-width="1.2" />
+        <ellipse cx="100.5" cy="711.8" rx="1.9" ry="1.25" transform="rotate(-24 100.5 711.8)" fill="url(#modality-card-ppi-specular)" />
+        <circle cx="111.6" cy="733.5" r="4.5" fill="url(#modality-card-ppi-sphere-outer)" stroke="#386f96" stroke-width="1.2" />
+        <ellipse cx="110.3" cy="731.8" rx="1.9" ry="1.25" transform="rotate(-24 110.3 731.8)" fill="url(#modality-card-ppi-specular)" />
+        <circle cx="96.9" cy="748.4" r="4.4" fill="url(#modality-card-ppi-sphere-outer)" stroke="#386f96" stroke-width="1.2" />
+        <ellipse cx="95.6" cy="746.7" rx="1.85" ry="1.2" transform="rotate(-24 95.6 746.7)" fill="url(#modality-card-ppi-specular)" />
+        <circle cx="74.9" cy="739.9" r="4.3" fill="url(#modality-card-ppi-sphere-outer)" stroke="#386f96" stroke-width="1.2" />
+        <ellipse cx="73.7" cy="738.3" rx="1.8" ry="1.15" transform="rotate(-24 73.7 738.3)" fill="url(#modality-card-ppi-specular)" />
+      </g>
+      <g id="modality-card-ppi-node-center">
+        <circle cx="92.5" cy="730.5" r="5.8" fill="url(#modality-card-ppi-sphere-center)" stroke="#386f96" stroke-width="1.25" />
+        <ellipse cx="90.9" cy="728.3" rx="2.55" ry="1.65" transform="rotate(-24 90.9 728.3)" fill="url(#modality-card-ppi-specular)" />
+      </g>
+    </g>
+    <text x="92" y="712" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#111822">PPI Network</text>
+  </g>
+  <g id="encoders-block" font-family="Helvetica, Arial, sans-serif">
+    <g id="encoders-block-conn-cell">
+      <path d="M 218,210 Q 228,210 228,222 L 228,356 Q 228,368 218,368" fill="none" stroke="#8ab0d2" stroke-width="2.4" stroke-linecap="round" />
+      <line x1="228" y1="289" x2="237" y2="289" stroke="#538bbf" stroke-width="2.6" stroke-linecap="round" />
+      <polygon points="235,283.5 244,289 235,294.5" fill="#538bbf" />
+    </g>
+    <g id="encoders-block-conn-gene">
+      <path d="M 226,533 L 230,533 Q 234,533 234,539 L 234,699 Q 234,705 230,705 L 226,705" fill="none" stroke="#9996ce" stroke-width="2.4" stroke-linecap="round" />
+      <line x1="226" y1="619" x2="237" y2="619" stroke="#6c67b8" stroke-width="2.6" stroke-linecap="round" />
+      <polygon points="235,613.5 244,619 235,624.5" fill="#6c67b8" />
+    </g>
+    <g id="encoders-block-cell-card">
+      <rect x="244" y="244" width="122" height="90" rx="12" ry="12" fill="#ffffff" stroke="#bdd4e8" stroke-width="1.3" filter="url(#encoders-block-shadow)" />
+      <path d="M 256,244 L 354,244 A 12,12 0 0 1 366,251 L 244,251 A 12,12 0 0 1 256,244 Z" fill="url(#encoders-block-cell-bar)" />
+      <text x="305" y="275" text-anchor="middle" font-size="16.8" font-weight="700" fill="#153759">Cell Encoder</text>
+      <rect x="259" y="284" width="92" height="19" rx="5" fill="#eef5fc" stroke="#cde0f2" stroke-width="1" />
+      <rect x="263.5" y="288" width="10" height="11" rx="2" fill="#2b6ca8" />
+      <rect x="275.5" y="288" width="10" height="11" rx="2" fill="#7ab2e0" />
+      <rect x="287.5" y="288" width="10" height="11" rx="2" fill="#4485bf" />
+      <rect x="299.5" y="288" width="10" height="11" rx="2" fill="#a8cef0" />
+      <rect x="311.5" y="288" width="10" height="11" rx="2" fill="#2c659c" />
+      <rect x="323.5" y="288" width="10" height="11" rx="2" fill="#66a1d4" />
+      <rect x="335.5" y="288" width="10" height="11" rx="2" fill="#8dc0e8" />
+      <text x="305" y="322.5" text-anchor="middle" font-size="15" font-weight="700" fill="#446587">Cell State</text>
+    </g>
+    <g id="encoders-block-gene-card">
+      <rect x="244" y="574" width="122" height="90" rx="12" ry="12" fill="#ffffff" stroke="#c8c5ea" stroke-width="1.3" filter="url(#encoders-block-shadow)" />
+      <path d="M 256,574 L 354,574 A 12,12 0 0 1 366,581 L 244,581 A 12,12 0 0 1 256,574 Z" fill="url(#encoders-block-gene-bar)" />
+      <text x="305" y="605" text-anchor="middle" font-size="16.8" font-weight="700" fill="#272459">Gene Encoder</text>
+      <rect x="259" y="614" width="92" height="19" rx="5" fill="#f1f0fc" stroke="#d5d2f2" stroke-width="1" />
+      <rect x="263.5" y="618" width="10" height="11" rx="2" fill="#524da1" />
+      <rect x="275.5" y="618" width="10" height="11" rx="2" fill="#9a95dc" />
+      <rect x="287.5" y="618" width="10" height="11" rx="2" fill="#6c66bd" />
+      <rect x="299.5" y="618" width="10" height="11" rx="2" fill="#bfbbed" />
+      <rect x="311.5" y="618" width="10" height="11" rx="2" fill="#464191" />
+      <rect x="323.5" y="618" width="10" height="11" rx="2" fill="#827dc9" />
+      <rect x="335.5" y="618" width="10" height="11" rx="2" fill="#a8a3e3" />
+      <text x="305" y="652.5" text-anchor="middle" font-size="15" font-weight="700" fill="#534f85">Gene Repr.</text>
+    </g>
+  </g>
+  <g id="flow-ribbon-upper">
+    <path d="M 366,289 C 384,289 374,392 388,392" fill="none" stroke="url(#flow-ribbon-upper-grad)" stroke-width="6.5" stroke-linecap="butt" />
+    <path d="M 367,288 C 383,288 375,391 387,391" fill="none" stroke="#e4f2fc" stroke-width="1.5" stroke-linecap="butt" opacity="0.62" />
+    <polygon points="385,384.5 398,392 385,399.5" fill="#4a86c2" />
+  </g>
+  <g id="flow-ribbon-lower">
+    <path d="M 366,619 C 384,619 374,460 388,460" fill="none" stroke="url(#flow-ribbon-lower-grad)" stroke-width="6.5" stroke-linecap="butt" />
+    <path d="M 367,618 C 383,618 375,459 387,459" fill="none" stroke="#eeecfd" stroke-width="1.5" stroke-linecap="butt" opacity="0.62" />
+    <polygon points="385,452.5 398,460 385,467.5" fill="#605ab3" />
+  </g>
+  <g id="aux-arrow-top">
+    <line x1="486" y1="328" x2="486" y2="251" stroke="#7c8795" stroke-width="2.4" stroke-dasharray="5.5 4.2" stroke-linecap="butt" />
+    <polygon points="486,238 478.5,252 493.5,252" fill="#7c8795" />
+  </g>
+  <g id="aux-arrow-bottom">
+    <line x1="486" y1="522" x2="486" y2="625" stroke="#7c8795" stroke-width="2.4" stroke-dasharray="5.5 4.2" stroke-linecap="butt" />
+    <polygon points="486,638 478.5,624 493.5,624" fill="#7c8795" />
+  </g>
+  <g id="aux-pill-essentiality">
+    <rect x="376" y="132" width="220" height="104" rx="52" ry="52" fill="#e6ebef" stroke="#7e8a96" stroke-width="2" stroke-dasharray="6.7 3.3" stroke-dashoffset="1.5" />
+    <text x="486" y="160" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" letter-spacing="0.01em" fill="#3f4c59">AUXILIARY (TRAIN ONLY)</text>
+    <g id="aux-pill-essentiality-icon" transform="translate(14, -71)">
+      <path d="M 392.4 250.2 V 284.7 H 429.5" fill="none" stroke="#5d6b78" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="397.6" y="268.0" width="6.5" height="6.8" fill="#c5d0da" />
+      <rect x="397.6" y="274.8" width="6.5" height="6.2" fill="#6a7b89" />
+      <rect x="397.6" y="268.0" width="6.5" height="13.0" rx="0.6" ry="0.6" fill="none" stroke="#5e6d7b" stroke-width="1.4" stroke-linejoin="round" />
+      <rect x="408.4" y="261.2" width="6.5" height="10.3" fill="#ccd6df" />
+      <rect x="408.4" y="271.5" width="6.5" height="9.5" fill="#6d7e8d" />
+      <rect x="408.4" y="261.2" width="6.5" height="19.8" rx="0.6" ry="0.6" fill="none" stroke="#5e6d7b" stroke-width="1.4" stroke-linejoin="round" />
+      <rect x="419.3" y="252.2" width="6.5" height="28.8" rx="0.6" ry="0.6" fill="#b6c3ce" stroke="#5e6d7b" stroke-width="1.4" stroke-linejoin="round" />
+    </g>
+    <text x="456" y="191" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#2d3a47">Gene</text>
+    <text x="456" y="215" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#2d3a47">Essentiality</text>
+  </g>
+  <g id="aux-pill-perturbseq">
+    <rect x="376" y="640" width="220" height="104" rx="52" ry="52" fill="#e6ebef" stroke="#7e8a96" stroke-width="2" stroke-dasharray="6.7 3.3" stroke-dashoffset="1.5" />
+    <text x="486" y="668" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" letter-spacing="0.01em" fill="#3f4c59">AUXILIARY (TRAIN ONLY)</text>
+    <g id="aux-pill-perturbseq-icon" transform="translate(14, 34)">
+      <line x1="409.5" y1="665.5" x2="416.8" y2="660.2" stroke="#5d6b78" stroke-width="1.7" stroke-linecap="round" />
+      <circle cx="419.5" cy="658.2" r="4.1" fill="url(#aux-pill-perturbseq-cell)" stroke="#5d6b78" stroke-width="1.5" />
+      <circle cx="400.5" cy="674.2" r="12.5" fill="url(#aux-pill-perturbseq-cell)" stroke="#5d6b78" stroke-width="1.7" />
+      <circle cx="400.5" cy="674.2" r="5.5" fill="url(#aux-pill-perturbseq-nuc)" stroke="#7e8b9a" stroke-width="0.9" />
+      <ellipse cx="395.5" cy="668.2" rx="3.0" ry="1.8" transform="rotate(-35 395.5 668.2)" fill="#ffffff" opacity="0.65" />
+      <line x1="416.5" y1="674.2" x2="430.5" y2="674.2" stroke="#5d6b78" stroke-width="1.9" stroke-linecap="round" />
+      <polyline points="426.2,670.4 431.2,674.2 426.2,678.0" fill="none" stroke="#5d6b78" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="456" y="699" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#2d3a47">Perturb-seq</text>
+    <text x="456" y="723" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#2d3a47">Response</text>
+  </g>
+  <g id="primary-arrow-in">
+    <rect x="574" y="421.5" width="12" height="7" fill="url(#primary-arrow-in-grad)" />
+    <polygon points="584,414 596,425 584,436" fill="#b52d38" />
+  </g>
+  <g id="fusion-hub" font-family="Helvetica, Arial, sans-serif">
+    <rect x="402" y="334" width="168" height="182" rx="22" ry="22" fill="#c4daf6" opacity="0.48" filter="url(#fusion-hub-aura)" />
+    <rect x="398" y="330" width="176" height="190" rx="20" ry="20" fill="url(#fusion-hub-bg)" stroke="url(#fusion-hub-border)" stroke-width="2" filter="url(#fusion-hub-card-shadow)" />
+    <rect x="407" y="341" width="158" height="24" rx="12" fill="#e6eef9" />
+    <text x="486" y="357" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="0.02em" fill="#2b4b73">MULTIMODAL FUSION</text>
+    <text x="486" y="390" text-anchor="middle" font-size="21" font-weight="700" fill="#0f2440">Cell × Gene</text>
+    <text x="486" y="415" text-anchor="middle" font-size="21" font-weight="700" fill="#0f2440">Context Fusion</text>
+    <g id="fusion-hub-schematic">
+      <rect x="409" y="429" width="154" height="50" rx="10" fill="#ffffff" stroke="#d4e0f0" stroke-width="1" />
+      <rect x="417" y="441" width="7.5" height="26" rx="2" fill="#3a7ab8" />
+      <rect x="426" y="441" width="7.5" height="26" rx="2" fill="#77b0df" />
+      <rect x="435" y="441" width="7.5" height="26" rx="2" fill="#5091cc" />
+      <text x="452" y="460" text-anchor="middle" font-size="17" font-weight="700" fill="#4d607a">×</text>
+      <rect x="462" y="441" width="7.5" height="26" rx="2" fill="#5e59ad" />
+      <rect x="471" y="441" width="7.5" height="26" rx="2" fill="#9893dc" />
+      <rect x="480" y="441" width="7.5" height="26" rx="2" fill="#746ec4" />
+      <line x1="494" y1="454" x2="508" y2="454" stroke="#53657d" stroke-width="2.2" stroke-linecap="round" />
+      <polygon points="506,449.5 514,454 506,458.5" fill="#53657d" />
+      <rect x="518" y="438" width="38" height="32" rx="5.5" fill="#fdf2f3" stroke="#d68c94" stroke-width="1.1" />
+      <rect x="522.5" y="442" width="8" height="24" rx="2" fill="#487bb8" />
+      <rect x="533" y="442" width="8" height="24" rx="2" fill="#7c5ca8" />
+      <rect x="543.5" y="442" width="8" height="24" rx="2" fill="#b83b46" />
+    </g>
+    <text x="486" y="504" text-anchor="middle" font-size="14" font-weight="700" fill="#425874">Shared Representation</text>
+  </g>
+  <g id="primary-objective-card" font-family="Helvetica, Arial, sans-serif">
+    <rect x="596" y="308" width="166" height="234" rx="14" ry="14" fill="#ffffff" stroke="#ebd9dc" stroke-width="1.3" filter="url(#primary-objective-card-shadow)" />
+    <rect x="602" y="315" width="154" height="28" rx="7" ry="7" fill="url(#primary-objective-card-badge-grad)" />
+    <text x="679" y="334" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0.01em" fill="#ffffff">PRIMARY OBJECTIVE</text>
+    <text x="679" y="376" text-anchor="middle" font-size="27.5" font-weight="700" fill="#871920">Synthetic</text>
+    <text x="679" y="405" text-anchor="middle" font-size="27.5" font-weight="700" fill="#871920">Lethality</text>
+    <g id="primary-objective-card-scoring">
+      <rect x="604" y="418" width="150" height="72" rx="9" ry="9" fill="#fcf7f7" stroke="#ecd9dc" stroke-width="1.1" />
+      <rect x="610" y="426" width="60" height="28" rx="6.5" fill="#fcebec" stroke="#df9ea6" stroke-width="1.1" />
+      <text x="640" y="445" text-anchor="middle" font-size="14" font-weight="700" fill="#8b1b25">Gene A</text>
+      <text x="679" y="445.5" text-anchor="middle" font-size="16" font-weight="700" fill="#b2313b">+</text>
+      <rect x="688" y="426" width="60" height="28" rx="6.5" fill="#fcebec" stroke="#df9ea6" stroke-width="1.1" />
+      <text x="718" y="445" text-anchor="middle" font-size="14" font-weight="700" fill="#8b1b25">Gene B</text>
+      <text x="679" y="479" text-anchor="middle" font-size="14.2" font-weight="700" fill="#7d222b">Pairwise Scoring</text>
+      <line x1="679" y1="492" x2="679" y2="504" stroke="#b2313b" stroke-width="2.4" stroke-linecap="round" />
+      <polygon points="674,502.5 679,510.5 684,502.5" fill="#b2313b" />
+    </g>
+    <text x="679" y="531" text-anchor="middle" font-size="17.5" font-weight="700" fill="#1d232b">SL Pair Ranking</text>
+  </g>
+  <g id="testing-sl-matrix" font-family="Helvetica, Arial, sans-serif">
+    <rect x="846" y="92" width="388" height="394" rx="16" ry="16" fill="#ffffff" stroke="#efe4da" stroke-width="1.2" filter="url(#testing-sl-matrix-card-shadow)" />
+    <text x="918" y="128" text-anchor="middle" font-size="14.5" font-weight="700" fill="#705d53">Unseen Lines</text>
+    <rect x="994" y="108" width="52" height="28" rx="7" fill="#f9efe8" stroke="#ead8cc" stroke-width="1" />
+    <text x="1020" y="127.5" text-anchor="middle" font-size="15.5" font-weight="700" fill="#3a231c">A+B</text>
+    <rect x="1052" y="108" width="52" height="28" rx="7" fill="#f9efe8" stroke="#ead8cc" stroke-width="1" />
+    <text x="1078" y="127.5" text-anchor="middle" font-size="15.5" font-weight="700" fill="#3a231c">C+D</text>
+    <rect x="1110" y="108" width="52" height="28" rx="7" fill="#f9efe8" stroke="#ead8cc" stroke-width="1" />
+    <text x="1136" y="127.5" text-anchor="middle" font-size="15.5" font-weight="700" fill="#3a231c">E+F</text>
+    <rect x="1168" y="108" width="52" height="28" rx="7" fill="#f9efe8" stroke="#ead8cc" stroke-width="1" />
+    <text x="1194" y="127.5" text-anchor="middle" font-size="15.5" font-weight="700" fill="#3a231c">G+H</text>
+    <g id="testing-sl-matrix-row-x">
+      <circle cx="886" cy="192" r="28" fill="#f4faf9" stroke="#769190" stroke-width="1.5" stroke-dasharray="4.5 3" />
+      <text x="922" y="182" font-size="16" font-weight="700" fill="#182e2d">Line X</text>
+      <g id="testing-sl-matrix-spec-x" transform="translate(11, -61)">
+        <rect x="912" y="264" width="4.5" height="10" rx="1" fill="#63a8a5" />
+        <rect x="919" y="255" width="4.5" height="19" rx="1" fill="#3e8c89" />
+        <rect x="926" y="267" width="4.5" height="7" rx="1" fill="#88bfbc" />
+        <rect x="933" y="258" width="4.5" height="16" rx="1" fill="#4f9b98" />
+        <rect x="940" y="253" width="4.5" height="21" rx="1" fill="#2e7c79" />
+        <rect x="947" y="265" width="4.5" height="9" rx="1" fill="#88bfbc" />
+        <rect x="954" y="261" width="4.5" height="13" rx="1" fill="#5da3a0" />
+        <rect x="961" y="268" width="4.5" height="6" rx="1" fill="#9bc9c7" />
+        <line x1="910.5" y1="274.5" x2="967" y2="274.5" stroke="#5e7877" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <rect x="994" y="156" width="52" height="72" rx="9" fill="#b42834" stroke="#8a1823" stroke-width="1.3" />
+      <text x="1020" y="198.5" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">0.92</text>
+      <rect x="1052" y="156" width="52" height="72" rx="9" fill="#f8efe8" stroke="#efe2d8" stroke-width="0.9" />
+      <text x="1078" y="197.5" text-anchor="middle" font-size="16" font-weight="400" fill="#7d6a60">0.11</text>
+      <rect x="1110" y="156" width="52" height="72" rx="9" fill="#f0d3c9" stroke="#e4bfb2" stroke-width="0.9" />
+      <text x="1136" y="197.5" text-anchor="middle" font-size="16" font-weight="400" fill="#5e433a">0.28</text>
+      <rect x="1168" y="156" width="52" height="72" rx="9" fill="#faf3ed" stroke="#f0e4db" stroke-width="0.9" />
+      <text x="1194" y="197.5" text-anchor="middle" font-size="16" font-weight="400" fill="#847268">0.09</text>
+    </g>
+    <g id="testing-sl-matrix-row-y">
+      <circle cx="886" cy="284" r="28" fill="#faf4fa" stroke="#8d7294" stroke-width="1.5" stroke-dasharray="4.5 3" />
+      <text x="922" y="274" font-size="16" font-weight="700" fill="#301c36">Line Y</text>
+      <g id="testing-sl-matrix-spec-y" transform="translate(11, -55)">
+        <rect x="912" y="354" width="4.5" height="6" rx="1" fill="#b994c2" />
+        <rect x="919" y="351" width="4.5" height="9" rx="1" fill="#a87eb3" />
+        <rect x="926" y="347" width="4.5" height="13" rx="1" fill="#9a6aa6" />
+        <rect x="933" y="353" width="4.5" height="7" rx="1" fill="#b994c2" />
+        <rect x="940" y="344" width="4.5" height="16" rx="1" fill="#8b5996" />
+        <rect x="947" y="339" width="4.5" height="21" rx="1" fill="#774282" />
+        <rect x="954" y="342" width="4.5" height="18" rx="1" fill="#895694" />
+        <rect x="961" y="348" width="4.5" height="12" rx="1" fill="#a579b0" />
+        <line x1="910.5" y1="360.5" x2="967" y2="360.5" stroke="#765e7c" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <rect x="994" y="248" width="52" height="72" rx="9" fill="#f7ede6" stroke="#ede0d6" stroke-width="0.9" />
+      <text x="1020" y="289.5" text-anchor="middle" font-size="16" font-weight="400" fill="#78645a">0.14</text>
+      <rect x="1052" y="248" width="52" height="72" rx="9" fill="#be333f" stroke="#99212c" stroke-width="1.3" />
+      <text x="1078" y="290.5" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">0.89</text>
+      <rect x="1110" y="248" width="52" height="72" rx="9" fill="#f8efe8" stroke="#efe2d8" stroke-width="0.9" />
+      <text x="1136" y="289.5" text-anchor="middle" font-size="16" font-weight="400" fill="#7d6a60">0.12</text>
+      <rect x="1168" y="248" width="52" height="72" rx="9" fill="#e69e91" stroke="#d8897b" stroke-width="0.9" />
+      <text x="1194" y="290" text-anchor="middle" font-size="16" font-weight="700" fill="#4f221b">0.46</text>
+    </g>
+    <g id="testing-sl-matrix-row-z">
+      <circle cx="886" cy="376" r="28" fill="#f5faf2" stroke="#6f8762" stroke-width="1.5" stroke-dasharray="4.5 3" />
+      <text x="922" y="366" font-size="16" font-weight="700" fill="#22301b">Line Z</text>
+      <g id="testing-sl-matrix-spec-z" transform="translate(11, -49)">
+        <rect x="912" y="427" width="4.5" height="19" rx="1" fill="#5e8a47" />
+        <rect x="919" y="438" width="4.5" height="8" rx="1" fill="#92b57f" />
+        <rect x="926" y="440" width="4.5" height="6" rx="1" fill="#a8c498" />
+        <rect x="933" y="430" width="4.5" height="16" rx="1" fill="#6f9b58" />
+        <rect x="940" y="439" width="4.5" height="7" rx="1" fill="#9dbd8c" />
+        <rect x="947" y="435" width="4.5" height="11" rx="1" fill="#80a86b" />
+        <rect x="954" y="425" width="4.5" height="21" rx="1" fill="#4e7839" />
+        <rect x="961" y="433" width="4.5" height="13" rx="1" fill="#759e60" />
+        <line x1="910.5" y1="446.5" x2="967" y2="446.5" stroke="#5d7352" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <rect x="994" y="340" width="52" height="72" rx="9" fill="#faf3ed" stroke="#f0e4db" stroke-width="0.9" />
+      <text x="1020" y="381.5" text-anchor="middle" font-size="16" font-weight="400" fill="#847268">0.08</text>
+      <rect x="1052" y="340" width="52" height="72" rx="9" fill="#f3dfd5" stroke="#e8cec1" stroke-width="0.9" />
+      <text x="1078" y="381.5" text-anchor="middle" font-size="16" font-weight="400" fill="#6e544a">0.21</text>
+      <rect x="1110" y="340" width="52" height="72" rx="9" fill="#a41f2c" stroke="#7c121d" stroke-width="1.3" />
+      <text x="1136" y="382.5" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">0.94</text>
+      <rect x="1168" y="340" width="52" height="72" rx="9" fill="#f6ebe3" stroke="#ecddd2" stroke-width="0.9" />
+      <text x="1194" y="381.5" text-anchor="middle" font-size="16" font-weight="400" fill="#78645a">0.16</text>
+    </g>
+    <line x1="860" y1="430" x2="1220" y2="430" stroke="#f2e8df" stroke-width="1.2" />
+    <text x="860" y="463" font-size="15" font-weight="700" fill="#4a3a32">SL Score</text>
+    <text x="974" y="463" text-anchor="end" font-size="14.5" font-weight="700" fill="#7d6b61">Low</text>
+    <rect x="982" y="450" width="152" height="15" rx="7.5" fill="url(#testing-sl-matrix-colorbar)" stroke="#e4d6cc" stroke-width="0.9" />
+    <text x="1141" y="463" text-anchor="start" font-size="14.5" font-weight="700" fill="#9c1d29">High (SL)</text>
+  </g>
+  <g id="mx-cell-x" transform="translate(886, 192) scale(0.52) translate(-932, -280)">
+    <use href="#mx-cell-x-silhouette" fill="url(#mx-cell-x-cyto-base)" stroke="none" />
+    <g clip-path="url(#mx-cell-x-clip)">
+      <ellipse cx="921.50" cy="264.50" rx="22.00" ry="17.50" transform="rotate(-18 921.50 264.50)" fill="url(#mx-cell-x-specular)" />
+      <path d="M 896.00,251.50 C 903.50,256.50 912.00,261.00 920.50,258.50 C 923.50,253.00 923.50,246.50 923.50,242.50" fill="none" stroke="#c8ebe6" stroke-width="4.0" stroke-linecap="round" opacity="0.45" filter="url(#mx-cell-x-soft-blur)" />
+      <path d="M 964.00,245.50 C 958.50,250.50 952.00,256.00 944.00,257.50" fill="none" stroke="#bde3de" stroke-width="3.6" stroke-linecap="round" opacity="0.38" filter="url(#mx-cell-x-soft-blur)" />
+      <ellipse cx="957.00" cy="300.00" rx="34.00" ry="28.00" transform="rotate(-20 957.00 300.00)" fill="url(#mx-cell-x-shade-br)" />
+      <use href="#mx-cell-x-silhouette" fill="none" stroke="#428284" stroke-width="5.2" transform="translate(-1.8, -1.8)" opacity="0.28" filter="url(#mx-cell-x-soft-blur)" />
+      <use href="#mx-cell-x-silhouette" fill="none" stroke="#d8f4f0" stroke-width="3.2" transform="translate(1.5, 1.5)" opacity="0.30" filter="url(#mx-cell-x-soft-blur)" />
+      <g filter="url(#mx-cell-x-fold-blur)">
+        <path d="M 915.20,265.20 C 917.50,264.80 918.80,267.50 917.50,271.20 C 916.40,274.20 913.60,274.80 913.20,271.90 C 912.80,269.00 913.30,265.60 915.20,265.20 Z" fill="#c5e7e2" fill-opacity="0.45" stroke="#76b4b1" stroke-width="1.25" stroke-opacity="0.58" />
+        <path d="M 926.20,260.40 C 928.50,258.70 932.20,258.60 934.00,259.90 C 932.00,261.50 928.30,261.60 926.20,260.40 Z" fill="#b5dfd9" fill-opacity="0.45" stroke="#6aa9a6" stroke-width="1.15" stroke-opacity="0.55" />
+        <path d="M 910.40,277.50 C 908.00,280.60 907.80,285.80 909.60,289.20" fill="none" stroke="#6ca9a7" stroke-width="1.6" stroke-linecap="round" opacity="0.48" />
+        <path d="M 951.20,281.50 C 950.20,286.80 947.20,292.40 943.40,296.00" fill="none" stroke="#4c8f90" stroke-width="2.2" stroke-linecap="round" opacity="0.52" />
+        <path d="M 955.20,283.00 C 954.20,288.50 951.40,294.20 947.20,297.80" fill="none" stroke="#4c8e90" stroke-width="2.1" stroke-linecap="round" opacity="0.46" />
+        <path d="M 953.10,282.50 C 952.10,287.60 949.30,293.20 945.30,296.80" fill="none" stroke="#8fc7c4" stroke-width="1.4" stroke-linecap="round" opacity="0.55" />
+        <path d="M 935.50,305.00 C 940.50,305.20 946.00,303.20 949.50,300.00" fill="none" stroke="#4f9192" stroke-width="2.2" stroke-linecap="round" opacity="0.48" />
+        <path d="M 936.50,302.30 C 940.80,302.40 945.20,300.80 948.00,298.20" fill="none" stroke="#8bc4c1" stroke-width="1.3" stroke-linecap="round" opacity="0.45" />
+        <path d="M 917.20,300.50 C 920.80,302.60 924.80,303.60 928.80,303.40" fill="none" stroke="#539596" stroke-width="2.0" stroke-linecap="round" opacity="0.44" />
+        <path d="M 954.00,264.50 C 956.80,269.50 958.20,276.00 957.00,282.50" fill="none" stroke="#599b9b" stroke-width="2.2" stroke-linecap="round" opacity="0.34" />
+      </g>
+    </g>
+    <g id="mx-cell-x-nucleus">
+      <path d="         M 937.80,269.20         C 943.60,267.80 949.40,271.50 950.10,278.40         C 950.80,285.60 946.00,294.40 938.20,297.20         C 931.00,299.80 922.20,296.60 919.40,290.40         C 917.20,285.50 918.60,280.10 923.00,278.00         C 926.40,276.40 929.20,275.40 931.40,272.80         C 933.20,270.60 935.00,269.80 937.80,269.20 Z" fill="#397a7c" opacity="0.28" filter="url(#mx-cell-x-soft-blur)" />
+      <path d="         M 936.80,267.60         C 942.50,266.40 948.40,270.40 949.00,277.40         C 949.60,284.60 944.80,293.60 937.00,296.20         C 929.80,298.60 920.80,295.40 918.10,289.10         C 916.00,284.20 917.60,278.90 922.20,276.80         C 925.40,275.40 928.30,274.20 930.40,271.50         C 932.20,269.20 934.00,268.20 936.80,267.60 Z" fill="url(#mx-cell-x-nucleus-grad)" stroke="#2f6d6a" stroke-width="1.35" stroke-linejoin="round" />
+      <path d="         M 946.40,275.60         C 947.40,282.40 943.20,290.80 936.00,293.40         C 930.40,295.40 924.00,293.80 920.80,289.80         C 924.80,292.60 930.60,293.00 935.60,291.00         C 941.80,288.40 945.40,281.40 946.40,275.60 Z" fill="#2c696b" opacity="0.34" filter="url(#mx-cell-x-fold-blur)" />
+      <ellipse cx="926.50" cy="279.20" rx="5.20" ry="3.30" transform="rotate(-26 926.50 279.20)" fill="url(#mx-cell-x-nucleus-gleam)" />
+      <path d="M 922.50,279.60 C 924.80,277.60 928.40,276.60 931.00,274.20" fill="none" stroke="#d5f2ef" stroke-width="1.4" stroke-linecap="round" opacity="0.42" filter="url(#mx-cell-x-fold-blur)" />
+    </g>
+    <use href="#mx-cell-x-silhouette" fill="none" stroke="url(#mx-cell-x-outline-grad)" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="my-cell-y" transform="translate(886, 284) scale(0.53) translate(-932.5, -574)">
+    <use href="#my-cell-y-contour" fill="url(#my-cell-y-cyto)" />
+    <g clip-path="url(#my-cell-y-clip)">
+      <path d="         M 968.0,548.0         C 975.0,564.0 976.0,592.0 962.0,606.0         C 948.0,618.0 916.0,617.0 902.0,602.0         C 898.0,597.0 899.0,591.0 905.0,593.0         C 919.0,598.0 942.0,598.0 955.0,584.0         C 963.0,575.0 964.0,558.0 968.0,548.0         Z" fill="#ae6caa" opacity="0.42" filter="url(#my-cell-y-blur-md)" />
+      <ellipse cx="944.0" cy="586.0" rx="40.0" ry="36.0" fill="url(#my-cell-y-cyto-shade)" />
+      <use href="#my-cell-y-contour" fill="none" stroke="#e4b3db" stroke-width="4.2" opacity="0.52" />
+      <ellipse cx="916.0" cy="555.0" rx="28.0" ry="24.0" fill="url(#my-cell-y-sheen)" />
+      <path d="         M 929.5,539.0         C 925.5,539.5 921.5,543.5 916.5,546.0         C 911.0,548.8 906.2,550.2 904.0,555.2         C 902.0,559.8 898.8,566.5 896.2,571.2         C 895.0,573.4 897.8,574.6 899.4,572.0         C 902.2,567.2 905.4,560.6 908.2,556.0         C 911.2,551.2 917.2,549.5 922.5,546.8         C 927.0,544.5 931.0,541.5 931.5,540.0         C 931.8,539.2 930.8,538.8 929.5,539.0         Z" fill="#faf0f8" opacity="0.62" filter="url(#my-cell-y-blur-sm)" />
+      <ellipse cx="914.5" cy="550.5" rx="7.5" ry="4.5" transform="rotate(-32 914.5 550.5)" fill="#ffffff" opacity="0.38" filter="url(#my-cell-y-blur-sm)" />
+      <g fill="none" stroke-linecap="round">
+        <path d="M 907.8,563.5 C 908.0,558.2 912.2,553.2 918.2,552.0" stroke="#f5def1" stroke-width="1.6" opacity="0.68" />
+        <path d="M 910.8,563.8 C 911.2,559.4 914.2,555.8 918.6,554.8" stroke="#f5def1" stroke-width="1.4" opacity="0.60" />
+        <path d="M 906.8,563.2 C 907.0,557.6 911.4,552.4 917.8,551.2" stroke="#a66ba4" stroke-width="1.35" opacity="0.62" />
+        <path d="M 909.8,563.6 C 910.2,559.0 913.6,555.0 918.4,554.0" stroke="#a66ba4" stroke-width="1.25" opacity="0.58" />
+        <path d="M 912.8,563.4 C 913.3,560.4 915.4,558.0 918.4,557.2" stroke="#ac72aa" stroke-width="1.1" opacity="0.50" />
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <path d="M 942.5,594.6 C 947.8,593.0 951.8,588.6 953.4,583.0" stroke="#e4b4de" stroke-width="1.6" opacity="0.55" />
+        <path d="M 944.6,597.8 C 950.8,595.4 955.2,590.4 956.8,584.2" stroke="#e4b4de" stroke-width="1.6" opacity="0.52" />
+        <path d="M 947.4,600.4 C 953.8,597.8 958.2,592.6 959.8,586.6" stroke="#e4b4de" stroke-width="1.5" opacity="0.48" />
+        <path d="M 941.8,593.8 C 947.2,592.2 951.0,587.8 952.5,582.4" stroke="#8e4e8c" stroke-width="1.65" opacity="0.72" />
+        <path d="M 944.0,597.0 C 950.2,594.6 954.4,589.6 956.0,583.6" stroke="#8e4e8c" stroke-width="1.65" opacity="0.74" />
+        <path d="M 946.8,599.8 C 953.0,597.2 957.4,592.0 959.0,586.0" stroke="#92528f" stroke-width="1.55" opacity="0.68" />
+        <path d="M 951.5,600.8 C 956.2,598.4 959.4,594.2 960.6,589.4" stroke="#985895" stroke-width="1.35" opacity="0.56" />
+      </g>
+      <g transform="rotate(-14 959.5 569.5)">
+        <ellipse cx="959.5" cy="569.5" rx="2.7" ry="4.3" fill="#ce93c9" stroke="#91538f" stroke-width="1.15" opacity="0.88" />
+        <ellipse cx="958.7" cy="568.2" rx="1.0" ry="1.8" fill="#f0d1ec" opacity="0.62" />
+      </g>
+      <g transform="rotate(-18 904.6 578.2)">
+        <ellipse cx="904.6" cy="578.2" rx="2.1" ry="3.2" fill="#dfa9d7" stroke="#a66ba3" stroke-width="1.0" opacity="0.82" />
+        <ellipse cx="903.9" cy="577.2" rx="0.8" ry="1.3" fill="#f6dff2" opacity="0.60" />
+      </g>
+      <g transform="rotate(11 925.2 599.0)">
+        <ellipse cx="925.2" cy="599.0" rx="3.9" ry="2.1" fill="#d399cd" stroke="#945692" stroke-width="1.05" opacity="0.86" />
+        <ellipse cx="924.2" cy="598.3" rx="1.7" ry="0.8" fill="#edd0e9" opacity="0.58" />
+      </g>
+      <path d="M 929.4,548.6 C 930.8,548.2 932.6,548.8 933.8,549.6" fill="none" stroke="#9d639b" stroke-width="1.4" stroke-linecap="round" opacity="0.72" />
+      <path d="M 947.4,551.6 C 948.4,552.2 949.2,553.2 949.6,554.2" fill="none" stroke="#9c619a" stroke-width="1.35" stroke-linecap="round" opacity="0.68" />
+    </g>
+    <use href="#my-cell-y-nuc-shape" transform="translate(1.2, 1.5)" fill="#8a4d89" opacity="0.22" filter="url(#my-cell-y-blur-sm)" />
+    <use href="#my-cell-y-nuc-shape" fill="url(#my-cell-y-nuc-fill)" />
+    <g clip-path="url(#my-cell-y-nuc-clip)">
+      <path d="         M 947.5,563.0         C 952.0,572.0 946.0,586.0 935.0,590.5         C 926.0,594.0 916.5,589.0 915.0,582.0         C 922.5,586.0 932.5,584.5 939.5,578.5         C 944.8,574.0 946.5,568.0 947.5,563.0         Z" fill="#874888" opacity="0.46" filter="url(#my-cell-y-blur-sm)" />
+      <ellipse cx="924.5" cy="566.5" rx="11.0" ry="8.0" transform="rotate(-38 924.5 566.5)" fill="url(#my-cell-y-nuc-glint)" />
+    </g>
+    <use href="#my-cell-y-nuc-shape" fill="none" stroke="url(#my-cell-y-nuc-rim)" stroke-width="1.65" stroke-linejoin="round" />
+    <ellipse cx="922.6" cy="564.4" rx="6.2" ry="3.4" transform="rotate(-40 922.6 564.4)" fill="#fbf2fa" opacity="0.72" filter="url(#my-cell-y-blur-sm)" />
+    <use href="#my-cell-y-contour" fill="none" stroke="url(#my-cell-y-outline-grad)" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+  <g id="cell-test-z-healthy" transform="translate(10, -52)">
+    <use href="#cell-test-z-healthy-silhouette" transform="translate(1.2, 2.0)" fill="#4e6b3d" opacity="0.16" filter="url(#cell-test-z-healthy-blur)" />
+    <use href="#cell-test-z-healthy-silhouette" fill="url(#cell-test-z-healthy-cyto)" />
+    <g clip-path="url(#cell-test-z-healthy-clip)">
+      <ellipse cx="888" cy="442" rx="22" ry="16" fill="url(#cell-test-z-healthy-shade)" />
+      <ellipse cx="870" cy="417" rx="12" ry="6.5" transform="rotate(-18 870 417)" fill="#f4fae9" opacity="0.58" filter="url(#cell-test-z-healthy-blur)" />
+      <path d="M 861,434 C 863,441 871,445 879,444" fill="none" stroke="#dcecc7" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
+      <circle cx="863.5" cy="435.5" r="2.2" fill="#e9f4db" stroke="#6c9452" stroke-width="0.6" opacity="0.88" />
+      <circle cx="890.5" cy="426.5" r="2.0" fill="#e9f4db" stroke="#6c9452" stroke-width="0.6" opacity="0.85" />
+      <circle cx="886.5" cy="440.0" r="1.7" fill="#dff0ca" stroke="#5f8646" stroke-width="0.55" opacity="0.85" />
+      <ellipse cx="869.5" cy="443.2" rx="3.0" ry="1.8" transform="rotate(14 869.5 443.2)" fill="#759e59" opacity="0.45" />
+    </g>
+    <g id="cell-test-z-healthy-nucleus">
+      <ellipse cx="878.2" cy="430.5" rx="9.8" ry="8.0" transform="rotate(-16 878.2 430.5)" fill="#3b5928" opacity="0.22" filter="url(#cell-test-z-healthy-blur)" />
+      <ellipse cx="877.4" cy="429.4" rx="9.4" ry="7.6" transform="rotate(-16 877.4 429.4)" fill="url(#cell-test-z-healthy-nuc)" stroke="#3e5e2a" stroke-width="1.05" />
+      <circle cx="879.8" cy="430.8" r="2.6" fill="#2f4b1f" opacity="0.72" />
+      <ellipse cx="873.5" cy="426.2" rx="3.1" ry="1.6" transform="rotate(-24 873.5 426.2)" fill="#d8ebbf" opacity="0.62" />
+    </g>
+    <use href="#cell-test-z-healthy-silhouette" fill="none" stroke="#4f783b" stroke-width="1.35" stroke-linejoin="round" />
+  </g>
+  <g id="testing-within-line-ranking" font-family="Helvetica, Arial, sans-serif">
+    <line x1="1040" y1="487" x2="1040" y2="515" stroke="#b52a36" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="1034,513 1040,524 1046,513" fill="#b52a36" />
+    <text x="1054" y="511" font-size="14.5" font-weight="700" fill="#7c3c32">Rank within each line</text>
+    <rect x="846" y="526" width="388" height="274" rx="16" ry="16" fill="#ffffff" stroke="#efe4da" stroke-width="1.2" filter="url(#testing-within-line-ranking-shadow)" />
+    <text x="862" y="558" font-size="18" font-weight="700" fill="#2a1d17">Within-Line Pair Ranking</text>
+    <rect x="1104" y="538" width="116" height="26" rx="13" fill="#fcecee" stroke="#e8bec4" stroke-width="1.1" />
+    <text x="1162" y="556" text-anchor="middle" font-size="13.5" font-weight="700" fill="#9c1d29">Top-K Priority</text>
+    <line x1="862" y1="574" x2="1220" y2="574" stroke="#f2e8df" stroke-width="1.2" />
+    <line x1="978" y1="584" x2="978" y2="786" stroke="#f1e6dd" stroke-width="1.1" />
+    <line x1="1104" y1="584" x2="1104" y2="786" stroke="#f1e6dd" stroke-width="1.1" />
+    <g id="testing-ranking-col-x">
+      <circle cx="869" cy="596" r="6" fill="#3e8c89" />
+      <text x="882" y="602" font-size="16.5" font-weight="700" fill="#182e2d">Line X</text>
+      <rect x="858" y="613" width="114" height="50" rx="8" fill="#fdf1f2" stroke="#efc6cb" stroke-width="1.1" />
+      <rect x="858" y="613" width="4.5" height="50" rx="2.2" fill="#b42834" />
+      <text x="870" y="635" font-size="15.5" font-weight="700" fill="#9e202b">#1</text>
+      <text x="896" y="635" font-size="17" font-weight="700" fill="#261b18">A+B</text>
+      <rect x="870" y="646" width="94" height="8.5" rx="4.25" fill="#f5e2e4" />
+      <rect x="870" y="646" width="86" height="8.5" rx="4.25" fill="#b42834" />
+      <line x1="860" y1="673" x2="970" y2="673" stroke="#d8a2a8" stroke-width="1.3" stroke-dasharray="4 3" />
+      <text x="870" y="698" font-size="14.8" font-weight="400" fill="#7d6b62">#2</text>
+      <text x="896" y="698" font-size="16" font-weight="700" fill="#4f433d">E+F</text>
+      <rect x="870" y="708" width="94" height="7.5" rx="3.75" fill="#f3ede8" />
+      <rect x="870" y="708" width="27" height="7.5" rx="3.75" fill="#e6b0a5" />
+      <text x="870" y="752" font-size="14.8" font-weight="400" fill="#7d6b62">#3</text>
+      <text x="896" y="752" font-size="16" font-weight="400" fill="#635650">C+D</text>
+      <rect x="870" y="762" width="94" height="7.5" rx="3.75" fill="#f3ede8" />
+      <rect x="870" y="762" width="11" height="7.5" rx="3.75" fill="#cad2dc" />
+    </g>
+    <g id="testing-ranking-col-y">
+      <circle cx="995" cy="596" r="6" fill="#8b5996" />
+      <text x="1008" y="602" font-size="16.5" font-weight="700" fill="#301c36">Line Y</text>
+      <rect x="984" y="613" width="114" height="50" rx="8" fill="#fdf1f2" stroke="#efc6cb" stroke-width="1.1" />
+      <rect x="984" y="613" width="4.5" height="50" rx="2.2" fill="#be333f" />
+      <text x="996" y="635" font-size="15.5" font-weight="700" fill="#9e202b">#1</text>
+      <text x="1022" y="635" font-size="17" font-weight="700" fill="#261b18">C+D</text>
+      <rect x="996" y="646" width="94" height="8.5" rx="4.25" fill="#f5e2e4" />
+      <rect x="996" y="646" width="84" height="8.5" rx="4.25" fill="#be333f" />
+      <line x1="986" y1="673" x2="1096" y2="673" stroke="#d8a2a8" stroke-width="1.3" stroke-dasharray="4 3" />
+      <text x="996" y="698" font-size="14.8" font-weight="400" fill="#7d6b62">#2</text>
+      <text x="1022" y="698" font-size="16" font-weight="700" fill="#4f433d">G+H</text>
+      <rect x="996" y="708" width="94" height="7.5" rx="3.75" fill="#f3ede8" />
+      <rect x="996" y="708" width="43" height="7.5" rx="3.75" fill="#df9386" />
+      <text x="996" y="752" font-size="14.8" font-weight="400" fill="#7d6b62">#3</text>
+      <text x="1022" y="752" font-size="16" font-weight="400" fill="#635650">A+B</text>
+      <rect x="996" y="762" width="94" height="7.5" rx="3.75" fill="#f3ede8" />
+      <rect x="996" y="762" width="14" height="7.5" rx="3.75" fill="#cad2dc" />
+    </g>
+    <g id="testing-ranking-col-z">
+      <circle cx="1121" cy="596" r="6" fill="#5e8a47" />
+      <text x="1134" y="602" font-size="16.5" font-weight="700" fill="#22301b">Line Z</text>
+      <rect x="1110" y="613" width="114" height="50" rx="8" fill="#fdf1f2" stroke="#efc6cb" stroke-width="1.1" />
+      <rect x="1110" y="613" width="4.5" height="50" rx="2.2" fill="#a41f2c" />
+      <text x="1122" y="635" font-size="15.5" font-weight="700" fill="#9e202b">#1</text>
+      <text x="1148" y="635" font-size="17" font-weight="700" fill="#261b18">E+F</text>
+      <rect x="1122" y="646" width="94" height="8.5" rx="4.25" fill="#f5e2e4" />
+      <rect x="1122" y="646" width="88" height="8.5" rx="4.25" fill="#a41f2c" />
+      <line x1="1112" y1="673" x2="1222" y2="673" stroke="#d8a2a8" stroke-width="1.3" stroke-dasharray="4 3" />
+      <text x="1122" y="698" font-size="14.8" font-weight="400" fill="#7d6b62">#2</text>
+      <text x="1148" y="698" font-size="16" font-weight="700" fill="#4f433d">C+D</text>
+      <rect x="1122" y="708" width="94" height="7.5" rx="3.75" fill="#f3ede8" />
+      <rect x="1122" y="708" width="20" height="7.5" rx="3.75" fill="#eac2b8" />
+      <text x="1122" y="752" font-size="14.8" font-weight="400" fill="#7d6b62">#3</text>
+      <text x="1148" y="752" font-size="16" font-weight="400" fill="#635650">G+H</text>
+      <rect x="1122" y="762" width="94" height="7.5" rx="3.75" fill="#f3ede8" />
+      <rect x="1122" y="762" width="15" height="7.5" rx="3.75" fill="#cad2dc" />
+    </g>
+  </g>
+  <g id="primary-arrow-out">
+    <g clip-path="url(#primary-arrow-out-glow-clip)">
+      <g filter="url(#primary-arrow-out-glow)">
+        <rect x="762" y="421" width="61" height="8" fill="url(#primary-arrow-out-shaft-grad)" />
+        <polygon points="821,412.5 844,425 821,437.5" fill="#cd4444" />
+      </g>
+    </g>
+    <text x="809" y="388" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#2a2320">Zero-Shot</text>
+    <text x="809" y="405" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#2a2320">Transfer</text>
+  </g>
+</svg>

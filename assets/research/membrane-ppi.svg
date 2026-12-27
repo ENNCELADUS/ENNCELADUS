@@ -1,0 +1,1213 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 832" width="1248" height="832">
+  <defs>
+    <linearGradient id="background-zones-left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f4f9" />
+      <stop offset="50%" stop-color="#f1f4f9" />
+      <stop offset="100%" stop-color="#f1f4f9" />
+    </linearGradient>
+    <linearGradient id="background-zones-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9fd" />
+      <stop offset="45%" stop-color="#ffffff" />
+      <stop offset="63%" stop-color="#faf9f5" />
+      <stop offset="100%" stop-color="#fdf9ee" />
+    </linearGradient>
+    <linearGradient id="background-zones-right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef9f5" />
+      <stop offset="50%" stop-color="#eefaf6" />
+      <stop offset="100%" stop-color="#edf8f2" />
+    </linearGradient>
+    <filter id="card-target-frame-shadow" x="-12%" y="-12%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.09" />
+    </filter>
+    <filter id="card-budget-shadow" x="-12%" y="-15%" width="124%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#7c4a1a" flood-opacity="0.10" />
+    </filter>
+    <clipPath id="card-budget-bar-clip">
+      <rect x="74" y="700" width="215" height="16" rx="8" />
+    </clipPath>
+    <linearGradient id="card-budget-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6a656" />
+      <stop offset="100%" stop-color="#ea8a33" />
+    </linearGradient>
+    <filter id="card-agent-shell-shadow" x="-8%" y="-12%" width="116%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#0f172a" flood-opacity="0.10" />
+    </filter>
+    <clipPath id="card-agent-shell-clip">
+      <rect x="394" y="177" width="460" height="213" rx="14" />
+    </clipPath>
+    <linearGradient id="card-agent-shell-banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3c76bc" />
+      <stop offset="100%" stop-color="#2c60a4" />
+    </linearGradient>
+    <filter id="card-wetlab-frame-shadow" x="-8%" y="-12%" width="116%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#5c4924" flood-opacity="0.10" />
+    </filter>
+    <filter id="card-outcome-network-frame-shadow" x="-12%" y="-8%" width="124%" height="118%">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#0f172a" flood-opacity="0.09" />
+    </filter>
+    <filter id="card-outcome-summary-shadow" x="-12%" y="-15%" width="124%" height="135%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.09" />
+    </filter>
+    <linearGradient id="lipid-bilayer-core" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9e5bc" />
+      <stop offset="18%" stop-color="#fef2d4" />
+      <stop offset="47%" stop-color="#fff8e3" />
+      <stop offset="53%" stop-color="#fff8e3" />
+      <stop offset="82%" stop-color="#fef2d4" />
+      <stop offset="100%" stop-color="#f9e5bc" />
+    </linearGradient>
+    <radialGradient id="lipid-bilayer-head-front" cx="38%" cy="32%" r="66%" fx="34%" fy="28%">
+      <stop offset="0%" stop-color="#fff3d1" />
+      <stop offset="36%" stop-color="#fce0a8" />
+      <stop offset="74%" stop-color="#e5b36d" />
+      <stop offset="100%" stop-color="#c38c46" />
+    </radialGradient>
+    <radialGradient id="lipid-bilayer-head-mid" cx="38%" cy="32%" r="66%" fx="34%" fy="28%">
+      <stop offset="0%" stop-color="#fff6dc" />
+      <stop offset="42%" stop-color="#fbe5b6" />
+      <stop offset="80%" stop-color="#ebc17f" />
+      <stop offset="100%" stop-color="#cf9d58" />
+    </radialGradient>
+    <radialGradient id="lipid-bilayer-head-back" cx="38%" cy="32%" r="66%" fx="34%" fy="28%">
+      <stop offset="0%" stop-color="#fff9e5" />
+      <stop offset="46%" stop-color="#fbe9c2" />
+      <stop offset="84%" stop-color="#f0cf92" />
+      <stop offset="100%" stop-color="#d8ac6c" />
+    </radialGradient>
+    <linearGradient id="cand-1-barrel-core" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8c3cf" />
+      <stop offset="30%" stop-color="#96a3b1" />
+      <stop offset="75%" stop-color="#8794a2" />
+      <stop offset="100%" stop-color="#94a1af" />
+    </linearGradient>
+    <linearGradient id="cand-1-barrel-lobe-l" x1="0%" y1="15%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#d6dfe8" />
+      <stop offset="48%" stop-color="#c4ced8" />
+      <stop offset="82%" stop-color="#9aa7b5" />
+      <stop offset="100%" stop-color="#828f9d" />
+    </linearGradient>
+    <linearGradient id="cand-1-barrel-lobe-r" x1="0%" y1="15%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#d4dde6" />
+      <stop offset="50%" stop-color="#c0cad5" />
+      <stop offset="82%" stop-color="#96a3b1" />
+      <stop offset="100%" stop-color="#7e8b99" />
+    </linearGradient>
+    <linearGradient id="cand-1-barrel-badge" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#e7edf3" />
+      <stop offset="100%" stop-color="#dbe3ec" />
+    </linearGradient>
+    <linearGradient id="cand-2-gpcr-cyl" x1="0%" y1="0%" x2="100%" y2="26%">
+      <stop offset="0%" stop-color="#d5dee7" />
+      <stop offset="44%" stop-color="#c0cad5" />
+      <stop offset="78%" stop-color="#96a3b1" />
+      <stop offset="100%" stop-color="#7c8997" />
+    </linearGradient>
+    <linearGradient id="cand-2-gpcr-cyl-back" x1="0%" y1="0%" x2="100%" y2="24%">
+      <stop offset="0%" stop-color="#c4ced9" />
+      <stop offset="52%" stop-color="#a2afbc" />
+      <stop offset="100%" stop-color="#7e8b99" />
+    </linearGradient>
+    <linearGradient id="cand-2-gpcr-cap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dce4ec" />
+      <stop offset="100%" stop-color="#a5b2bf" />
+    </linearGradient>
+    <linearGradient id="cand-2-gpcr-badge" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#e7edf3" />
+      <stop offset="100%" stop-color="#dbe3ec" />
+    </linearGradient>
+    <linearGradient id="cand-3-channel-core" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8c3cf" />
+      <stop offset="30%" stop-color="#96a3b1" />
+      <stop offset="74%" stop-color="#8794a2" />
+      <stop offset="100%" stop-color="#94a1af" />
+    </linearGradient>
+    <linearGradient id="cand-3-channel-lobe-l" x1="0%" y1="15%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#d6dfe8" />
+      <stop offset="48%" stop-color="#c4ced8" />
+      <stop offset="82%" stop-color="#9aa7b5" />
+      <stop offset="100%" stop-color="#828f9d" />
+    </linearGradient>
+    <linearGradient id="cand-3-channel-lobe-r" x1="0%" y1="15%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#d4dde6" />
+      <stop offset="50%" stop-color="#c0cad5" />
+      <stop offset="82%" stop-color="#96a3b1" />
+      <stop offset="100%" stop-color="#7e8b99" />
+    </linearGradient>
+    <linearGradient id="cand-3-channel-badge" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#e7edf3" />
+      <stop offset="100%" stop-color="#dbe3ec" />
+    </linearGradient>
+    <linearGradient id="cand-4-bundle-cyl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d2dbe4" />
+      <stop offset="46%" stop-color="#c0cad5" />
+      <stop offset="80%" stop-color="#96a3b1" />
+      <stop offset="100%" stop-color="#7c8997" />
+    </linearGradient>
+    <linearGradient id="cand-4-bundle-badge" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#e7edf3" />
+      <stop offset="100%" stop-color="#dbe3ec" />
+    </linearGradient>
+    <linearGradient id="cand-5-cluster-cyl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d2dbe4" />
+      <stop offset="46%" stop-color="#c0cad5" />
+      <stop offset="80%" stop-color="#96a3b1" />
+      <stop offset="100%" stop-color="#7c8997" />
+    </linearGradient>
+    <linearGradient id="cand-5-cluster-cyl-back" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c0cbd6" />
+      <stop offset="52%" stop-color="#9ca9b7" />
+      <stop offset="100%" stop-color="#7b8896" />
+    </linearGradient>
+    <linearGradient id="cand-5-cluster-badge" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#e7edf3" />
+      <stop offset="100%" stop-color="#dbe3ec" />
+    </linearGradient>
+    <linearGradient id="cand-6-globular-core" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bcc7d3" />
+      <stop offset="32%" stop-color="#96a3b1" />
+      <stop offset="76%" stop-color="#8794a2" />
+      <stop offset="100%" stop-color="#9aa6b4" />
+    </linearGradient>
+    <linearGradient id="cand-6-globular-lobe-l" x1="5%" y1="15%" x2="96%" y2="35%">
+      <stop offset="0%" stop-color="#d7e0e9" />
+      <stop offset="48%" stop-color="#c3cdd7" />
+      <stop offset="82%" stop-color="#98a5b3" />
+      <stop offset="100%" stop-color="#808d9b" />
+    </linearGradient>
+    <linearGradient id="cand-6-globular-lobe-r" x1="5%" y1="15%" x2="96%" y2="35%">
+      <stop offset="0%" stop-color="#d4dde6" />
+      <stop offset="50%" stop-color="#c0cad5" />
+      <stop offset="82%" stop-color="#94a1af" />
+      <stop offset="100%" stop-color="#7c8997" />
+    </linearGradient>
+    <linearGradient id="cand-6-globular-badge" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#e7edf3" />
+      <stop offset="100%" stop-color="#dbe3ec" />
+    </linearGradient>
+    <linearGradient id="agent-subcard-strategy-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c3ade4" />
+      <stop offset="100%" stop-color="#a286cf" />
+    </linearGradient>
+    <filter id="wetlab-plate-pipette-shadow" x="-15%" y="-20%" width="130%" height="145%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" />
+    </filter>
+    <linearGradient id="wetlab-plate-pipette-deck" x1="430" y1="640" x2="600" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4f8fb" />
+      <stop offset="55%" stop-color="#edf3f7" />
+      <stop offset="100%" stop-color="#e5edf3" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-wall-left" x1="428" y1="655" x2="477" y2="712" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d2dfe9" />
+      <stop offset="85%" stop-color="#c3d3df" />
+      <stop offset="100%" stop-color="#dce7f0" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-wall-right" x1="477" y1="708" x2="606" y2="670" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dce6ef" />
+      <stop offset="18%" stop-color="#cbd6e0" />
+      <stop offset="100%" stop-color="#c3cfd9" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-flange-wall" x1="424" y1="670" x2="610" y2="682" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c8d6e1" />
+      <stop offset="30%" stop-color="#d2dfe9" />
+      <stop offset="100%" stop-color="#bfcdda" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-well-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bdcedb" />
+      <stop offset="55%" stop-color="#d2dfe9" />
+      <stop offset="100%" stop-color="#e2ebf2" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-well-pale" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd7e0" />
+      <stop offset="55%" stop-color="#dce4ea" />
+      <stop offset="100%" stop-color="#eaeff3" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-well-cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3d7c3" />
+      <stop offset="55%" stop-color="#efe5d4" />
+      <stop offset="100%" stop-color="#f7f0e3" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-well-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#76c290" />
+      <stop offset="55%" stop-color="#92d3a7" />
+      <stop offset="100%" stop-color="#b4e3c2" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-well-mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a5cfb7" />
+      <stop offset="55%" stop-color="#bedec9" />
+      <stop offset="100%" stop-color="#d7ece0" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-well-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#df827f" />
+      <stop offset="55%" stop-color="#ec9d9a" />
+      <stop offset="100%" stop-color="#f5bab7" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-well-rose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dc9c9b" />
+      <stop offset="55%" stop-color="#eab4b3" />
+      <stop offset="100%" stop-color="#f5cecd" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-barrel-fade" x1="418" y1="588" x2="432" y2="604" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+    <mask id="wetlab-plate-pipette-fade-mask">
+      <rect x="405" y="575" width="95" height="95" fill="url(#wetlab-plate-pipette-barrel-fade)" />
+    </mask>
+    <linearGradient id="wetlab-plate-pipette-barrel-grad" x1="423" y1="607" x2="437" y2="595" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b4c6d5" />
+      <stop offset="35%" stop-color="#dae5ee" />
+      <stop offset="68%" stop-color="#f2f7fb" />
+      <stop offset="100%" stop-color="#bccdd9" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-tip-grad" x1="452" y1="636" x2="464" y2="625" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bed0dc" stop-opacity="0.72" />
+      <stop offset="38%" stop-color="#e5f0f7" stop-opacity="0.68" />
+      <stop offset="72%" stop-color="#f6fbff" stop-opacity="0.80" />
+      <stop offset="100%" stop-color="#c3d4e0" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="wetlab-plate-pipette-liquid-grad" x1="464" y1="646" x2="476" y2="636" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9ad1e6" stop-opacity="0.80" />
+      <stop offset="50%" stop-color="#c5e8f6" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#a8daee" stop-opacity="0.80" />
+    </linearGradient>
+    <radialGradient id="wetlab-plate-pipette-droplet-grad" cx="40%" cy="58%" r="58%">
+      <stop offset="0%" stop-color="#f4fcff" />
+      <stop offset="45%" stop-color="#bee9f9" />
+      <stop offset="82%" stop-color="#85cde7" />
+      <stop offset="100%" stop-color="#61b1cf" />
+    </radialGradient>
+    <filter id="wetlab-outcome-legend-shadow" x="-15%" y="-18%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.09" />
+    </filter>
+    <filter id="outcome-glow-bonds-halo-blur" filterUnits="userSpaceOnUse" x="930" y="250" width="270" height="320">
+      <feGaussianBlur stdDeviation="5.8" />
+    </filter>
+    <filter id="outcome-glow-bonds-streak-blur" filterUnits="userSpaceOnUse" x="930" y="250" width="270" height="320">
+      <feGaussianBlur stdDeviation="0.85" />
+    </filter>
+    <radialGradient id="outcome-glow-bonds-hub-aura" cx="1066" cy="406" r="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.30" />
+      <stop offset="60%" stop-color="#86efac" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#86efac" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="outcome-glow-bonds-g1" gradientUnits="userSpaceOnUse" x1="1066" y1="405" x2="1013" y2="294">
+      <stop offset="0%" stop-color="#40b07a" stop-opacity="0.72" />
+      <stop offset="72%" stop-color="#40b07a" stop-opacity="0.58" />
+      <stop offset="90%" stop-color="#6ee7b7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="outcome-glow-bonds-g2" gradientUnits="userSpaceOnUse" x1="1066" y1="405" x2="1119" y2="294">
+      <stop offset="0%" stop-color="#40b07a" stop-opacity="0.72" />
+      <stop offset="72%" stop-color="#40b07a" stop-opacity="0.58" />
+      <stop offset="90%" stop-color="#6ee7b7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="outcome-glow-bonds-g3" gradientUnits="userSpaceOnUse" x1="1066" y1="406.8" x2="979" y2="406.8">
+      <stop offset="0%" stop-color="#40b07a" stop-opacity="0.72" />
+      <stop offset="68%" stop-color="#40b07a" stop-opacity="0.58" />
+      <stop offset="88%" stop-color="#6ee7b7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="outcome-glow-bonds-g4" gradientUnits="userSpaceOnUse" x1="1066" y1="406.8" x2="1152" y2="406.8">
+      <stop offset="0%" stop-color="#40b07a" stop-opacity="0.72" />
+      <stop offset="68%" stop-color="#40b07a" stop-opacity="0.58" />
+      <stop offset="88%" stop-color="#6ee7b7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="outcome-glow-bonds-g5" gradientUnits="userSpaceOnUse" x1="1066" y1="405" x2="1012" y2="524">
+      <stop offset="0%" stop-color="#40b07a" stop-opacity="0.72" />
+      <stop offset="72%" stop-color="#40b07a" stop-opacity="0.58" />
+      <stop offset="90%" stop-color="#6ee7b7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="outcome-glow-bonds-g6" gradientUnits="userSpaceOnUse" x1="1066" y1="405" x2="1120" y2="524">
+      <stop offset="0%" stop-color="#40b07a" stop-opacity="0.72" />
+      <stop offset="72%" stop-color="#40b07a" stop-opacity="0.58" />
+      <stop offset="90%" stop-color="#6ee7b7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="protein-target-left-cyl-back" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3e648d" />
+      <stop offset="32%" stop-color="#658eb8" />
+      <stop offset="68%" stop-color="#426992" />
+      <stop offset="100%" stop-color="#2c4b6e" />
+    </linearGradient>
+    <linearGradient id="protein-target-left-cyl-mid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a74a0" />
+      <stop offset="32%" stop-color="#83aad2" />
+      <stop offset="64%" stop-color="#4e78a5" />
+      <stop offset="100%" stop-color="#31547b" />
+    </linearGradient>
+    <linearGradient id="protein-target-left-cyl-front" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5682b0" />
+      <stop offset="30%" stop-color="#98bee3" />
+      <stop offset="58%" stop-color="#5e8bb9" />
+      <stop offset="88%" stop-color="#39608a" />
+      <stop offset="100%" stop-color="#30537a" />
+    </linearGradient>
+    <linearGradient id="protein-target-left-cap-back" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#85abd1" />
+      <stop offset="100%" stop-color="#557da8" />
+    </linearGradient>
+    <linearGradient id="protein-target-left-cap-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#accdef" />
+      <stop offset="55%" stop-color="#81aad4" />
+      <stop offset="100%" stop-color="#5d87b4" />
+    </linearGradient>
+    <linearGradient id="protein-target-right-cyl-back" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3e648d" />
+      <stop offset="32%" stop-color="#658eb8" />
+      <stop offset="68%" stop-color="#426992" />
+      <stop offset="100%" stop-color="#2c4b6e" />
+    </linearGradient>
+    <linearGradient id="protein-target-right-cyl-mid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a74a0" />
+      <stop offset="32%" stop-color="#83aad2" />
+      <stop offset="64%" stop-color="#4e78a5" />
+      <stop offset="100%" stop-color="#31547b" />
+    </linearGradient>
+    <linearGradient id="protein-target-right-cyl-front" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5682b0" />
+      <stop offset="30%" stop-color="#98bee3" />
+      <stop offset="58%" stop-color="#5e8bb9" />
+      <stop offset="88%" stop-color="#39608a" />
+      <stop offset="100%" stop-color="#30537a" />
+    </linearGradient>
+    <linearGradient id="protein-target-right-cap-back" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#85abd1" />
+      <stop offset="100%" stop-color="#557da8" />
+    </linearGradient>
+    <linearGradient id="protein-target-right-cap-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#accdef" />
+      <stop offset="55%" stop-color="#81aad4" />
+      <stop offset="100%" stop-color="#5d87b4" />
+    </linearGradient>
+    <linearGradient id="partner-1-teal-lumen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#84cfd3" />
+      <stop offset="26%" stop-color="#58a7af" />
+      <stop offset="70%" stop-color="#448f99" />
+      <stop offset="100%" stop-color="#377e88" />
+    </linearGradient>
+    <linearGradient id="partner-1-teal-lobe-left" x1="0%" y1="10%" x2="100%" y2="22%">
+      <stop offset="0%" stop-color="#76c5ca" />
+      <stop offset="30%" stop-color="#96d9dd" />
+      <stop offset="68%" stop-color="#78c7cc" />
+      <stop offset="100%" stop-color="#52a1a9" />
+    </linearGradient>
+    <linearGradient id="partner-1-teal-lobe-right" x1="0%" y1="15%" x2="100%" y2="18%">
+      <stop offset="0%" stop-color="#93d7db" />
+      <stop offset="40%" stop-color="#7bc9ce" />
+      <stop offset="78%" stop-color="#5eaab1" />
+      <stop offset="100%" stop-color="#46909a" />
+    </linearGradient>
+    <linearGradient id="partner-1-teal-spec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c6f0f2" stop-opacity="0.58" />
+      <stop offset="65%" stop-color="#a8e3e6" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#88d1d4" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="partner-2-amber-lumen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2cd81" />
+      <stop offset="28%" stop-color="#d9ab5a" />
+      <stop offset="74%" stop-color="#c9994a" />
+      <stop offset="100%" stop-color="#dda957" />
+    </linearGradient>
+    <linearGradient id="partner-2-amber-flank-left" x1="0%" y1="0%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#fbe4a8" />
+      <stop offset="55%" stop-color="#edc579" />
+      <stop offset="100%" stop-color="#cfa052" />
+    </linearGradient>
+    <linearGradient id="partner-2-amber-flank-right" x1="0%" y1="15%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cfa052" />
+      <stop offset="50%" stop-color="#edc579" />
+      <stop offset="100%" stop-color="#fae09f" />
+    </linearGradient>
+    <linearGradient id="partner-2-amber-front-left" x1="0%" y1="10%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#f7da95" />
+      <stop offset="35%" stop-color="#fbe5aa" />
+      <stop offset="76%" stop-color="#f0c97d" />
+      <stop offset="100%" stop-color="#d7a859" />
+    </linearGradient>
+    <linearGradient id="partner-2-amber-front-right" x1="0%" y1="15%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#fbe5aa" />
+      <stop offset="42%" stop-color="#f4d187" />
+      <stop offset="80%" stop-color="#e5b869" />
+      <stop offset="100%" stop-color="#d0a152" />
+    </linearGradient>
+    <linearGradient id="partner-2-amber-spec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff6d6" stop-opacity="0.52" />
+      <stop offset="65%" stop-color="#fdecc0" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f8de9d" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="partner-3-cerulean-lumen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8cd5da" />
+      <stop offset="25%" stop-color="#60afb8" />
+      <stop offset="70%" stop-color="#4a959f" />
+      <stop offset="100%" stop-color="#3e848e" />
+    </linearGradient>
+    <linearGradient id="partner-3-cerulean-lobe-left" x1="0%" y1="10%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#82ced4" />
+      <stop offset="30%" stop-color="#a4e2e6" />
+      <stop offset="68%" stop-color="#82ced4" />
+      <stop offset="100%" stop-color="#5caab3" />
+    </linearGradient>
+    <linearGradient id="partner-3-cerulean-lobe-right" x1="0%" y1="15%" x2="100%" y2="18%">
+      <stop offset="0%" stop-color="#a0dfe4" />
+      <stop offset="40%" stop-color="#85d0d6" />
+      <stop offset="78%" stop-color="#66b3bc" />
+      <stop offset="100%" stop-color="#4d97a1" />
+    </linearGradient>
+    <linearGradient id="partner-3-cerulean-spec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d2f5f7" stop-opacity="0.56" />
+      <stop offset="65%" stop-color="#b7ebee" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#97dbe0" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="partner-4-coral-lumen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7b4aa" />
+      <stop offset="25%" stop-color="#e48f87" />
+      <stop offset="70%" stop-color="#d47a73" />
+      <stop offset="100%" stop-color="#c66d66" />
+    </linearGradient>
+    <linearGradient id="partner-4-coral-lobe-left" x1="0%" y1="10%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#f8b2a6" />
+      <stop offset="32%" stop-color="#fdd1c7" />
+      <stop offset="68%" stop-color="#f6aea3" />
+      <stop offset="100%" stop-color="#df8880" />
+    </linearGradient>
+    <linearGradient id="partner-4-coral-lobe-right" x1="0%" y1="15%" x2="100%" y2="18%">
+      <stop offset="0%" stop-color="#fccdc3" />
+      <stop offset="40%" stop-color="#f5aca1" />
+      <stop offset="78%" stop-color="#e59189" />
+      <stop offset="100%" stop-color="#ce7770" />
+    </linearGradient>
+    <linearGradient id="partner-4-coral-spec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe8e2" stop-opacity="0.56" />
+      <stop offset="65%" stop-color="#fdd4cb" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#f9bcb1" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="partner-5-purple-lumen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c4ace3" />
+      <stop offset="24%" stop-color="#9b7dc4" />
+      <stop offset="70%" stop-color="#8466ae" />
+      <stop offset="100%" stop-color="#76589f" />
+    </linearGradient>
+    <linearGradient id="partner-5-purple-rear" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#d0bceb" />
+      <stop offset="52%" stop-color="#aa8ed0" />
+      <stop offset="100%" stop-color="#8466ae" />
+    </linearGradient>
+    <linearGradient id="partner-5-purple-lobe-left" x1="0%" y1="10%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#b99ede" />
+      <stop offset="32%" stop-color="#d5c3ee" />
+      <stop offset="68%" stop-color="#b498d9" />
+      <stop offset="100%" stop-color="#8d70b6" />
+    </linearGradient>
+    <linearGradient id="partner-5-purple-lobe-right" x1="0%" y1="15%" x2="100%" y2="18%">
+      <stop offset="0%" stop-color="#d2bfec" />
+      <stop offset="40%" stop-color="#b599da" />
+      <stop offset="78%" stop-color="#9678bf" />
+      <stop offset="100%" stop-color="#7c5ea6" />
+    </linearGradient>
+    <linearGradient id="partner-5-purple-spec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eee4fa" stop-opacity="0.54" />
+      <stop offset="65%" stop-color="#d9c8f0" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#c7b0e4" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="partner-6-emerald-lumen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8fcf9f" />
+      <stop offset="25%" stop-color="#64aa7c" />
+      <stop offset="70%" stop-color="#4c8e65" />
+      <stop offset="100%" stop-color="#53966c" />
+    </linearGradient>
+    <linearGradient id="partner-6-emerald-lobe-left" x1="0%" y1="10%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#82c697" />
+      <stop offset="32%" stop-color="#a7e0b6" />
+      <stop offset="68%" stop-color="#84c89a" />
+      <stop offset="100%" stop-color="#5ea478" />
+    </linearGradient>
+    <linearGradient id="partner-6-emerald-lobe-right" x1="0%" y1="15%" x2="100%" y2="18%">
+      <stop offset="0%" stop-color="#a2ddb2" />
+      <stop offset="40%" stop-color="#84c89a" />
+      <stop offset="78%" stop-color="#64aa7d" />
+      <stop offset="100%" stop-color="#4b8c64" />
+    </linearGradient>
+    <linearGradient id="partner-6-emerald-spec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dcf7e3" stop-opacity="0.54" />
+      <stop offset="65%" stop-color="#b6e7c4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#97d4a8" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="loop-arrow-feedback-grad" x1="482" y1="562" x2="478" y2="382" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c93e3c" />
+      <stop offset="55%" stop-color="#d44b48" />
+      <stop offset="100%" stop-color="#dc524e" />
+    </linearGradient>
+    <filter id="loop-arrow-feedback-glow" x="-40%" y="-18%" width="180%" height="136%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="7.5" />
+    </filter>
+    <linearGradient id="loop-arrow-feedback-pill-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fee8e7" />
+      <stop offset="100%" stop-color="#fcdfde" />
+    </linearGradient>
+    <filter id="loop-arrow-feedback-pill-shadow" x="-12%" y="-24%" width="124%" height="165%">
+      <feDropShadow dx="0" dy="3.5" stdDeviation="4.5" flood-color="#6e2a2a" flood-opacity="0.16" />
+    </filter>
+    <linearGradient id="loop-arrow-select-grad" x1="766" y1="390" x2="770" y2="574" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#356cac" />
+      <stop offset="55%" stop-color="#3a74b6" />
+      <stop offset="100%" stop-color="#3269a8" />
+    </linearGradient>
+    <filter id="loop-arrow-select-pill-shadow" x="-16%" y="-24%" width="132%" height="165%">
+      <feDropShadow dx="0" dy="3.5" stdDeviation="4.5" flood-color="#1e293b" flood-opacity="0.14" />
+    </filter>
+  </defs>
+  <g id="background-zones">
+    <rect x="0" y="0" width="353" height="832" fill="url(#background-zones-left)" />
+    <rect x="353" y="0" width="542" height="832" fill="url(#background-zones-mid)" />
+    <rect x="895" y="0" width="353" height="832" fill="url(#background-zones-right)" />
+  </g>
+  <g id="zone-dividers">
+    <line x1="353" y1="76" x2="353" y2="766" stroke="#b3c0cb" stroke-width="1.8" stroke-dasharray="5 5" />
+    <line x1="895" y1="76" x2="895" y2="766" stroke="#b3c0cb" stroke-width="1.8" stroke-dasharray="5 5" />
+  </g>
+  <g id="header-task-setup">
+    <rect x="52" y="76" width="125" height="31" rx="15.5" fill="#1a334e" />
+    <text x="114.5" y="96.5" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4" fill="#ffffff">TASK SETUP</text>
+    <text x="52" y="142" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="27.5" font-weight="700" letter-spacing="-0.3" fill="#14263a">Target &amp; Budget</text>
+  </g>
+  <g id="header-closed-loop">
+    <rect x="394" y="76" width="240" height="31" rx="15.5" fill="#2d61a4" />
+    <text x="514" y="96.5" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4" fill="#ffffff">CLOSED-LOOP DISCOVERY</text>
+    <text x="394" y="142" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="27.5" font-weight="700" letter-spacing="-0.3" fill="#14263a">Iterative Self-Improvement</text>
+  </g>
+  <g id="header-outcome">
+    <rect x="936" y="76" width="122" height="31" rx="15.5" fill="#268281" />
+    <text x="997" y="96.5" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4" fill="#ffffff">OBJECTIVE</text>
+    <text x="936" y="142" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="27.5" font-weight="700" letter-spacing="-0.3" fill="#14263a">Target Interactome</text>
+  </g>
+  <g id="card-target-frame">
+    <rect x="52" y="177" width="259" height="204" rx="14" fill="#ffffff" filter="url(#card-target-frame-shadow)" />
+    <text x="181.5" y="360" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#14263a">Target Membrane Protein</text>
+  </g>
+  <g id="card-candidates-frame">
+    <rect x="52" y="400" width="259" height="231" rx="14" fill="#f7fafe" stroke="#a7b4c0" stroke-width="1.5" stroke-dasharray="6 4" />
+    <text x="181.5" y="431" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#14263a">Untested Candidates</text>
+    <text x="181.5" y="612" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3b4754">Large unmeasured partner space</text>
+  </g>
+  <g id="card-budget">
+    <rect x="52" y="650" width="259" height="112" rx="14" fill="#feedd8" stroke="#d8a878" stroke-width="1.6" filter="url(#card-budget-shadow)" />
+    <text x="181.5" y="681" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#1c242b">Fixed Assay Budget</text>
+    <rect x="71" y="697" width="221" height="22" rx="11" fill="#fef5e8" stroke="#d9843b" stroke-width="1.7" />
+    <g clip-path="url(#card-budget-bar-clip)">
+      <rect x="74" y="700" width="40.5" height="16" fill="url(#card-budget-fill)" />
+      <rect x="117.5" y="700" width="40.5" height="16" fill="url(#card-budget-fill)" />
+      <rect x="161" y="700" width="40.5" height="16" fill="url(#card-budget-fill)" />
+      <line x1="246" y1="700" x2="246" y2="716" stroke="#f0c292" stroke-width="2" />
+    </g>
+    <text x="181.5" y="744" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3b434b">Limited experimental rounds</text>
+  </g>
+  <g id="card-agent-shell">
+    <rect x="394" y="177" width="460" height="213" rx="14" fill="#ffffff" filter="url(#card-agent-shell-shadow)" />
+    <g clip-path="url(#card-agent-shell-clip)">
+      <rect x="394" y="177" width="460" height="40" fill="url(#card-agent-shell-banner)" />
+    </g>
+    <text x="624" y="203" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#ffffff">LLM Scientific Agent</text>
+  </g>
+  <g id="card-wetlab-frame">
+    <rect x="394" y="562" width="460" height="200" rx="14" fill="#fcf8ed" stroke="#eae1cb" stroke-width="1.2" filter="url(#card-wetlab-frame-shadow)" />
+    <text x="624" y="598" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#14263a">Budget-Limited Wet-Lab Assays</text>
+    <text x="517" y="746" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#334155">Small candidate batch</text>
+    <text x="737" y="746" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#334155">Experimental readouts</text>
+  </g>
+  <g id="card-outcome-network-frame">
+    <rect x="936" y="177" width="259" height="455" rx="14" fill="#ffffff" filter="url(#card-outcome-network-frame-shadow)" />
+  </g>
+  <g id="card-outcome-summary">
+    <rect x="936" y="650" width="259" height="112" rx="14" fill="#ffffff" filter="url(#card-outcome-summary-shadow)" />
+    <text x="1065.5" y="698" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1b5e5f">Maximize Distinct Partners</text>
+    <text x="1065.5" y="728" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#334155">Within a fixed assay budget</text>
+  </g>
+  <g id="lipid-bilayer">
+    <rect x="75.5" y="248" width="213.5" height="49" rx="2" fill="url(#lipid-bilayer-core)" />
+    <g fill="url(#lipid-bilayer-head-back)" stroke="#c59a5f" stroke-width="1">
+      <ellipse cx="91.58" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="103.66" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="115.74" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="127.82" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="139.9" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="151.98" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="164.06" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="176.14" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="188.22" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="200.3" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="212.38" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="224.46" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="236.54" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="248.62" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="260.7" cy="235.8" rx="6.1" ry="5.5" />
+      <ellipse cx="272.78" cy="235.8" rx="6.1" ry="5.5" />
+    </g>
+    <g fill="url(#lipid-bilayer-head-mid)" stroke="#b68a4e" stroke-width="1.1">
+      <ellipse cx="85.54" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="97.62" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="109.7" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="121.78" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="133.86" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="145.94" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="158.02" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="170.1" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="182.18" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="194.26" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="206.34" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="218.42" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="230.5" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="242.58" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="254.66" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="266.74" cy="242" rx="6.2" ry="5.8" />
+      <ellipse cx="278.82" cy="242" rx="6.2" ry="5.8" />
+    </g>
+    <g fill="none" stroke="#b78849" stroke-width="1.45" stroke-linecap="round">
+      <path d="M78.05,254 C78.25,259.6 77.6,264.8 76.65,269.8 M80.95,254 C80.75,259.6 81.4,264.8 82.35,269.8 M78.05,290.8 C78.25,285.2 77.6,280 76.65,275.2 M80.95,290.8 C80.75,285.2 81.4,280 82.35,275.2" />
+      <path d="M90.13,254 C90.33,259.6 89.68,264.8 88.73,269.8 M93.03,254 C92.83,259.6 93.48,264.8 94.43,269.8 M90.13,290.8 C90.33,285.2 89.68,280 88.73,275.2 M93.03,290.8 C92.83,285.2 93.48,280 94.43,275.2" />
+      <path d="M102.21,254 C102.41,259.6 101.76,264.8 100.81,269.8 M105.11,254 C104.91,259.6 105.56,264.8 106.51,269.8 M102.21,290.8 C102.41,285.2 101.76,280 100.81,275.2 M105.11,290.8 C104.91,285.2 105.56,280 106.51,275.2" />
+      <path d="M114.29,254 C114.49,259.6 113.84,264.8 112.89,269.8 M117.19,254 C116.99,259.6 117.64,264.8 118.59,269.8 M114.29,290.8 C114.49,285.2 113.84,280 112.89,275.2 M117.19,290.8 C116.99,285.2 117.64,280 118.59,275.2" />
+      <path d="M126.37,254 C126.57,259.6 125.92,264.8 124.97,269.8 M129.27,254 C129.07,259.6 129.72,264.8 130.67,269.8 M126.37,290.8 C126.57,285.2 125.92,280 124.97,275.2 M129.27,290.8 C129.07,285.2 129.72,280 130.67,275.2" />
+      <path d="M138.45,254 C138.65,259.6 138,264.8 137.05,269.8 M141.35,254 C141.15,259.6 141.8,264.8 142.75,269.8 M138.45,290.8 C138.65,285.2 138,280 137.05,275.2 M141.35,290.8 C141.15,285.2 141.8,280 142.75,275.2" />
+      <path d="M150.53,254 C150.73,259.6 150.08,264.8 149.13,269.8 M153.43,254 C153.23,259.6 153.88,264.8 154.83,269.8 M150.53,290.8 C150.73,285.2 150.08,280 149.13,275.2 M153.43,290.8 C153.23,285.2 153.88,280 154.83,275.2" />
+      <path d="M162.61,254 C162.81,259.6 162.16,264.8 161.21,269.8 M165.51,254 C165.31,259.6 165.96,264.8 166.91,269.8 M162.61,290.8 C162.81,285.2 162.16,280 161.21,275.2 M165.51,290.8 C165.31,285.2 165.96,280 166.91,275.2" />
+      <path d="M174.69,254 C174.89,259.6 174.24,264.8 173.29,269.8 M177.59,254 C177.39,259.6 178.04,264.8 178.99,269.8 M174.69,290.8 C174.89,285.2 174.24,280 173.29,275.2 M177.59,290.8 C177.39,285.2 178.04,280 178.99,275.2" />
+      <path d="M186.77,254 C186.97,259.6 186.32,264.8 185.37,269.8 M189.67,254 C189.47,259.6 190.12,264.8 191.07,269.8 M186.77,290.8 C186.97,285.2 186.32,280 185.37,275.2 M189.67,290.8 C189.47,285.2 190.12,280 191.07,275.2" />
+      <path d="M198.85,254 C199.05,259.6 198.4,264.8 197.45,269.8 M201.75,254 C201.55,259.6 202.2,264.8 203.15,269.8 M198.85,290.8 C199.05,285.2 198.4,280 197.45,275.2 M201.75,290.8 C201.55,285.2 202.2,280 203.15,275.2" />
+      <path d="M210.93,254 C211.13,259.6 210.48,264.8 209.53,269.8 M213.83,254 C213.63,259.6 214.28,264.8 215.23,269.8 M210.93,290.8 C211.13,285.2 210.48,280 209.53,275.2 M213.83,290.8 C213.63,285.2 214.28,280 215.23,275.2" />
+      <path d="M223.01,254 C223.21,259.6 222.56,264.8 221.61,269.8 M225.91,254 C225.71,259.6 226.36,264.8 227.31,269.8 M223.01,290.8 C223.21,285.2 222.56,280 221.61,275.2 M225.91,290.8 C225.71,285.2 226.36,280 227.31,275.2" />
+      <path d="M235.09,254 C235.29,259.6 234.64,264.8 233.69,269.8 M237.99,254 C237.79,259.6 238.44,264.8 239.39,269.8 M235.09,290.8 C235.29,285.2 234.64,280 233.69,275.2 M237.99,290.8 C237.79,285.2 238.44,280 239.39,275.2" />
+      <path d="M247.17,254 C247.37,259.6 246.72,264.8 245.77,269.8 M250.07,254 C249.87,259.6 250.52,264.8 251.47,269.8 M247.17,290.8 C247.37,285.2 246.72,280 245.77,275.2 M250.07,290.8 C249.87,285.2 250.52,280 251.47,275.2" />
+      <path d="M259.25,254 C259.45,259.6 258.8,264.8 257.85,269.8 M262.15,254 C261.95,259.6 262.6,264.8 263.55,269.8 M259.25,290.8 C259.45,285.2 258.8,280 257.85,275.2 M262.15,290.8 C261.95,285.2 262.6,280 263.55,275.2" />
+      <path d="M271.33,254 C271.53,259.6 270.88,264.8 269.93,269.8 M274.23,254 C274.03,259.6 274.68,264.8 275.63,269.8 M271.33,290.8 C271.53,285.2 270.88,280 269.93,275.2 M274.23,290.8 C274.03,285.2 274.68,280 275.63,275.2" />
+      <path d="M283.41,254 C283.61,259.6 282.96,264.8 282.01,269.8 M286.31,254 C286.11,259.6 286.76,264.8 287.71,269.8 M283.41,290.8 C283.61,285.2 282.96,280 282.01,275.2 M286.31,290.8 C286.11,285.2 286.76,280 287.71,275.2" />
+    </g>
+    <g fill="url(#lipid-bilayer-head-front)" stroke="#9e7139" stroke-width="1.18">
+      <circle cx="79.5" cy="248.7" r="6.2" />
+      <circle cx="91.58" cy="248.7" r="6.2" />
+      <circle cx="103.66" cy="248.7" r="6.2" />
+      <circle cx="115.74" cy="248.7" r="6.2" />
+      <circle cx="127.82" cy="248.7" r="6.2" />
+      <circle cx="139.9" cy="248.7" r="6.2" />
+      <circle cx="151.98" cy="248.7" r="6.2" />
+      <circle cx="164.06" cy="248.7" r="6.2" />
+      <circle cx="176.14" cy="248.7" r="6.2" />
+      <circle cx="188.22" cy="248.7" r="6.2" />
+      <circle cx="200.3" cy="248.7" r="6.2" />
+      <circle cx="212.38" cy="248.7" r="6.2" />
+      <circle cx="224.46" cy="248.7" r="6.2" />
+      <circle cx="236.54" cy="248.7" r="6.2" />
+      <circle cx="248.62" cy="248.7" r="6.2" />
+      <circle cx="260.7" cy="248.7" r="6.2" />
+      <circle cx="272.78" cy="248.7" r="6.2" />
+      <circle cx="284.86" cy="248.7" r="6.2" />
+    </g>
+    <g fill="url(#lipid-bilayer-head-front)" stroke="#9e7139" stroke-width="1.18">
+      <circle cx="79.5" cy="296.8" r="6.2" />
+      <circle cx="91.58" cy="296.8" r="6.2" />
+      <circle cx="103.66" cy="296.8" r="6.2" />
+      <circle cx="115.74" cy="296.8" r="6.2" />
+      <circle cx="127.82" cy="296.8" r="6.2" />
+      <circle cx="139.9" cy="296.8" r="6.2" />
+      <circle cx="151.98" cy="296.8" r="6.2" />
+      <circle cx="164.06" cy="296.8" r="6.2" />
+      <circle cx="176.14" cy="296.8" r="6.2" />
+      <circle cx="188.22" cy="296.8" r="6.2" />
+      <circle cx="200.3" cy="296.8" r="6.2" />
+      <circle cx="212.38" cy="296.8" r="6.2" />
+      <circle cx="224.46" cy="296.8" r="6.2" />
+      <circle cx="236.54" cy="296.8" r="6.2" />
+      <circle cx="248.62" cy="296.8" r="6.2" />
+      <circle cx="260.7" cy="296.8" r="6.2" />
+      <circle cx="272.78" cy="296.8" r="6.2" />
+      <circle cx="284.86" cy="296.8" r="6.2" />
+    </g>
+  </g>
+  <g id="cand-1-barrel">
+    <path d="M 93,465.5 C 94,460.5 100.5,459.4 104.5,461.6 C 108.5,459.4 115,460.5 116,465.5 L 115.5,501.8 C 111.5,503.2 108,501.6 104.5,501.6 C 101,501.6 97.5,503.2 93.5,501.8 Z" fill="url(#cand-1-barrel-core)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 101.2,467 C 102.6,478 102.6,490 101.2,499.5 L 107.8,499.5 C 106.4,490 106.4,478 107.8,467 Z" fill="#758290" opacity="0.28" />
+    <path d="M 94.6,464.2 C 90.0,464.2 88.2,468.2 89.4,473.0 C 91.0,478.8 92.2,482.5 92.0,486.6 C 91.7,491.2 89.8,496.6 90.5,500.8 C 91.3,504.6 95.5,505.8 98.4,503.8 C 101.0,502.0 102.4,493.4 102.6,484.8 C 102.8,475.6 100.2,464.2 94.6,464.2 Z" fill="url(#cand-1-barrel-lobe-l)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 92.5,467.2 C 91.2,469.8 93.2,477.2 94.0,484.2 C 94.4,488.8 92.8,495.6 92.8,499.6" fill="none" stroke="#e6edf4" stroke-width="1.6" stroke-linecap="round" opacity="0.72" />
+    <path d="M 114.4,464.2 C 119.0,464.2 120.8,468.2 119.6,473.0 C 118.0,478.8 116.8,482.5 117.0,486.6 C 117.3,491.2 119.0,496.6 118.4,500.8 C 117.6,504.6 113.5,505.8 110.6,503.8 C 108.0,502.0 106.6,493.4 106.4,484.8 C 106.2,475.6 108.8,464.2 114.4,464.2 Z" fill="url(#cand-1-barrel-lobe-r)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 112.6,467.2 C 110.6,470.8 109.4,478 109.4,485 C 109.4,490 110.0,494.5 110.6,498" fill="none" stroke="#e6edf4" stroke-width="1.5" stroke-linecap="round" opacity="0.65" />
+    <circle cx="122.5" cy="502" r="12.0" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.9" />
+    <circle cx="122.5" cy="502" r="11.0" fill="url(#cand-1-barrel-badge)" stroke="#4f5d6b" stroke-width="1.5" />
+    <text x="122.5" y="507.3" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700" fill="#3c4856">?</text>
+  </g>
+  <g id="cand-2-gpcr">
+    <path d="M 156.5,456 C 159.5,457.5 162.2,460.5 163.8,465" fill="none" stroke="#586573" stroke-width="3.4" stroke-linecap="round" />
+    <path d="M 156.5,456 C 159.5,457.5 162.2,460.5 163.8,465" fill="none" stroke="#c3cdd7" stroke-width="1.35" stroke-linecap="round" />
+    <path d="M 170.0,463.5 C 169.5,455.2 178.2,454.8 180.0,462.5" fill="none" stroke="#586573" stroke-width="3.4" stroke-linecap="round" />
+    <path d="M 170.0,463.5 C 169.5,455.2 178.2,454.8 180.0,462.5" fill="none" stroke="#c3cdd7" stroke-width="1.35" stroke-linecap="round" />
+    <path d="M 182.2,446.8 C 183.8,450.8 187.5,452.0 192.2,452.5 C 197.2,453.0 199.6,456.2 198.6,460.2 C 197.8,462.8 195.6,464.8 193.6,466.5" fill="none" stroke="#586573" stroke-width="3.4" stroke-linecap="round" />
+    <path d="M 182.2,446.8 C 183.8,450.8 187.5,452.0 192.2,452.5 C 197.2,453.0 199.6,456.2 198.6,460.2 C 197.8,462.8 195.6,464.8 193.6,466.5" fill="none" stroke="#c3cdd7" stroke-width="1.35" stroke-linecap="round" />
+    <path d="M 164.5,501.2 C 163.5,510.2 172.8,513.2 177.2,506.0" fill="none" stroke="#586573" stroke-width="3.4" stroke-linecap="round" />
+    <path d="M 164.5,501.2 C 163.5,510.2 172.8,513.2 177.2,506.0" fill="none" stroke="#c3cdd7" stroke-width="1.35" stroke-linecap="round" />
+    <path d="M 161.0,466.2 C 161.0,464.4 168.0,462.8 168.5,464.8 L 174.0,489.2 C 174.3,491 167.2,492.4 166.8,490.5 Z" fill="url(#cand-2-gpcr-cyl-back)" stroke="#586573" stroke-width="1.35" stroke-linejoin="round" />
+    <ellipse cx="164.8" cy="465.5" rx="3.6" ry="1.35" transform="rotate(-12 164.8 465.5)" fill="url(#cand-2-gpcr-cap)" stroke="#586573" stroke-width="1.05" />
+    <path d="M 168.8,464.2 C 169.2,462.4 176.0,463.4 175.6,465.4 L 171.6,493.5 C 171.2,495.4 164.6,494.4 165.0,492.5 Z" fill="url(#cand-2-gpcr-cyl-back)" stroke="#586573" stroke-width="1.35" stroke-linejoin="round" />
+    <path d="M 184.5,465.2 C 185.6,460.0 189.2,459.2 191.4,464.8 L 185.8,496.2 C 185.2,498 178.8,496.5 179.4,494.5 Z" fill="url(#cand-2-gpcr-cyl-back)" stroke="#586573" stroke-width="1.35" stroke-linejoin="round" />
+    <path d="M 176.5,466.6 C 177.2,464.6 184.0,466.4 183.4,468.4 L 176.0,498.5 C 175.4,500.5 168.6,498.8 169.2,496.8 Z" fill="url(#cand-2-gpcr-cyl-back)" stroke="#586573" stroke-width="1.35" stroke-linejoin="round" />
+    <ellipse cx="180.0" cy="467.5" rx="3.5" ry="1.35" transform="rotate(16 180.0 467.5)" fill="url(#cand-2-gpcr-cap)" stroke="#586573" stroke-width="1.05" />
+    <path d="M 189.6,466.0 C 190.4,464.0 197.4,466.2 196.6,468.2 L 187.2,498.5 C 186.5,500.5 179.6,498.4 180.4,496.4 Z" fill="url(#cand-2-gpcr-cyl)" stroke="#586573" stroke-width="1.35" stroke-linejoin="round" />
+    <ellipse cx="193.1" cy="467.1" rx="3.6" ry="1.4" transform="rotate(18 193.1 467.1)" fill="url(#cand-2-gpcr-cap)" stroke="#586573" stroke-width="1.05" />
+    <path d="M 171.2,469.8 C 172.0,467.8 179.2,470.0 178.4,472.0 L 169.0,502.2 C 168.2,504.6 161.2,502.4 162.0,500.0 Z" fill="url(#cand-2-gpcr-cyl)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <ellipse cx="174.8" cy="470.9" rx="3.7" ry="1.4" transform="rotate(18 174.8 470.9)" fill="url(#cand-2-gpcr-cap)" stroke="#586573" stroke-width="1.1" />
+    <line x1="172.8" y1="474.5" x2="165.0" y2="499.4" stroke="#e4ecf3" stroke-width="1.4" stroke-linecap="round" opacity="0.65" />
+    <path d="M 182.2,471.6 C 183.0,469.6 190.2,471.8 189.4,473.8 L 179.8,505.4 C 179.0,507.8 172.0,505.4 172.8,503.0 Z" fill="url(#cand-2-gpcr-cyl)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <ellipse cx="185.8" cy="472.7" rx="3.7" ry="1.4" transform="rotate(18 185.8 472.7)" fill="url(#cand-2-gpcr-cap)" stroke="#586573" stroke-width="1.1" />
+    <line x1="183.8" y1="476.4" x2="175.6" y2="502.4" stroke="#e4ecf3" stroke-width="1.4" stroke-linecap="round" opacity="0.65" />
+    <circle cx="195.5" cy="501.5" r="12.0" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.9" />
+    <circle cx="195.5" cy="501.5" r="11.0" fill="url(#cand-2-gpcr-badge)" stroke="#4f5d6b" stroke-width="1.5" />
+    <text x="195.5" y="506.8" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700" fill="#3c4856">?</text>
+  </g>
+  <g id="cand-3-channel">
+    <path d="M 261.2,448.2 C 261.4,451.0 264.6,451.8 267.6,453.2 C 270.6,454.8 271.0,458.0 268.6,460.6 C 267.0,462.2 264.2,463.8 261.5,465.2" fill="none" stroke="#586573" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 261.2,448.2 C 261.4,451.0 264.6,451.8 267.6,453.2 C 270.6,454.8 271.0,458.0 268.6,460.6 C 267.0,462.2 264.2,463.8 261.5,465.2" fill="none" stroke="#c3cdd7" stroke-width="1.35" stroke-linecap="round" />
+    <path d="M 243.5,504.2 C 240.8,507.4 237.8,510.2 238.8,513.2 C 239.8,515.6 244.0,515.2 247.6,514.8 C 251.0,514.5 253.0,516.0 253.8,518.8" fill="none" stroke="#586573" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 243.5,504.2 C 240.8,507.4 237.8,510.2 238.8,513.2 C 239.8,515.6 244.0,515.2 247.6,514.8 C 251.0,514.5 253.0,516.0 253.8,518.8" fill="none" stroke="#c3cdd7" stroke-width="1.35" stroke-linecap="round" />
+    <path d="M 241,464.5 C 242.5,459.8 248.5,459.0 252.5,461.2 C 256.5,459.0 262.5,459.8 264,464.5 L 263.5,501.8 C 259.5,503.2 256,502.0 252.5,502.0 C 249,502.0 245.5,503.2 241.5,501.8 Z" fill="url(#cand-3-channel-core)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 249.2,466.5 C 250.6,477.5 250.6,490 249.2,499.5 L 255.8,499.5 C 254.4,490 254.4,477.5 255.8,466.5 Z" fill="#758290" opacity="0.28" />
+    <path d="M 242.4,463.8 C 237.6,463.8 235.8,468.0 237.0,472.6 C 238.6,478.6 239.8,482.5 239.6,486.8 C 239.3,491.4 237.4,496.8 238.0,501.2 C 238.8,505.2 243.0,506.4 246.0,504.2 C 248.6,502.2 250.0,493.5 250.2,484.8 C 250.4,475.6 248.0,463.8 242.4,463.8 Z" fill="url(#cand-3-channel-lobe-l)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 240.0,467.2 C 239.0,469.8 240.8,477.2 241.6,484.2 C 242.0,488.8 240.4,496.0 240.2,500.2" fill="none" stroke="#e6edf4" stroke-width="1.6" stroke-linecap="round" opacity="0.72" />
+    <path d="M 262.6,463.8 C 267.4,463.8 269.2,468.0 268.0,472.6 C 266.4,478.6 265.2,482.5 265.4,486.8 C 265.7,491.4 267.4,496.8 266.8,501.2 C 266.0,505.2 262.0,506.4 259.0,504.2 C 256.4,502.2 255.0,493.5 254.8,484.8 C 254.6,475.6 257.0,463.8 262.6,463.8 Z" fill="url(#cand-3-channel-lobe-r)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 260.8,467.2 C 258.8,470.8 257.6,478 257.6,485 C 257.6,490 258.2,494.5 258.8,498" fill="none" stroke="#e6edf4" stroke-width="1.5" stroke-linecap="round" opacity="0.65" />
+    <circle cx="268" cy="502" r="12.0" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.9" />
+    <circle cx="268" cy="502" r="11.0" fill="url(#cand-3-channel-badge)" stroke="#4f5d6b" stroke-width="1.5" />
+    <text x="268" y="507.3" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700" fill="#3c4856">?</text>
+  </g>
+  <g id="cand-4-bundle">
+    <path d="M 87.5,540.5 C 86.2,532.0 89.5,529.2 93.5,529.2 C 97.5,529.2 100.0,532.0 99.4,540.5" fill="none" stroke="#63707e" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 113.0,541.0 C 112.8,534.0 115.8,531.6 119.5,531.6 C 123.2,531.6 125.8,534.2 124.8,541.8" fill="none" stroke="#63707e" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 89.2,576.8 C 88.4,580.4 86.6,582.6 84.5,584.2" fill="none" stroke="#63707e" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 99.6,577.8 C 99.6,583.6 102.5,585.8 106.0,585.8 C 109.5,585.8 112.4,583.2 112.8,577.2" fill="none" stroke="#63707e" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 83.4,541.4 C 83.6,539.2 91.8,539.0 92.2,541.2 C 95.2,552.0 95.6,564.2 93.6,576.6 C 93.2,579.4 85.4,579.4 85.4,576.6 C 87.2,564.2 86.6,552.0 83.4,541.4 Z" fill="url(#cand-4-bundle-cyl)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 85.0,542.6 C 86.8,543.8 89.4,543.6 90.8,542.4" fill="none" stroke="#586573" stroke-width="1.1" stroke-linecap="round" />
+    <path d="M 87.2,546.5 C 89.0,554.0 89.2,564.0 88.0,574.5" fill="none" stroke="#e4ecf3" stroke-width="1.35" stroke-linecap="round" opacity="0.65" />
+    <path d="M 95.4,541.2 C 95.4,539.0 103.8,539.0 103.8,541.2 L 104.5,576.8 C 104.5,579.4 95.8,579.4 95.8,576.8 Z" fill="url(#cand-4-bundle-cyl)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 97.0,542.4 C 98.6,543.6 100.8,543.6 102.2,542.4" fill="none" stroke="#586573" stroke-width="1.1" stroke-linecap="round" />
+    <line x1="98.4" y1="546.5" x2="98.6" y2="574.8" stroke="#e4ecf3" stroke-width="1.35" stroke-linecap="round" opacity="0.65" />
+    <path d="M 107.6,541.5 C 108.0,539.3 116.2,539.6 116.0,541.8 C 113.8,552.8 113.4,564.2 114.6,576.4 C 114.8,579.0 107.2,579.0 106.8,576.4 C 105.4,564.2 105.8,552.8 107.6,541.5 Z" fill="url(#cand-4-bundle-cyl)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 109.4,542.6 C 111.0,543.8 113.2,543.8 114.6,542.8" fill="none" stroke="#586573" stroke-width="1.1" stroke-linecap="round" />
+    <path d="M 109.8,546.5 C 108.4,554.0 108.2,564.0 109.0,574.0" fill="none" stroke="#e4ecf3" stroke-width="1.35" stroke-linecap="round" opacity="0.65" />
+    <path d="M 120.4,542.5 C 121.0,540.3 128.8,541.0 128.4,543.2 C 125.6,553.0 124.6,562.2 124.8,572.5 C 124.8,575.0 117.4,575.0 117.4,572.5 C 117.4,562.2 118.4,552.4 120.4,542.5 Z" fill="url(#cand-4-bundle-cyl)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 122.0,543.5 C 123.6,544.6 125.6,544.8 127.0,544.0" fill="none" stroke="#586573" stroke-width="1.1" stroke-linecap="round" />
+    <path d="M 122.4,547.2 C 120.6,554.0 120.0,561.5 120.0,568.5" fill="none" stroke="#e4ecf3" stroke-width="1.3" stroke-linecap="round" opacity="0.62" />
+    <circle cx="122" cy="576" r="12.0" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.9" />
+    <circle cx="122" cy="576" r="11.0" fill="url(#cand-4-bundle-badge)" stroke="#4f5d6b" stroke-width="1.5" />
+    <text x="122" y="581.3" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700" fill="#3c4856">?</text>
+  </g>
+  <g id="cand-5-cluster">
+    <path d="M 162.4,541.0 C 161.0,536.2 157.2,534.5 157.8,530.0 C 158.4,526.2 163.6,525.5 167.2,528.2 C 170.2,530.5 170.8,534.8 170.5,538.8" fill="none" stroke="#63707e" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 184.2,538.5 C 184.8,531.6 187.8,529.5 191.4,529.5 C 194.8,529.5 196.4,533.5 194.6,541.0" fill="none" stroke="#63707e" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 166.2,577.5 C 165.4,581.2 163.8,583.6 162.5,585.5" fill="none" stroke="#63707e" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 173.2,571.8 C 171.4,578.0 172.5,584.2 177.8,586.0" fill="none" stroke="#63707e" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 167.2,539.0 C 167.6,536.8 175.6,537.2 175.8,539.4 L 179.4,571.2 C 179.6,573.8 171.8,574.4 171.4,571.8 Z" fill="url(#cand-5-cluster-cyl-back)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 168.8,540.2 C 170.6,541.2 172.6,541.2 174.2,540.4" fill="none" stroke="#586573" stroke-width="1.05" stroke-linecap="round" />
+    <path d="M 179.6,539.0 C 180.0,536.8 187.8,537.2 187.6,539.4 C 185.6,551.2 185.2,563.0 186.4,576.2 C 186.6,578.8 179.4,578.8 179.0,576.2 C 177.8,563.0 178.0,551.2 179.6,539.0 Z" fill="url(#cand-5-cluster-cyl-back)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 181.2,540.2 C 182.8,541.2 184.8,541.2 186.2,540.4" fill="none" stroke="#586573" stroke-width="1.05" stroke-linecap="round" />
+    <path d="M 158.8,541.8 C 159.0,539.6 167.2,539.2 167.4,541.6 C 171.4,552.2 172.4,564.2 169.6,576.8 C 169.0,579.4 161.4,579.0 162.0,576.4 C 164.2,564.2 163.2,552.2 158.8,541.8 Z" fill="url(#cand-5-cluster-cyl)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 160.4,543.0 C 162.2,544.0 164.4,543.8 165.8,542.6" fill="none" stroke="#586573" stroke-width="1.1" stroke-linecap="round" />
+    <path d="M 162.5,546.8 C 165.4,554.2 166.2,564.2 164.6,574.6" fill="none" stroke="#e4ecf3" stroke-width="1.35" stroke-linecap="round" opacity="0.65" />
+    <path d="M 190.2,541.6 C 191.0,539.4 198.6,540.6 197.8,542.8 C 194.2,553.0 192.4,563.0 193.0,572.8 C 193.2,575.4 185.8,575.0 185.6,572.4 C 185.2,562.2 186.8,552.0 190.2,541.6 Z" fill="url(#cand-5-cluster-cyl)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 191.8,542.8 C 193.2,544.0 195.2,544.2 196.6,543.4" fill="none" stroke="#586573" stroke-width="1.1" stroke-linecap="round" />
+    <path d="M 192.2,546.8 C 189.8,554.0 188.6,561.5 188.6,568.2" fill="none" stroke="#e4ecf3" stroke-width="1.35" stroke-linecap="round" opacity="0.65" />
+    <circle cx="196" cy="576" r="12.0" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.9" />
+    <circle cx="196" cy="576" r="11.0" fill="url(#cand-5-cluster-badge)" stroke="#4f5d6b" stroke-width="1.5" />
+    <text x="196" y="581.3" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700" fill="#3c4856">?</text>
+  </g>
+  <g id="cand-6-globular">
+    <path d="M 241.4,543.0 C 242.4,537.2 248.6,535.4 252.5,538.0 C 256.4,535.4 262.6,537.2 263.6,543.0 L 263.6,575.5 C 260.4,580.4 256.2,582.0 252.5,582.0 C 248.8,582.0 244.4,580.0 242.4,575.2 Z" fill="url(#cand-6-globular-core)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 244.5,540.2 C 239.0,540.2 236.4,544.8 237.6,550.2 C 238.8,554.8 240.0,557.5 239.6,560.6 C 239.1,564.2 236.8,568.5 237.4,573.2 C 238.2,578.0 243.4,580.0 247.5,577.4 C 251.0,575.2 252.2,567.6 252.2,559.5 C 252.2,551.4 250.2,540.2 244.5,540.2 Z" fill="url(#cand-6-globular-lobe-l)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <ellipse cx="241.8" cy="545.6" rx="2.4" ry="1.5" transform="rotate(-28 241.8 545.6)" fill="#eef3f8" opacity="0.82" />
+    <path d="M 240.4,563.5 C 239.6,567.2 239.4,571.0 240.8,574.4" fill="none" stroke="#e6edf4" stroke-width="1.5" stroke-linecap="round" opacity="0.68" />
+    <path d="M 260.5,540.2 C 266.0,540.2 268.6,544.8 267.4,550.2 C 266.2,554.8 265.0,557.5 265.4,560.6 C 265.9,564.2 268.0,568.5 267.4,573.2 C 266.6,578.0 261.6,580.0 257.5,577.4 C 254.0,575.2 253.0,567.6 253.0,559.5 C 253.0,551.4 254.8,540.2 260.5,540.2 Z" fill="url(#cand-6-globular-lobe-r)" stroke="#586573" stroke-width="1.4" stroke-linejoin="round" />
+    <ellipse cx="262.0" cy="545.6" rx="2.2" ry="1.4" transform="rotate(24 262.0 545.6)" fill="#e8eff6" opacity="0.72" />
+    <path d="M 256.8,547.0 C 255.6,552.0 255.4,559.0 256.2,566.0" fill="none" stroke="#e6edf4" stroke-width="1.4" stroke-linecap="round" opacity="0.58" />
+    <circle cx="269" cy="576" r="12.0" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.9" />
+    <circle cx="269" cy="576" r="11.0" fill="url(#cand-6-globular-badge)" stroke="#4f5d6b" stroke-width="1.5" />
+    <text x="269" y="581.3" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700" fill="#3c4856">?</text>
+  </g>
+  <g id="agent-subcard-hypotheses">
+    <rect x="411" y="234" width="132" height="138" rx="10" fill="#eff5fc" stroke="#b0c4dc" stroke-width="1.4" />
+    <text x="477" y="261" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#14263a">Competing</text>
+    <text x="477" y="282" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#14263a">Hypotheses</text>
+    <rect x="424" y="303" width="48" height="26" rx="5" fill="#dcf2e4" stroke="#4d9d6c" stroke-width="1.3" />
+    <text x="439" y="321" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f3b2c">H1</text>
+    <path d="M454.5,316.5 L458.5,320.5 L466,311.5" fill="none" stroke="#2f9154" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="481" y="303" width="48" height="26" rx="5" fill="#fae1e1" stroke="#cf6969" stroke-width="1.3" />
+    <text x="496" y="321" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#4f2222">H2</text>
+    <path d="M512.5,311.5 L521.5,320.5 M521.5,311.5 L512.5,320.5" fill="none" stroke="#c84343" stroke-width="2.1" stroke-linecap="round" />
+    <text x="477" y="357" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#2c3a47">Propose &amp; revise</text>
+  </g>
+  <g id="agent-subcard-memory">
+    <rect x="558" y="234" width="132" height="138" rx="10" fill="#ecf8f3" stroke="#9cc9b8" stroke-width="1.4" />
+    <text x="624" y="261" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#14263a">Evolving</text>
+    <text x="624" y="282" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#14263a">Memory</text>
+    <g stroke="#508379" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M624,316 L645,326.5 L624,337 L603,326.5 Z" fill="#9bd0c2" />
+      <path d="M624,306.5 L645,317 L624,327.5 L603,317 Z" fill="#b7e0d5" />
+      <path d="M624,297 L645,307.5 L624,318 L603,307.5 Z" fill="#d9f0ea" />
+    </g>
+    <text x="624" y="357" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#2c3a47">Cases &amp; lessons</text>
+  </g>
+  <g id="agent-subcard-strategy">
+    <rect x="705" y="234" width="132" height="138" rx="10" fill="#f3eef9" stroke="#c3afd9" stroke-width="1.4" />
+    <text x="771" y="261" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#14263a">Search</text>
+    <text x="771" y="282" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#14263a">Strategy</text>
+    <g>
+      <circle cx="742" cy="304.5" r="2.8" fill="#775ea1" />
+      <rect x="750" y="300" width="52" height="9" rx="4.5" fill="url(#agent-subcard-strategy-bar)" stroke="#7b61a8" stroke-width="1.1" />
+      <circle cx="742" cy="318.5" r="2.8" fill="#775ea1" />
+      <rect x="750" y="314" width="39" height="9" rx="4.5" fill="url(#agent-subcard-strategy-bar)" stroke="#7b61a8" stroke-width="1.1" />
+      <circle cx="742" cy="332.5" r="2.8" fill="#775ea1" />
+      <rect x="750" y="328" width="26" height="9" rx="4.5" fill="url(#agent-subcard-strategy-bar)" stroke="#7b61a8" stroke-width="1.1" />
+    </g>
+    <text x="771" y="357" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#2c3a47">Informative picks</text>
+  </g>
+  <g id="loop-pill-rounds">
+    <rect x="556" y="458" width="136" height="36" rx="18" fill="#e5ecf3" stroke="#c8d3de" stroke-width="1.2" />
+    <text x="624" y="481.5" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1f2f3f">Rounds 1 ... T</text>
+  </g>
+  <g id="wetlab-plate-pipette">
+    <path d="M 424,673 L 472,721 C 475,723.5 479,724 483,722.5 L 609,685 C 612,684 613,681 611,679 L 558,632 Z" fill="#5e6d7a" opacity="0.16" filter="url(#wetlab-plate-pipette-shadow)" />
+    <path d="M 424.5,666.0 L 424.5,670.5 C 424.5,671.8 425.2,673.0 426.3,674.0 L 471.5,718.5 C 474.2,721.0 478.0,721.5 481.5,720.5 L 607.5,683.5 C 609.5,682.8 610.5,681.2 610.5,679.5 L 610.5,675.5 L 477.0,715.0 Z" fill="url(#wetlab-plate-pipette-flange-wall)" stroke="#768998" stroke-width="1.25" stroke-linejoin="round" />
+    <path d="M 427.5,662.5 L 425.2,664.2 C 424.0,665.2 424.2,666.8 425.5,668.0 L 471.8,713.5 C 474.4,715.8 478.0,716.4 481.4,715.4 L 608.2,678.2 C 610.2,677.6 610.8,675.8 609.5,674.4 L 606.0,671.5 L 477.5,711.2 Z" fill="#e8f3fa" stroke="#7c909f" stroke-width="1.1" stroke-linejoin="round" />
+    <path d="M 428.0,655.5 L 428.0,664.0 C 428.0,665.2 428.6,666.2 429.5,667.2 L 473.0,710.0 C 474.6,711.5 476.5,712.2 478.5,712.0 L 478.5,703.0 C 476.5,703.2 474.6,702.5 473.0,701.0 L 429.5,658.2 C 428.6,657.2 428.0,656.3 428.0,655.5 Z" fill="url(#wetlab-plate-pipette-wall-left)" stroke="#758897" stroke-width="1.2" stroke-linejoin="round" />
+    <path d="M 478.5,703.0 L 478.5,712.0 C 479.8,712.0 481.0,711.6 482.2,711.2 L 604.2,675.5 C 605.6,675.0 606.4,673.8 606.4,672.5 L 606.4,664.5 C 606.4,665.8 605.6,666.8 604.2,667.3 L 482.2,702.5 C 481.0,702.8 479.8,703.0 478.5,703.0 Z" fill="url(#wetlab-plate-pipette-wall-right)" stroke="#758897" stroke-width="1.2" stroke-linejoin="round" />
+    <path d="M 476.8,703.2 L 476.8,711.4" stroke="#eef6fc" stroke-width="2.0" stroke-linecap="round" />
+    <path d="M 431.5,652.0 L 550.2,621.2 C 553.8,620.3 557.5,621.2 560.2,623.6 L 604.8,662.2 C 607.2,664.4 606.5,667.0 603.2,668.0 L 482.5,702.6 C 478.5,703.8 474.8,703.0 472.2,700.4 L 429.5,658.2 C 427.2,656.0 428.0,653.0 431.5,652.0 Z" fill="url(#wetlab-plate-pipette-deck)" stroke="#708494" stroke-width="1.35" stroke-linejoin="round" />
+    <path d="M 432.5,653.5 L 550.5,622.8 C 553.6,622.0 556.8,622.8 559.2,624.8 L 602.5,662.5" fill="none" stroke="#ffffff" stroke-width="1.0" opacity="0.75" stroke-linecap="round" />
+    <g id="wetlab-plate-pipette-wells">
+      <ellipse cx="447.0" cy="658.0" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="461.9" cy="653.9" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="476.7" cy="649.7" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="491.6" cy="645.6" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="506.4" cy="641.4" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="521.3" cy="637.3" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="536.1" cy="633.1" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="551.0" cy="629.0" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="455.8" cy="666.8" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="470.6" cy="662.6" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="485.5" cy="658.4" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="500.4" cy="654.2" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="515.3" cy="650.0" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="530.2" cy="645.9" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-pale)" stroke="#95a8b6" stroke-width="1.15" />
+      <ellipse cx="545.1" cy="641.7" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-green)" stroke="#54986d" stroke-width="1.2" />
+      <ellipse cx="560.0" cy="637.5" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="464.5" cy="675.5" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="479.4" cy="671.3" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#9aa5a0" stroke-width="1.15" />
+      <ellipse cx="494.4" cy="667.1" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-red)" stroke="#be6262" stroke-width="1.2" />
+      <ellipse cx="509.3" cy="662.9" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="524.2" cy="658.6" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="539.1" cy="654.4" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-mint)" stroke="#75a98b" stroke-width="1.15" />
+      <ellipse cx="554.1" cy="650.2" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-pale)" stroke="#95a8b6" stroke-width="1.15" />
+      <ellipse cx="569.0" cy="646.0" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="473.2" cy="684.2" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="488.2" cy="680.0" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-green)" stroke="#54986d" stroke-width="1.2" />
+      <ellipse cx="503.2" cy="675.8" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="518.1" cy="671.5" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="533.1" cy="667.2" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="548.1" cy="663.0" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-rose)" stroke="#be7a7a" stroke-width="1.15" />
+      <ellipse cx="563.0" cy="658.8" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-pale)" stroke="#95a8b6" stroke-width="1.15" />
+      <ellipse cx="578.0" cy="654.5" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="482.0" cy="693.0" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="497.0" cy="688.7" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-green)" stroke="#54986d" stroke-width="1.2" />
+      <ellipse cx="512.0" cy="684.4" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="527.0" cy="680.1" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-red)" stroke="#be6262" stroke-width="1.2" />
+      <ellipse cx="542.0" cy="675.9" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-cream)" stroke="#a8a499" stroke-width="1.15" />
+      <ellipse cx="557.0" cy="671.6" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-pale)" stroke="#95a8b6" stroke-width="1.15" />
+      <ellipse cx="572.0" cy="667.3" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+      <ellipse cx="587.0" cy="663.0" rx="6.5" ry="4.5" fill="url(#wetlab-plate-pipette-well-blue)" stroke="#899fb0" stroke-width="1.15" />
+    </g>
+    <g id="wetlab-plate-pipette-pipette" mask="url(#wetlab-plate-pipette-fade-mask)">
+      <path d="M 443.2,620.6 L 451.4,613.8 L 481.0,653.0 C 481.6,653.9 480.7,655.0 479.8,654.6 L 478.7,654.0 Z" fill="url(#wetlab-plate-pipette-tip-grad)" stroke="#6c8293" stroke-width="1.15" stroke-linejoin="round" />
+      <path d="M 457.2,634.5 C 459.6,634.2 462.4,631.9 463.8,629.6 L 480.6,653.0 C 481.0,653.7 480.4,654.4 479.6,654.2 L 478.8,653.7 Z" fill="url(#wetlab-plate-pipette-liquid-grad)" />
+      <path d="M 457.2,634.4 C 459.5,633.8 462.2,631.7 463.8,629.5" fill="none" stroke="#76adc7" stroke-width="1.0" stroke-linecap="round" />
+      <path d="M 449.8,616.8 L 477.2,651.2" fill="none" stroke="#ffffff" stroke-width="1.35" opacity="0.72" stroke-linecap="round" />
+      <path d="M 436.2,613.8 L 446.2,605.4 L 451.4,613.8 L 443.2,620.6 Z" fill="url(#wetlab-plate-pipette-barrel-grad)" stroke="#6c8293" stroke-width="1.15" stroke-linejoin="round" />
+      <path d="M 409.5,589.5 L 421.8,579.2 L 445.8,605.6 C 446.4,606.4 446.2,607.4 445.2,608.2 L 436.8,615.0 C 435.8,615.8 434.8,615.6 434.0,614.8 Z" fill="url(#wetlab-plate-pipette-barrel-grad)" stroke="#6c8293" stroke-width="1.2" stroke-linejoin="round" />
+      <path d="M 418.2,585.5 L 440.6,609.8" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.78" stroke-linecap="round" />
+    </g>
+    <g id="wetlab-plate-pipette-droplet">
+      <ellipse cx="480.4" cy="671.5" rx="4.2" ry="2.0" fill="#8ad4ef" opacity="0.40" />
+      <path d="M 480.4,655.0 C 481.0,658.4 484.4,663.4 484.4,666.8 C 484.4,669.5 482.6,671.4 480.4,671.4 C 478.2,671.4 476.4,669.5 476.4,666.8 C 476.4,663.4 479.8,658.4 480.4,655.0 Z" fill="url(#wetlab-plate-pipette-droplet-grad)" stroke="#609eb8" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 478.5,664.2 C 477.9,665.8 478.0,667.8 479.0,669.0" fill="none" stroke="#ffffff" stroke-width="1.35" stroke-linecap="round" opacity="0.92" />
+    </g>
+  </g>
+  <g id="wetlab-outcome-legend">
+    <rect x="640" y="614" width="194" height="110" rx="12" fill="#ffffff" filter="url(#wetlab-outcome-legend-shadow)" />
+    <circle cx="668" cy="637" r="10.8" fill="#449a60" />
+    <path d="M662.5,637.2 L666.3,641.0 L673.8,632.8" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="688" y="642.2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700" fill="#33824c">Confirmed Hit</text>
+    <circle cx="668" cy="669" r="10.8" fill="#c94747" />
+    <path d="M663.6,664.6 L672.4,673.4 M672.4,664.6 L663.6,673.4" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" />
+    <text x="688" y="674.2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700" fill="#b43939">Not Detected</text>
+    <circle cx="668" cy="701" r="10.8" fill="#3672b4" />
+    <rect x="662.0" y="701.2" width="2.8" height="5.3" rx="1" fill="#ffffff" />
+    <rect x="666.6" y="695.5" width="2.8" height="11.0" rx="1" fill="#ffffff" />
+    <rect x="671.2" y="698.3" width="2.8" height="8.2" rx="1" fill="#ffffff" />
+    <text x="688" y="706.2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="700" fill="#27588f">Signal &amp; Context</text>
+  </g>
+  <g id="outcome-glow-bonds">
+    <circle cx="1066" cy="406" r="56" fill="url(#outcome-glow-bonds-hub-aura)" />
+    <g filter="url(#outcome-glow-bonds-halo-blur)" stroke-linecap="round" fill="none">
+      <line x1="1066" y1="405" x2="1016" y2="300" stroke="#6ee7b7" stroke-width="14" stroke-opacity="0.52" />
+      <line x1="1066" y1="405" x2="1116" y2="300" stroke="#6ee7b7" stroke-width="14" stroke-opacity="0.52" />
+      <line x1="1066" y1="406.8" x2="985" y2="406.8" stroke="#6ee7b7" stroke-width="14" stroke-opacity="0.52" />
+      <line x1="1066" y1="406.8" x2="1146" y2="406.8" stroke="#6ee7b7" stroke-width="14" stroke-opacity="0.52" />
+      <line x1="1066" y1="405" x2="1015" y2="517" stroke="#6ee7b7" stroke-width="14" stroke-opacity="0.52" />
+      <line x1="1066" y1="405" x2="1117" y2="517" stroke="#6ee7b7" stroke-width="14" stroke-opacity="0.52" />
+      <line x1="1066" y1="405" x2="1019" y2="306" stroke="#86efac" stroke-width="8" stroke-opacity="0.42" />
+      <line x1="1066" y1="405" x2="1113" y2="306" stroke="#86efac" stroke-width="8" stroke-opacity="0.42" />
+      <line x1="1066" y1="406.8" x2="989" y2="406.8" stroke="#86efac" stroke-width="8" stroke-opacity="0.42" />
+      <line x1="1066" y1="406.8" x2="1142" y2="406.8" stroke="#86efac" stroke-width="8" stroke-opacity="0.42" />
+      <line x1="1066" y1="405" x2="1018" y2="511" stroke="#86efac" stroke-width="8" stroke-opacity="0.42" />
+      <line x1="1066" y1="405" x2="1114" y2="511" stroke="#86efac" stroke-width="8" stroke-opacity="0.42" />
+    </g>
+    <g filter="url(#outcome-glow-bonds-streak-blur)" stroke-width="2.1" stroke-linecap="round" fill="none">
+      <line x1="1068.5" y1="403.8" x2="1015.5" y2="292.8" stroke="url(#outcome-glow-bonds-g1)" />
+      <line x1="1063.5" y1="406.2" x2="1010.5" y2="295.2" stroke="url(#outcome-glow-bonds-g1)" />
+      <line x1="1063.5" y1="403.8" x2="1116.5" y2="292.8" stroke="url(#outcome-glow-bonds-g2)" />
+      <line x1="1068.5" y1="406.2" x2="1121.5" y2="295.2" stroke="url(#outcome-glow-bonds-g2)" />
+      <line x1="1066" y1="404.1" x2="979" y2="404.1" stroke="url(#outcome-glow-bonds-g3)" />
+      <line x1="1066" y1="409.5" x2="979" y2="409.5" stroke="url(#outcome-glow-bonds-g3)" />
+      <line x1="1066" y1="404.1" x2="1152" y2="404.1" stroke="url(#outcome-glow-bonds-g4)" />
+      <line x1="1066" y1="409.5" x2="1152" y2="409.5" stroke="url(#outcome-glow-bonds-g4)" />
+      <line x1="1063.5" y1="403.9" x2="1009.5" y2="522.9" stroke="url(#outcome-glow-bonds-g5)" />
+      <line x1="1068.5" y1="406.1" x2="1014.5" y2="525.1" stroke="url(#outcome-glow-bonds-g5)" />
+      <line x1="1068.5" y1="403.9" x2="1122.5" y2="522.9" stroke="url(#outcome-glow-bonds-g6)" />
+      <line x1="1063.5" y1="406.1" x2="1117.5" y2="525.1" stroke="url(#outcome-glow-bonds-g6)" />
+    </g>
+    <g stroke="#d1fae5" stroke-width="1.6" stroke-opacity="0.72" stroke-linecap="round" fill="none">
+      <line x1="1066" y1="405" x2="1022" y2="313" />
+      <line x1="1066" y1="405" x2="1110" y2="313" />
+      <line x1="1066" y1="406.8" x2="994" y2="406.8" />
+      <line x1="1066" y1="406.8" x2="1137" y2="406.8" />
+      <line x1="1066" y1="405" x2="1021" y2="504" />
+      <line x1="1066" y1="405" x2="1111" y2="504" />
+    </g>
+  </g>
+  <g id="protein-target-left">
+    <path d="M209.5,302.5 C211,312.5 225.5,310 225.2,319 C224.8,329.5 199.5,322.5 187.2,332.8" fill="none" stroke="#1e3c60" stroke-width="4.65" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M209.5,302.5 C211,312.5 225.5,310 225.2,319 C224.8,329.5 199.5,322.5 187.2,332.8" fill="none" stroke="#6f9ac6" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M209.5,302.5 C211,312.5 225.5,310 225.2,319 C224.8,329.5 199.5,322.5 187.2,332.8" fill="none" stroke="#a6c8ea" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <path d="M195.8,311.5 L196.2,314.8" fill="none" stroke="#1e3c60" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M195.8,311.5 L196.2,314.8" fill="none" stroke="#6f9ac6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <g transform="translate(166.5,227.5) rotate(-11.78)">
+      <path d="M-6.55,0 L-6.55,71 A6.55,3.01 0 0 0 6.55,71 L6.55,0 Z" fill="url(#protein-target-left-cyl-back)" stroke="#1e3c60" stroke-width="1.42" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="6.55" ry="2.88" fill="url(#protein-target-left-cap-back)" stroke="#1e3c60" stroke-width="1.25" />
+    </g>
+    <g transform="translate(197,227.5) rotate(-8.95)">
+      <path d="M-6.35,0 L-6.35,73.9 A6.35,2.92 0 0 0 6.35,73.9 L6.35,0 Z" fill="url(#protein-target-left-cyl-mid)" stroke="#1e3c60" stroke-width="1.42" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="6.35" ry="2.79" fill="url(#protein-target-left-cap-back)" stroke="#1e3c60" stroke-width="1.25" />
+    </g>
+    <path d="M197.2,226.5 L199.6,221.4" fill="none" stroke="#1e3c60" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M197.2,226.5 L199.6,221.4" fill="none" stroke="#6f9ac6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <g transform="translate(210.5,235.5) rotate(17.67)">
+      <path d="M-6.45,0 L-6.45,59.3 A6.45,2.97 0 0 0 6.45,59.3 L6.45,0 Z" fill="url(#protein-target-left-cyl-mid)" stroke="#1e3c60" stroke-width="1.42" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="6.45" ry="2.84" fill="url(#protein-target-left-cap-front)" stroke="#1e3c60" stroke-width="1.25" />
+    </g>
+    <path d="M210.5,233.6 C217.2,226.5 221.5,218.5 214.5,212.5 C207.5,208.8 194.2,213.8 187,199.5" fill="none" stroke="#1e3c60" stroke-width="4.65" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M210.5,233.6 C217.2,226.5 221.5,218.5 214.5,212.5 C207.5,208.8 194.2,213.8 187,199.5" fill="none" stroke="#6f9ac6" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M210.5,233.6 C217.2,226.5 221.5,218.5 214.5,212.5 C207.5,208.8 194.2,213.8 187,199.5" fill="none" stroke="#a6c8ea" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <g transform="translate(183.8,229.8) rotate(-7.74)">
+      <path d="M-6.35,0 L-6.35,79.42 A6.35,2.92 0 0 0 6.35,79.42 L6.35,0 Z" fill="url(#protein-target-left-cyl-mid)" stroke="#1e3c60" stroke-width="1.42" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="6.35" ry="2.79" fill="url(#protein-target-left-cap-back)" stroke="#1e3c60" stroke-width="1.25" />
+    </g>
+    <path d="M165.8,226.8 C165.2,213.8 183.2,213.8 183.2,228.5" fill="none" stroke="#1e3c60" stroke-width="4.65" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M165.8,226.8 C165.2,213.8 183.2,213.8 183.2,228.5" fill="none" stroke="#6f9ac6" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M165.8,226.8 C165.2,213.8 183.2,213.8 183.2,228.5" fill="none" stroke="#a6c8ea" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <g transform="translate(154,234.5) rotate(-12.99)">
+      <path d="M-6.35,0 L-6.35,66.71 A6.35,2.92 0 0 0 6.35,66.71 L6.35,0 Z" fill="url(#protein-target-left-cyl-mid)" stroke="#1e3c60" stroke-width="1.42" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="6.35" ry="2.79" fill="url(#protein-target-left-cap-front)" stroke="#1e3c60" stroke-width="1.25" />
+    </g>
+    <path d="M153.5,233.5 C153,225.8 149.2,220.8 141.5,217.6" fill="none" stroke="#1e3c60" stroke-width="4.65" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M153.5,233.5 C153,225.8 149.2,220.8 141.5,217.6" fill="none" stroke="#6f9ac6" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M153.5,233.5 C153,225.8 149.2,220.8 141.5,217.6" fill="none" stroke="#a6c8ea" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <path d="M154.8,305 C152.5,323.5 173.2,324.2 175.5,310.5" fill="none" stroke="#1e3c60" stroke-width="4.65" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M154.8,305 C152.5,323.5 173.2,324.2 175.5,310.5" fill="none" stroke="#6f9ac6" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M154.8,305 C152.5,323.5 173.2,324.2 175.5,310.5" fill="none" stroke="#a6c8ea" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <g transform="translate(173.5,242.5) rotate(15.57)">
+      <path d="M-6.55,0 L-6.55,63.32 A6.55,3.01 0 0 0 6.55,63.32 L6.55,0 Z" fill="url(#protein-target-left-cyl-front)" stroke="#1e3c60" stroke-width="1.42" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="6.55" ry="2.88" fill="url(#protein-target-left-cap-front)" stroke="#1e3c60" stroke-width="1.25" />
+    </g>
+    <g transform="translate(196,244.5) rotate(16.7)">
+      <path d="M-6.55,0 L-6.55,67.86 A6.55,3.01 0 0 0 6.55,67.86 L6.55,0 Z" fill="url(#protein-target-left-cyl-front)" stroke="#1e3c60" stroke-width="1.42" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="6.55" ry="2.88" fill="url(#protein-target-left-cap-front)" stroke="#1e3c60" stroke-width="1.25" />
+    </g>
+    <path d="M174,241.5 C175,230 195,230.2 196,243.5" fill="none" stroke="#1e3c60" stroke-width="4.65" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M174,241.5 C175,230 195,230.2 196,243.5" fill="none" stroke="#6f9ac6" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M174,241.5 C175,230 195,230.2 196,243.5" fill="none" stroke="#a6c8ea" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+  </g>
+  <g id="protein-target-right">
+    <path d="M1090.48,436.4 C1091.81,445.26 1104.65,443.04 1104.39,451.01 C1104.03,460.32 1081.62,454.12 1070.72,463.24" fill="none" stroke="#1e3c60" stroke-width="4.12" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1090.48,436.4 C1091.81,445.26 1104.65,443.04 1104.39,451.01 C1104.03,460.32 1081.62,454.12 1070.72,463.24" fill="none" stroke="#6f9ac6" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1090.48,436.4 C1091.81,445.26 1104.65,443.04 1104.39,451.01 C1104.03,460.32 1081.62,454.12 1070.72,463.24" fill="none" stroke="#a6c8ea" stroke-width="0.71" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <path d="M1078.34,444.37 L1078.7,447.29" fill="none" stroke="#1e3c60" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1078.34,444.37 L1078.7,447.29" fill="none" stroke="#6f9ac6" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" />
+    <g transform="translate(1052.38,369.95) rotate(-11.78)">
+      <path d="M-5.8,0 L-5.8,62.9 A5.8,2.67 0 0 0 5.8,62.9 L5.8,0 Z" fill="url(#protein-target-right-cyl-back)" stroke="#1e3c60" stroke-width="1.26" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="5.8" ry="2.55" fill="url(#protein-target-right-cap-back)" stroke="#1e3c60" stroke-width="1.11" />
+    </g>
+    <g transform="translate(1079.4,369.95) rotate(-8.95)">
+      <path d="M-5.63,0 L-5.63,65.48 A5.63,2.59 0 0 0 5.63,65.48 L5.63,0 Z" fill="url(#protein-target-right-cyl-mid)" stroke="#1e3c60" stroke-width="1.26" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="5.63" ry="2.48" fill="url(#protein-target-right-cap-back)" stroke="#1e3c60" stroke-width="1.11" />
+    </g>
+    <path d="M1079.58,369.06 L1081.71,364.54" fill="none" stroke="#1e3c60" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1079.58,369.06 L1081.71,364.54" fill="none" stroke="#6f9ac6" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" />
+    <g transform="translate(1091.37,377.03) rotate(17.67)">
+      <path d="M-5.71,0 L-5.71,52.54 A5.71,2.63 0 0 0 5.71,52.54 L5.71,0 Z" fill="url(#protein-target-right-cyl-mid)" stroke="#1e3c60" stroke-width="1.26" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="5.71" ry="2.51" fill="url(#protein-target-right-cap-front)" stroke="#1e3c60" stroke-width="1.11" />
+    </g>
+    <path d="M1091.37,375.35 C1097.3,369.06 1101.11,361.97 1094.91,356.66 C1088.71,353.38 1076.92,357.81 1070.54,345.14" fill="none" stroke="#1e3c60" stroke-width="4.12" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1091.37,375.35 C1097.3,369.06 1101.11,361.97 1094.91,356.66 C1088.71,353.38 1076.92,357.81 1070.54,345.14" fill="none" stroke="#6f9ac6" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1091.37,375.35 C1097.3,369.06 1101.11,361.97 1094.91,356.66 C1088.71,353.38 1076.92,357.81 1070.54,345.14" fill="none" stroke="#a6c8ea" stroke-width="0.71" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <g transform="translate(1067.71,371.98) rotate(-7.74)">
+      <path d="M-5.63,0 L-5.63,70.37 A5.63,2.59 0 0 0 5.63,70.37 L5.63,0 Z" fill="url(#protein-target-right-cyl-mid)" stroke="#1e3c60" stroke-width="1.26" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="5.63" ry="2.48" fill="url(#protein-target-right-cap-back)" stroke="#1e3c60" stroke-width="1.11" />
+    </g>
+    <path d="M1051.76,369.33 C1051.23,357.81 1067.18,357.81 1067.18,370.83" fill="none" stroke="#1e3c60" stroke-width="4.12" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1051.76,369.33 C1051.23,357.81 1067.18,357.81 1067.18,370.83" fill="none" stroke="#6f9ac6" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1051.76,369.33 C1051.23,357.81 1067.18,357.81 1067.18,370.83" fill="none" stroke="#a6c8ea" stroke-width="0.71" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <g transform="translate(1041.31,376.15) rotate(-12.99)">
+      <path d="M-5.63,0 L-5.63,59.1 A5.63,2.59 0 0 0 5.63,59.1 L5.63,0 Z" fill="url(#protein-target-right-cyl-mid)" stroke="#1e3c60" stroke-width="1.26" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="5.63" ry="2.48" fill="url(#protein-target-right-cap-front)" stroke="#1e3c60" stroke-width="1.11" />
+    </g>
+    <path d="M1040.86,375.26 C1040.42,368.44 1037.05,364.01 1030.23,361.17" fill="none" stroke="#1e3c60" stroke-width="4.12" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1040.86,375.26 C1040.42,368.44 1037.05,364.01 1030.23,361.17" fill="none" stroke="#6f9ac6" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1040.86,375.26 C1040.42,368.44 1037.05,364.01 1030.23,361.17" fill="none" stroke="#a6c8ea" stroke-width="0.71" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <path d="M1042.01,438.61 C1039.98,455 1058.32,455.62 1060.36,443.48" fill="none" stroke="#1e3c60" stroke-width="4.12" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1042.01,438.61 C1039.98,455 1058.32,455.62 1060.36,443.48" fill="none" stroke="#6f9ac6" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1042.01,438.61 C1039.98,455 1058.32,455.62 1060.36,443.48" fill="none" stroke="#a6c8ea" stroke-width="0.71" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+    <g transform="translate(1058.58,383.24) rotate(15.57)">
+      <path d="M-5.8,0 L-5.8,56.11 A5.8,2.67 0 0 0 5.8,56.11 L5.8,0 Z" fill="url(#protein-target-right-cyl-front)" stroke="#1e3c60" stroke-width="1.26" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="5.8" ry="2.55" fill="url(#protein-target-right-cap-front)" stroke="#1e3c60" stroke-width="1.11" />
+    </g>
+    <g transform="translate(1078.52,385.01) rotate(16.7)">
+      <path d="M-5.8,0 L-5.8,60.13 A5.8,2.67 0 0 0 5.8,60.13 L5.8,0 Z" fill="url(#protein-target-right-cyl-front)" stroke="#1e3c60" stroke-width="1.26" stroke-linejoin="round" />
+      <ellipse cx="0" cy="0" rx="5.8" ry="2.55" fill="url(#protein-target-right-cap-front)" stroke="#1e3c60" stroke-width="1.11" />
+    </g>
+    <path d="M1059.03,382.35 C1059.91,372.16 1077.63,372.34 1078.52,384.12" fill="none" stroke="#1e3c60" stroke-width="4.12" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1059.03,382.35 C1059.91,372.16 1077.63,372.34 1078.52,384.12" fill="none" stroke="#6f9ac6" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1059.03,382.35 C1059.91,372.16 1077.63,372.34 1078.52,384.12" fill="none" stroke="#a6c8ea" stroke-width="0.71" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+  </g>
+  <g id="partner-1-teal">
+    <path d="M998.5,266 C998.5,260 995.5,256.5 990.5,255.2" fill="none" stroke="#2b6f78" stroke-width="4.4" stroke-linecap="round" />
+    <path d="M998.5,266 C998.5,260 995.5,256.5 990.5,255.2" fill="none" stroke="#6dbfc5" stroke-width="2.1" stroke-linecap="round" />
+    <path d="M997.8,264.5 C997.5,259.6 994.8,256.5 990.8,255.3" fill="none" stroke="#a6e3e6" stroke-width="0.8" stroke-linecap="round" />
+    <path d="M1001.5,309.5 C995.5,313 993.2,318.8 998.8,320.2 C1003.8,321.4 1009.5,317.8 1012.2,323.2" fill="none" stroke="#2b6f78" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1001.5,309.5 C995.5,313 993.2,318.8 998.8,320.2 C1003.8,321.4 1009.5,317.8 1012.2,323.2" fill="none" stroke="#6bbfc5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1001.0,309.6 C995.5,312.8 993.8,318.0 998.8,319.4 C1003.8,320.5 1009.2,317.2 1011.8,322.2" fill="none" stroke="#a4e1e4" stroke-width="0.8" stroke-linecap="round" />
+    <path d="M998.5,266.5 C1000.5,261.2 1007.8,259.2 1012.8,262.8 C1017.8,259.4 1025.5,261.2 1027.2,266.5 L1026.5,306.8 C1021.0,309.2 1016.2,306.8 1012.5,306.8 C1008.8,306.8 1004.5,309.2 1000.5,307.2 Z" fill="url(#partner-1-teal-lumen)" stroke="#2b6f78" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1002.8,263.4 C1005.5,261.8 1008.8,262.0 1011.0,263.6 M1015.0,263.6 C1017.5,262.0 1020.8,262.0 1023.2,263.6" fill="none" stroke="#a3e2e5" stroke-width="1.3" stroke-linecap="round" opacity="0.65" />
+    <path d="M1013.2,263.5 C1015.0,256.2 1018.8,252.8 1023.2,253.6 C1027.4,254.4 1028.8,259.6 1026.8,266.2" fill="none" stroke="#2b6f78" stroke-width="4.6" stroke-linecap="round" />
+    <path d="M1013.2,263.5 C1015.0,256.2 1018.8,252.8 1023.2,253.6 C1027.4,254.4 1028.8,259.6 1026.8,266.2" fill="none" stroke="#6dc0c6" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M1013.5,262.5 C1015.3,256.0 1018.8,253.0 1023.0,253.8 C1026.4,254.5 1027.8,258.5 1026.6,264.2" fill="none" stroke="#abe5e8" stroke-width="0.8" stroke-linecap="round" />
+    <path d="M998.0,265.2 C1003.4,264.8 1006.6,271.5 1008.4,280.2 C1009.8,287.2 1009.0,296.8 1006.8,304.2 C1005.2,309.4 1002.4,311.5 998.8,310.6 C994.8,309.6 993.6,305.0 995.2,299.0 C997.0,292.2 997.8,286.0 995.6,278.5 C993.6,271.5 993.0,265.6 998.0,265.2 Z" fill="url(#partner-1-teal-lobe-left)" stroke="#2b6f78" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M997.8,269.2 C996.4,274.0 999.2,281.0 999.4,288.0 C999.6,294.5 997.8,301.2 997.6,306.0" fill="none" stroke="url(#partner-1-teal-spec)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M1026.2,265.5 C1020.8,265.2 1017.8,271.8 1016.0,280.4 C1014.4,287.8 1015.0,296.8 1017.4,304.0 C1019.0,308.8 1022.4,310.8 1026.2,309.6 C1030.2,308.4 1030.8,303.6 1029.4,297.8 C1027.8,291.2 1027.0,285.8 1029.4,278.6 C1031.6,271.8 1031.2,265.8 1026.2,265.5 Z" fill="url(#partner-1-teal-lobe-right)" stroke="#2b6f78" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1024.0,269.6 C1021.0,275.0 1019.6,281.5 1019.4,288.2 C1019.2,294.2 1020.6,299.8 1022.0,304.2" fill="none" stroke="url(#partner-1-teal-spec)" stroke-width="2.0" stroke-linecap="round" />
+    <circle cx="1031" cy="307" r="12.5" fill="#ffffff" />
+    <circle cx="1031" cy="307" r="10.3" fill="#3f9b60" />
+    <path d="M1025.8,307.2 L1029.4,310.7 L1036.2,303.6" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="partner-2-amber">
+    <path d="M1105.5,263.5 C1106.5,256.8 1111.5,254.6 1116.2,257.6 C1117.6,258.6 1118.4,260.2 1119.0,261.2 L1125.0,261.2 C1125.6,260.2 1126.4,258.6 1127.8,257.6 C1132.5,254.6 1137.5,256.8 1138.5,263.5 L1137.5,305.5 C1133.5,310.5 1127.8,314.2 1122.0,314.2 C1116.2,314.2 1110.5,310.5 1106.5,305.5 Z" fill="url(#partner-2-amber-lumen)" stroke="#a67f42" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1109.2,259.6 C1111.2,257.6 1113.8,257.8 1115.6,259.4 M1128.4,259.4 C1130.2,257.8 1132.8,257.6 1134.8,259.6" fill="none" stroke="#fdf0c8" stroke-width="1.3" stroke-linecap="round" opacity="0.75" />
+    <path d="M1104.2,260.4 C1108.4,260.4 1110.8,265.2 1111.4,273.0 C1112.0,281.5 1112.0,291.5 1110.4,300.5 C1109.2,306.8 1106.8,309.6 1103.6,308.6 C1099.4,307.2 1098.4,302.0 1100.2,294.8 C1101.8,288.2 1102.0,282.0 1099.6,274.2 C1097.4,267.0 1098.6,260.4 1104.2,260.4 Z" fill="url(#partner-2-amber-flank-left)" stroke="#a67f42" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1139.8,260.4 C1135.6,260.4 1133.2,265.2 1132.6,273.0 C1132.0,281.5 1132.0,291.5 1133.6,300.5 C1134.8,306.8 1137.2,309.6 1140.4,308.6 C1144.6,307.2 1145.6,302.0 1143.8,294.8 C1142.2,288.2 1142.0,282.0 1144.4,274.2 C1146.6,267.0 1145.4,260.4 1139.8,260.4 Z" fill="url(#partner-2-amber-flank-right)" stroke="#a67f42" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1111.2,264.8 C1116.2,264.8 1117.8,270.4 1118.8,277.2 C1119.8,283.2 1121.0,285.8 1120.2,290.8 C1119.2,297.2 1117.2,304.8 1114.6,309.2 C1112.4,312.8 1108.0,312.6 1105.6,309.2 C1103.6,306.2 1104.6,300.8 1106.4,294.8 C1108.0,289.2 1108.2,284.4 1106.2,277.6 C1104.2,270.6 1105.6,264.8 1111.2,264.8 Z" fill="url(#partner-2-amber-front-left)" stroke="#a67f42" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1109.8,269.0 C1108.8,274.0 1111.6,281.5 1111.8,288.5 C1112.0,295.0 1110.2,302.0 1109.4,307.2" fill="none" stroke="url(#partner-2-amber-spec)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M1132.8,264.8 C1127.8,264.8 1126.2,270.4 1125.2,277.2 C1124.2,283.2 1123.0,285.8 1123.8,290.8 C1124.8,297.2 1126.8,304.8 1129.4,309.2 C1131.6,312.8 1136.0,312.6 1138.4,309.2 C1140.4,306.2 1139.4,300.8 1137.6,294.8 C1136.0,289.2 1135.8,284.4 1137.8,277.6 C1139.8,270.6 1138.4,264.8 1132.8,264.8 Z" fill="url(#partner-2-amber-front-right)" stroke="#a67f42" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1131.2,269.0 C1128.8,274.5 1127.6,281.5 1127.6,288.5 C1127.6,294.2 1129.0,300.0 1130.2,304.2" fill="none" stroke="url(#partner-2-amber-spec)" stroke-width="2.0" stroke-linecap="round" />
+    <circle cx="1142" cy="307" r="12.5" fill="#ffffff" />
+    <circle cx="1142" cy="307" r="10.3" fill="#3f9b60" />
+    <path d="M1136.8,307.2 L1140.4,310.7 L1147.2,303.6" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="partner-3-cerulean">
+    <path d="M962.0,387.0 C963.5,381.4 970.5,379.5 975.8,382.6 C981.0,379.5 988.2,381.4 989.8,387.0 L989.2,429.2 C983.5,431.6 979.2,429.4 975.8,429.4 C972.2,429.4 968.2,431.6 963.5,429.6 Z" fill="url(#partner-3-cerulean-lumen)" stroke="#34747d" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M966.2,383.6 C968.8,382.0 971.8,382.0 974.0,383.6 M977.8,383.6 C980.2,382.0 983.2,382.0 985.8,383.6" fill="none" stroke="#bceef1" stroke-width="1.35" stroke-linecap="round" opacity="0.7" />
+    <path d="M963.2,385.2 C968.6,385.2 971.4,392.2 972.8,401.2 C974.0,408.8 973.4,418.2 971.6,426.0 C970.2,431.4 967.2,433.6 963.2,432.6 C958.8,431.4 957.6,426.6 959.2,420.2 C961.0,413.2 961.6,407.0 959.4,399.0 C957.4,391.8 957.8,385.2 963.2,385.2 Z" fill="url(#partner-3-cerulean-lobe-left)" stroke="#34747d" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M962.4,389.6 C961.2,394.8 963.8,402.0 964.0,409.0 C964.2,415.8 962.4,422.8 962.0,427.8" fill="none" stroke="url(#partner-3-cerulean-spec)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M988.4,385.2 C983.0,385.2 980.2,392.2 978.8,401.2 C977.6,408.8 978.2,418.2 980.0,426.0 C981.4,431.2 984.4,433.2 988.4,432.0 C992.6,430.8 993.8,426.0 992.2,419.8 C990.4,413.0 989.8,407.0 992.0,399.0 C994.0,391.8 993.6,385.2 988.4,385.2 Z" fill="url(#partner-3-cerulean-lobe-right)" stroke="#34747d" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M986.8,389.6 C983.8,395.2 982.4,402.0 982.2,409.0 C982.0,415.2 983.4,420.8 984.8,425.2" fill="none" stroke="url(#partner-3-cerulean-spec)" stroke-width="2.0" stroke-linecap="round" />
+    <circle cx="990" cy="428.5" r="12.5" fill="#ffffff" />
+    <circle cx="990" cy="428.5" r="10.3" fill="#3f9b60" />
+    <path d="M984.8,428.7 L988.4,432.2 L995.2,425.1" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="partner-4-coral">
+    <path d="M1163.5,384.0 C1168.5,380.2 1172.0,376.2 1169.8,372.4 C1167.8,369.0 1160.2,370.2 1159.2,364.8" fill="none" stroke="#9e5954" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1163.5,384.0 C1168.5,380.2 1172.0,376.2 1169.8,372.4 C1167.8,369.0 1160.2,370.2 1159.2,364.8" fill="none" stroke="#ef9f96" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1163.8,383.2 C1168.2,379.8 1171.2,376.2 1169.4,372.8 C1167.4,369.6 1160.6,370.4 1159.5,365.4" fill="none" stroke="#fdd2c9" stroke-width="0.8" stroke-linecap="round" />
+    <path d="M1138.2,431.5 C1132.5,436.0 1131.8,441.5 1137.4,442.8 C1142.8,444.0 1148.5,441.6 1151.2,447.8" fill="none" stroke="#9e5954" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1138.2,431.5 C1132.5,436.0 1131.8,441.5 1137.4,442.8 C1142.8,444.0 1148.5,441.6 1151.2,447.8" fill="none" stroke="#ef9f96" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1137.8,431.8 C1132.8,435.8 1132.4,440.8 1137.4,442.0 C1142.6,443.1 1148.2,441.0 1150.6,446.8" fill="none" stroke="#fdd2c9" stroke-width="0.8" stroke-linecap="round" />
+    <path d="M1136.5,384.5 C1138.4,378.8 1145.6,376.8 1150.8,380.2 C1156.0,376.8 1163.4,378.8 1165.2,384.5 L1164.6,429.2 C1158.8,431.6 1154.2,429.2 1150.8,429.2 C1147.2,429.2 1143.0,431.6 1138.2,429.4 Z" fill="url(#partner-4-coral-lumen)" stroke="#9e5954" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1141.0,381.0 C1143.8,379.4 1146.8,379.4 1149.0,381.0 M1152.8,381.0 C1155.2,379.4 1158.4,379.4 1160.8,381.0" fill="none" stroke="#fdd4cb" stroke-width="1.3" stroke-linecap="round" opacity="0.72" />
+    <path d="M1137.2,383.2 C1142.8,383.2 1145.8,390.2 1147.4,399.8 C1148.6,407.6 1148.0,417.6 1146.0,425.8 C1144.6,431.4 1141.4,433.6 1137.4,432.6 C1133.0,431.4 1131.8,426.4 1133.6,419.6 C1135.4,412.4 1136.0,406.0 1133.6,397.8 C1131.4,390.2 1131.8,383.2 1137.2,383.2 Z" fill="url(#partner-4-coral-lobe-left)" stroke="#9e5954" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1136.6,387.8 C1135.4,393.2 1138.0,400.6 1138.2,408.0 C1138.4,415.0 1136.6,422.4 1136.2,427.6" fill="none" stroke="url(#partner-4-coral-spec)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M1164.2,383.2 C1158.6,383.2 1155.6,390.2 1154.0,399.8 C1152.8,407.6 1153.4,417.6 1155.4,425.8 C1156.8,431.0 1160.0,433.0 1164.0,431.8 C1168.4,430.6 1169.4,425.8 1167.8,419.2 C1166.0,412.2 1165.4,406.0 1167.8,397.8 C1170.0,390.2 1169.6,383.2 1164.2,383.2 Z" fill="url(#partner-4-coral-lobe-right)" stroke="#9e5954" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1162.4,387.8 C1159.2,393.6 1157.8,400.6 1157.6,408.0 C1157.4,414.4 1158.8,420.2 1160.2,424.8" fill="none" stroke="url(#partner-4-coral-spec)" stroke-width="2.0" stroke-linecap="round" />
+    <circle cx="1167" cy="428.5" r="12.5" fill="#ffffff" />
+    <circle cx="1167" cy="428.5" r="10.3" fill="#3f9b60" />
+    <path d="M1161.8,428.7 L1165.4,432.2 L1172.2,425.1" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="partner-5-purple">
+    <path d="M997.2,550.2 C990.8,554.2 989.5,560.6 995.5,562.2 C1001.5,563.8 1007.8,559.4 1011.2,566.6" fill="none" stroke="#614785" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M997.2,550.2 C990.8,554.2 989.5,560.6 995.5,562.2 C1001.5,563.8 1007.8,559.4 1011.2,566.6" fill="none" stroke="#ab8fd1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M996.8,550.5 C991.0,554.0 990.2,559.8 995.6,561.4 C1001.4,562.8 1007.4,558.8 1010.6,565.5" fill="none" stroke="#d8c6ef" stroke-width="0.8" stroke-linecap="round" />
+    <path d="M995.5,503.0 C1001.5,500.6 1019.5,500.6 1025.5,503.0 L1024.8,548.8 C1019.0,551.8 1014.4,548.5 1010.5,548.5 C1006.6,548.5 1002.2,551.6 996.8,549.2 Z" fill="url(#partner-5-purple-lumen)" stroke="#614785" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M995.8,510.5 L995.8,506.0 C996.2,499.4 1000.6,496.2 1004.8,497.6 C1007.4,498.5 1008.2,501.4 1008.5,505.5 L1008.7,512.0 Z" fill="url(#partner-5-purple-rear)" />
+    <path d="M1025.2,510.5 L1025.2,506.0 C1024.8,499.4 1020.4,496.2 1016.2,497.6 C1013.6,498.5 1012.8,501.4 1012.5,505.5 L1012.3,512.0 Z" fill="url(#partner-5-purple-rear)" />
+    <path d="M995.8,506.0 C996.2,499.4 1000.6,496.2 1004.8,497.6 C1007.4,498.5 1008.2,501.4 1008.5,505.5 L1008.8,512.0 C1009.4,515.0 1011.6,515.0 1012.2,512.0 L1012.5,505.5 C1012.8,501.4 1013.6,498.5 1016.2,497.6 C1020.4,496.2 1024.8,499.4 1025.2,506.0" fill="none" stroke="#614785" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1010.5,502.5 L1010.5,512.2" fill="none" stroke="#c7b0e4" stroke-width="2.2" stroke-linecap="round" opacity="0.72" />
+    <path d="M999.2,500.6 C1001.2,498.6 1003.6,498.6 1005.4,500.4 M1015.6,500.4 C1017.4,498.6 1019.8,498.6 1021.8,500.6" fill="none" stroke="#e4d6f5" stroke-width="1.3" stroke-linecap="round" opacity="0.65" />
+    <path d="M996.4,503.8 C1002.0,503.8 1005.0,510.8 1006.6,520.2 C1007.8,528.0 1007.2,537.8 1005.2,545.8 C1003.8,551.4 1000.6,553.6 996.6,552.6 C992.2,551.4 991.0,546.4 992.8,539.8 C994.6,532.6 995.2,526.4 992.8,518.2 C990.6,510.8 991.0,503.8 996.4,503.8 Z" fill="url(#partner-5-purple-lobe-left)" stroke="#614785" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M995.8,508.2 C994.6,513.6 997.2,521.0 997.4,528.2 C997.6,535.2 995.8,542.4 995.4,547.6" fill="none" stroke="url(#partner-5-purple-spec)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M1024.6,503.8 C1019.0,503.8 1016.0,510.8 1014.4,520.2 C1013.2,528.0 1013.8,537.8 1015.8,545.8 C1017.2,551.0 1020.4,553.0 1024.4,551.8 C1028.8,550.6 1029.8,545.8 1028.2,539.2 C1026.4,532.4 1025.8,526.4 1028.2,518.2 C1030.4,510.8 1030.0,503.8 1024.6,503.8 Z" fill="url(#partner-5-purple-lobe-right)" stroke="#614785" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1022.8,508.2 C1019.6,514.0 1018.2,521.0 1018.0,528.2 C1017.8,534.6 1019.2,540.4 1020.6,544.8" fill="none" stroke="url(#partner-5-purple-spec)" stroke-width="2.0" stroke-linecap="round" />
+    <circle cx="1028" cy="550" r="12.5" fill="#ffffff" />
+    <circle cx="1028" cy="550" r="10.3" fill="#3f9b60" />
+    <path d="M1022.8,550.2 L1026.4,553.7 L1033.2,546.6" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="partner-6-emerald">
+    <path d="M1136.5,509.0 C1141.5,505.2 1146.2,501.4 1144.2,497.0 C1142.0,492.4 1132.2,494.8 1130.5,488.2" fill="none" stroke="#326f4e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1136.5,509.0 C1141.5,505.2 1146.2,501.4 1144.2,497.0 C1142.0,492.4 1132.2,494.8 1130.5,488.2" fill="none" stroke="#74ba8c" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1136.8,508.2 C1141.2,504.8 1145.4,501.2 1143.6,497.4 C1141.4,493.2 1132.6,495.0 1131.0,489.0" fill="none" stroke="#b3e6c1" stroke-width="0.8" stroke-linecap="round" />
+    <path d="M1108.5,509.0 C1110.2,503.4 1117.2,501.4 1122.2,504.8 C1127.2,501.4 1134.2,503.4 1135.8,509.0 L1135.2,547.8 C1132.4,553.8 1127.6,557.2 1122.2,557.2 C1116.8,557.2 1111.8,553.8 1109.2,547.8 Z" fill="url(#partner-6-emerald-lumen)" stroke="#326f4e" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1112.8,505.6 C1115.4,504.0 1118.4,504.0 1120.4,505.6 M1124.2,505.6 C1126.4,504.0 1129.4,504.0 1131.8,505.6" fill="none" stroke="#b8e9c6" stroke-width="1.35" stroke-linecap="round" opacity="0.7" />
+    <path d="M1109.6,508.2 C1116.2,508.2 1119.6,515.4 1120.8,524.8 C1121.8,532.6 1121.0,541.4 1118.4,548.2 C1116.4,552.8 1112.2,554.4 1108.0,552.8 C1103.2,551.0 1101.6,545.6 1103.4,539.2 C1105.2,532.8 1106.0,527.8 1104.2,520.6 C1102.4,513.4 1103.8,508.2 1109.6,508.2 Z" fill="url(#partner-6-emerald-lobe-left)" stroke="#326f4e" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1108.6,512.6 C1107.4,517.8 1109.8,524.8 1109.8,531.6 C1109.8,537.8 1107.6,543.8 1107.4,548.2" fill="none" stroke="url(#partner-6-emerald-spec)" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M1134.8,508.2 C1128.2,508.2 1124.8,515.4 1123.6,524.8 C1122.6,532.6 1123.4,541.4 1126.0,548.2 C1128.0,552.6 1132.0,554.0 1136.2,552.4 C1140.8,550.6 1142.2,545.4 1140.6,539.0 C1138.8,532.6 1138.0,527.8 1139.8,520.6 C1141.6,513.4 1140.4,508.2 1134.8,508.2 Z" fill="url(#partner-6-emerald-lobe-right)" stroke="#326f4e" stroke-width="1.45" stroke-linejoin="round" />
+    <path d="M1132.6,512.6 C1129.6,518.0 1128.2,524.8 1128.0,531.6 C1127.8,537.4 1129.2,542.6 1130.6,546.8" fill="none" stroke="url(#partner-6-emerald-spec)" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="1142" cy="549.5" r="12.5" fill="#ffffff" />
+    <circle cx="1142" cy="549.5" r="10.3" fill="#3f9b60" />
+    <path d="M1136.8,549.7 L1140.4,553.2 L1147.2,546.1" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="arrow-left-to-center">
+    <line x1="321" y1="279" x2="368" y2="279" stroke="#3e556e" stroke-width="3.4" stroke-linecap="round" />
+    <polygon points="366,269.5 385,279 366,288.5" fill="#3e556e" />
+  </g>
+  <g id="arrow-center-to-right">
+    <line x1="862" y1="417" x2="910" y2="417" stroke="#247e7d" stroke-width="3.4" stroke-linecap="round" />
+    <polygon points="908,407.5 927,417 908,426.5" fill="#247e7d" />
+  </g>
+  <g id="loop-arrow-feedback">
+    <path d="M 480.0,562.0 C 463.0,536.0 452.5,503.0 452.5,472.0 C 452.5,445.0 457.5,421.0 465.5,404.5 L 456.8,399.0 L 489.2,381.5 L 487.4,418.8 L 476.8,411.8 C 469.5,427.5 462.5,449.5 462.2,473.5 C 461.8,504.5 468.8,536.0 483.8,562.0 Z" fill="#e25753" opacity="0.44" filter="url(#loop-arrow-feedback-glow)" />
+    <path d="M 480.0,562.0 C 463.0,536.0 452.5,503.0 452.5,472.0 C 452.5,445.0 457.5,421.0 465.5,404.5 L 456.8,399.0 L 489.2,381.5 L 487.4,418.8 L 476.8,411.8 C 469.5,427.5 462.5,449.5 462.2,473.5 C 461.8,504.5 468.8,536.0 483.8,562.0 Z" fill="url(#loop-arrow-feedback-grad)" />
+    <rect x="378" y="452" width="152" height="51" rx="10" fill="url(#loop-arrow-feedback-pill-bg)" stroke="#d29090" stroke-width="1.6" filter="url(#loop-arrow-feedback-pill-shadow)" />
+    <text x="454" y="473.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#7c2121" letter-spacing="-0.18">Sparse Feedback ·</text>
+    <text x="454" y="491.6" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#7c2121" letter-spacing="-0.18">Self-Improve Agent</text>
+  </g>
+  <g id="loop-arrow-select">
+    <path d="M 763.5,390.0 C 778.0,415.0 785.8,444.0 785.8,475.0 C 785.8,502.5 779.6,526.0 769.8,543.5 L 758.5,536.2 L 757.5,573.5 L 790.2,555.2 L 780.8,549.5 C 790.0,531.0 794.2,505.5 794.0,475.5 C 793.6,442.5 783.6,413.0 767.8,390.0 Z" fill="url(#loop-arrow-select-grad)" />
+    <rect x="710" y="452" width="166" height="51" rx="10" fill="#ffffff" stroke="#b3bcc5" stroke-width="1.6" filter="url(#loop-arrow-select-pill-shadow)" />
+    <text x="793" y="473.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#14263a" letter-spacing="-0.15">Candidate Batch</text>
+    <text x="793" y="491.6" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#14263a" letter-spacing="-0.15">&amp; Inference Rationale</text>
+  </g>
+</svg>
